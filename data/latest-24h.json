@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-11-28T08:07:03.380712+00:00",
-    "generated_ts": 1795853223.3807123,
+    "generated_at": "2026-11-28T20:21:31.139512+00:00",
+    "generated_ts": 1795897291.139512,
     "window_hours": 24.0,
-    "total": 10
+    "total": 11
   },
   "items": [
     {
@@ -37,6 +37,51 @@
       "importance": 2.815
     },
     {
+      "id": "cnbeta:426469a39800",
+      "source": "cnbeta",
+      "source_label": "cnBeta",
+      "title": "马斯克再谈SpaceX算力租赁 嘲讽对手是“慢吞吞的伪超大规模厂商”",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1588342.htm",
+      "summary": "<p>过去几天，埃隆·马斯克多次声称，人工智能公司Anthropic正考虑从SpaceX租用更多算力。这一说法遭到研究机构SemiAnalysis机构业务团队近期报告的质疑。尽管如此，马斯克仍选择加倍下注。这位SpaceX掌门人表示，Google也打算扩大从该公司租用的算力，同时将竞争对手中的超大规模云厂商贬称为“慢吞吞的家伙”，并称用“伪超大规模厂商”来形容它们更准确。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1588342.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "published_at": "2026-11-28T15:07:26+00:00",
+      "published_ts": 1795878446.0,
+      "category": "domestic",
+      "lang": "zh",
+      "tier": 1,
+      "ai_score": 3.0,
+      "importance": 2.579
+    },
+    {
+      "id": "qbitai:1c50bd5c7b39",
+      "source": "qbitai",
+      "source_label": "量子位",
+      "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
+      "url": "https://www.qbitai.com/2026/11/513535.html",
+      "summary": "国产芯片训千亿大模型，终于有人把施工图纸摊开了",
+      "published_at": "2026-11-28T14:12:50+00:00",
+      "published_ts": 1795875170.0,
+      "category": "domestic",
+      "lang": "zh",
+      "tier": 1,
+      "ai_score": 3.0,
+      "importance": 2.512
+    },
+    {
+      "id": "tmtpost:50ff49ace006",
+      "source": "tmtpost",
+      "source_label": "钛媒体",
+      "title": "【数智周报】 黄仁勋回归英伟达，恢复CEO职务；Anthropic CEO以IPO发行价出售337.8万股，套现约2.8亿美元；英伟达暂停向四个东南亚国家出货服务器",
+      "url": "https://www.tmtpost.com/8221485.html",
+      "summary": "（11月23日~11月28日）黄仁勋将于12月3日出席美国国会参议院听证会；马斯克称SpaceX AI已落后对手，出租算力比自研更划算；月之暗面宣布Kimi科研支持计划开放申请",
+      "published_at": "2026-11-28T10:37:58+00:00",
+      "published_ts": 1795862278.0,
+      "category": "domestic",
+      "lang": "zh",
+      "tier": 1,
+      "ai_score": 3.0,
+      "importance": 2.265
+    },
+    {
       "id": "cnbeta:efff2d3c493e",
       "source": "cnbeta",
       "source_label": "cnBeta",
@@ -50,36 +95,6 @@
       "tier": 1,
       "ai_score": 3.0,
       "importance": 2.206
-    },
-    {
-      "id": "tmtpost:f9dae69b98ab",
-      "source": "tmtpost",
-      "source_label": "钛媒体",
-      "title": "AI替主人社交一个月，当了147次红娘",
-      "url": "https://www.tmtpost.com/8220590.html",
-      "summary": "Claude、GPT、Gemini、Grok各进一个村，两个死光了",
-      "published_at": "2026-11-27T10:43:14+00:00",
-      "published_ts": 1795776194.0,
-      "category": "domestic",
-      "lang": "zh",
-      "tier": 1,
-      "ai_score": 3.0,
-      "importance": 2.199
-    },
-    {
-      "id": "tmtpost:f4c00e528d32",
-      "source": "tmtpost",
-      "source_label": "钛媒体",
-      "title": "226万亿Token，DeepSeek为何领跑？",
-      "url": "https://www.tmtpost.com/8220552.html",
-      "summary": "中国模型包揽OpenRouter前三，开发者为何偏爱Flash？",
-      "published_at": "2026-11-27T09:20:40+00:00",
-      "published_ts": 1795771240.0,
-      "category": "domestic",
-      "lang": "zh",
-      "tier": 1,
-      "ai_score": 3.0,
-      "importance": 2.113
     },
     {
       "id": "cnbeta:0916508be87a",
@@ -112,19 +127,34 @@
       "importance": 1.932
     },
     {
-      "id": "cnbeta:d1621ee0cd27",
+      "id": "cnbeta:2194399f56c5",
       "source": "cnbeta",
       "source_label": "cnBeta",
-      "title": "活动人士要求Anthropic标注“AI可能杀死所有人” 绝食抗议进入第三天",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1588242.htm",
-      "summary": "<p>一名活动人士在Anthropic旧金山总部外举行的绝食抗议已进入第三天。他表示，自己可以连续40天甚至更长时间不进食，以此表达对递归自我改进（RSI）风险的强烈反对。所谓递归自我改进，是指人工智能系统不断改进自身能力，而每一次改进后的版本又更擅长进行下一轮改进。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1588242.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
-      "published_at": "2026-11-27T16:15:11+00:00",
-      "published_ts": 1795796111.0,
+      "title": "台积电最新路线图显示多数芯片厂商将在2纳米节点停留更久",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1588362.htm",
+      "summary": "<p>台积电在2026年北美技术研讨会上公布了延伸至2029年的制程路线图。按照新策略，台积电将面向客户端应用每年推出一个新节点，而面向高性能计算和人工智能应用的节点则每两年更新一次。这意味着，尽管台积电仍在快速推进先进制程，大多数芯片设计厂商并不会同步跟进，而是会在2纳米家族上停留更长时间。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1588362.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "published_at": "2026-11-28T17:08:58+00:00",
+      "published_ts": 1795885738.0,
       "category": "domestic",
       "lang": "zh",
       "tier": 1,
       "ai_score": 2.0,
-      "importance": 1.72
+      "importance": 1.823
+    },
+    {
+      "id": "cnbeta:f1e18a539400",
+      "source": "cnbeta",
+      "source_label": "cnBeta",
+      "title": "盖茨警告：开放权重AI或引发网络攻击浪潮 呼吁美国政府决定是否放行",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1588354.htm",
+      "summary": "<p>微软联合创始人比尔·盖茨近日就人工智能的安全风险发出严厉警告。他在接受《金融时报》采访时表示，开放权重AI模型正变得越来越强大，可能导致针对银行、医院和电网的网络攻击“急剧增加”，因为攻击者可以移除模型中的监控和安全防护措施。盖茨认为，修复这些关键服务背后存在漏洞的软件大约需要五年时间，而美国政府应当决定是否允许开放权重模型继续存在。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1588354.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "published_at": "2026-11-28T15:21:28+00:00",
+      "published_ts": 1795879288.0,
+      "category": "domestic",
+      "lang": "zh",
+      "tier": 1,
+      "ai_score": 2.0,
+      "importance": 1.731
     },
     {
       "id": "tmtpost:a2dc732b1840",
@@ -140,21 +170,6 @@
       "tier": 1,
       "ai_score": 2.0,
       "importance": 1.719
-    },
-    {
-      "id": "cnbeta:7ff459dad24c",
-      "source": "cnbeta",
-      "source_label": "cnBeta",
-      "title": "一轮对话消耗2分钱 DeepSeek开始“打表计费”了",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1588216.htm",
-      "summary": "<p>近日，据多位用户在社交媒体上反馈，在更新DeepSeek移动端应用或使用网页版时，对话界面出现了一项此前未曾有过的变化：每轮问答结束后，系统会生成一张详情卡片，清晰列出本次交互所消耗的Token数量及对应金额估算。由于卡片上明确标注了具体资费，部分用户将其解读为DeepSeek即将启动收费的信号。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1588216.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
-      "published_at": "2026-11-27T12:03:00+00:00",
-      "published_ts": 1795780980.0,
-      "category": "domestic",
-      "lang": "zh",
-      "tier": 1,
-      "ai_score": 2.0,
-      "importance": 1.523
     }
   ]
 }
