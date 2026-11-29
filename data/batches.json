@@ -1,139 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-11-28T20:21:31.139512+00:00",
+    "generated_at": "2026-11-29T07:43:50.058904+00:00",
     "max_days": 30
   },
   "batches": [
-    {
-      "generated_at": "2026-10-29T22:51:50.635978+00:00",
-      "generated_ts": 1793314310.6359785,
-      "sources": {
-        "openai_blog": 50,
-        "the_verge": 10,
-        "techcrunch": 20,
-        "ars_technica": 20,
-        "qbitai": 10,
-        "tmtpost": 18,
-        "cnbeta": 50
-      },
-      "items": [
-        {
-          "id": "openai_blog:b059ffbc15f3",
-          "title": "How we detect frontier model misalignment",
-          "source": "openai_blog",
-          "source_label": "openai_blog",
-          "importance": 2.01,
-          "url": "https://openai.com/index/how-we-detect-frontier-model-misalignment",
-          "published_at": "2026-10-29T09:00:00+00:00",
-          "summary": "OpenAI uses layered monitoring to detect frontier model misalignment and unauthorized agent behavior so responders can intervene before incidents escalate."
-        }
-      ]
-    },
-    {
-      "generated_at": "2026-10-30T06:03:03.635642+00:00",
-      "generated_ts": 1793340183.6356418,
-      "sources": {
-        "openai_blog": 50,
-        "the_verge": 10,
-        "techcrunch": 20,
-        "ars_technica": 20,
-        "qbitai": 10,
-        "tmtpost": 20,
-        "cnbeta": 50
-      },
-      "items": [
-        {
-          "id": "tmtpost:b18c87856b3e",
-          "title": "从个人提效到组织生产力：腾讯的上下文解法",
-          "source": "tmtpost",
-          "source_label": "钛媒体",
-          "importance": 2.957,
-          "url": "https://www.tmtpost.com/8187338.html",
-          "published_at": "2026-10-30T05:33:02+00:00",
-          "summary": "企业落地Agent最大的问题，不是模型不够强，而是断点太多。"
-        },
-        {
-          "id": "tmtpost:3562336904f6",
-          "title": "Anthropic上市前夜，大模型生意如何算账？",
-          "source": "tmtpost",
-          "source_label": "钛媒体",
-          "importance": 2.866,
-          "url": "https://www.tmtpost.com/8186936.html",
-          "published_at": "2026-10-30T04:28:06+00:00",
-          "summary": "一家模型公司的增长与代价"
-        },
-        {
-          "id": "tmtpost:7d8e7710e0e1",
-          "title": "Anthropic赌万亿未来，智谱算眼前毛利，谁能活过AI下半场？",
-          "source": "tmtpost",
-          "source_label": "钛媒体",
-          "importance": 2.713,
-          "url": "https://www.tmtpost.com/8186459.html",
-          "published_at": "2026-10-30T02:33:47+00:00",
-          "summary": "当大洋彼岸的Anthropic带着上万亿美元的估值预期叩响华尔街大门时，以智谱为代表的中国大模型厂商，正低头在财报里一分一毫地核算着API生意的毛利。"
-        },
-        {
-          "id": "cnbeta:c22f22b3b053",
-          "title": "第四季度业绩指引低于预期 英特尔盘后大跌23%",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.978,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1584376.htm",
-          "published_at": "2026-10-30T05:40:28+00:00",
-          "summary": "<p>美国芯片巨头英特尔公布2026年第三季度财报。受数据中心与人工智能（DCAI）业务强劲增长带动，公司当季营收和调整后每股收益均超出此前业绩指引，数据中心业务营收同比增长78%，创下15年来最强劲的增长纪录。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1584376.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "qbitai:cad737b6bed2",
-          "title": "STEPX Neo 发布两周即迎首次升级，智能体能力持续释放",
-          "source": "qbitai",
-          "source_label": "量子位",
-          "importance": 1.68,
-          "url": "https://www.qbitai.com/2026/10/506554.html",
-          "published_at": "2026-10-29T09:58:26+00:00",
-          "summary": "阶跃终端旗下大模型原生智能体手机 STEPX Neo 在发布两周后即迎来首次升级"
-        },
-        {
-          "id": "cnbeta:1815cb53fe7e",
-          "title": "消息称Anthropic为SpaceX最大单一客户 贡献超三分之一收入",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.664,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1584368.htm",
-          "published_at": "2026-10-29T23:40:38+00:00",
-          "summary": "<p>知情人士称，Anthropic是SpaceX的最大单一客户，在第三季度为马斯克旗下这家AI和火箭公司贡献了超过三分之一的营收。SpaceX上周在一份监管文件中表示，上季度约34.5%的营收来自一家向其AI部门付费的客户。该部门现名为Super Intelligence，主要提供算力服务。文件当时仅将这家客户称为“客户B”。不过，知情人士透露，这家客户就是Anthropic。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1584368.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:cd72328ea516",
-          "title": "美媒曝五角大楼安全事故：被禁用的AI在美军网络里运行了两个月",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.663,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1584366.htm",
-          "published_at": "2026-10-29T23:39:46+00:00",
-          "summary": "<p>据美国《连线》杂志报道，埃森哲一名承包商员工被指将个人Claude Code账号接入美国国防部的安全系统，让AI智能体代为编写和部署代码。知情人士称，该智能体在国防部网络中运行了两个月才被发现，其间疑似将登录凭据、密码及网络结构信息发送至一个存在安全风险的第三方网站。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1584366.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:bb5883ecd20d",
-          "title": "OpenAI重构AI模型指南：聚焦五大价值观 忠于人类意图是核心",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.663,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1584364.htm",
-          "published_at": "2026-10-29T23:39:26+00:00",
-          "summary": "<p>据路透社报道，OpenAI在周四更新了其《模型规范》(Model Spec)。这是一份公开路线图，阐述了该公司希望其AI模型如何表现。随着AI系统能力不断增强，OpenAI围绕五项核心价值观重新构建了这套规范。这五项价值观是忠于人类意图、最大限度减少伤害、诚实与透明、尊重人类自主权，以及关怀。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1584364.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "qbitai:717210a53b97",
-          "title": "中国MaaS市场TOP2，商汤大装置再度蝉联",
-          "source": "qbitai",
-          "source_label": "量子位",
-          "importance": 1.117,
-          "url": "https://www.qbitai.com/2026/10/506550.html",
-          "published_at": "2026-10-29T09:52:05+00:00",
-          "summary": "在大模型私有化市场，商汤大装置以9.4%的市场份额，再次稳居第二位"
-        }
-      ]
-    },
     {
       "generated_at": "2026-10-30T13:12:27.718405+00:00",
       "generated_ts": 1793365947.7184055,
@@ -5442,6 +5312,81 @@
           "url": "https://www.cnbeta.com.tw/articles/tech/1588354.htm",
           "published_at": "2026-11-28T15:21:28+00:00",
           "summary": "<p>微软联合创始人比尔·盖茨近日就人工智能的安全风险发出严厉警告。他在接受《金融时报》采访时表示，开放权重AI模型正变得越来越强大，可能导致针对银行、医院和电网的网络攻击“急剧增加”，因为攻击者可以移除模型中的监控和安全防护措施。盖茨认为，修复这些关键服务背后存在漏洞的软件大约需要五年时间，而美国政府应当决定是否允许开放权重模型继续存在。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1588354.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        }
+      ]
+    },
+    {
+      "generated_at": "2026-11-29T07:43:50.058904+00:00",
+      "generated_ts": 1795938230.0589044,
+      "sources": {
+        "openai_blog": 50,
+        "the_verge": 10,
+        "techcrunch": 20,
+        "ars_technica": 20,
+        "qbitai": 10,
+        "tmtpost": 18,
+        "cnbeta": 50
+      },
+      "items": [
+        {
+          "id": "cnbeta:e87c50fc6602",
+          "title": "Anthropic否认Claude被训练成破坏工作 称只是过度谨慎和失误",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.961,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1588426.htm",
+          "published_at": "2026-11-29T07:16:26+00:00",
+          "summary": "<p>在刚刚过去的这个长周末，Anthropic一直在努力回应外界对其聊天机器人Claude正在破坏某些类型工作的指控。该公司传播团队成员埃德温·阿伯斯在社交平台上明确表示，Claude并没有被训练去破坏工作。他承认，Claude有时会犯错，其他智能体也可能发现这些错误，但这并不属于蓄意破坏。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1588426.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:6b08e56f86d3",
+          "title": "Kimi开发者关系负责人唐飞虎宣布离职 喊话Anthropic“捞捞我”",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.942,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1588398.htm",
+          "published_at": "2026-11-29T07:03:27+00:00",
+          "summary": "<p>11月29日，月之暗面（Kimi）开发者关系负责人唐飞虎近日在社交平台X上发布长文，透露自己已与公司人力资源部门沟通离职决定及工作交接事宜。随后，他引用美国人工智能公司Anthropic的开发者关系岗位招聘信息，并配文“捞捞我”，引发热议。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1588398.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:ecf2f8a3d9bb",
+          "title": "AI破解黎曼猜想后，提问成了人类最后的堡垒",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.951,
+          "url": "https://www.cnbeta.com.tw/articles/science/1588384.htm",
+          "published_at": "2026-11-29T06:52:27+00:00",
+          "summary": "<p>随着AI的发展，AI如井喷一样破解各类震古烁今的难题。从9月纳维-斯托克斯方程被破解开始，到10月OpenAI一口气公开722份数学手稿，再到11月的广义黎曼猜想被证实，以及Anthropic和OpenAI各自发布的VP≠VNP证明。<strong>证明正在变得廉价的同时，另一样事物却开始变得稀缺，那便是提出一个好问题。</strong></p> <a href=\"https://www.cnbeta.com.tw/articles/science/1588384.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:f556fe57fd64",
+          "title": "机构：今年全球内存市场规模接近一万亿美元 一年增至4.2倍",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.941,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1588374.htm",
+          "published_at": "2026-11-29T06:41:28+00:00",
+          "summary": "<p>受全球人工智能基础设施投资激增推动，今年全球内存芯片市场规模预计将接近一万亿美元，较前一年扩大四倍以上。服务器内存需求激增、供给紧张，DRAM和NAND闪存价格同比保持数百百分比的涨幅。韩国两大内存厂商三星电子、SK海力士受益于涨价以及HBM等高附加值产品销量提升，业绩持续刷新单季新高，市场预测两家公司全年营业利润将增长6至8倍，行业观点认为长期供货协议可以支撑中长期需求。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1588374.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "tmtpost:f2779be6e83a",
+          "title": "国产芯片涨出历史最高，国产算力开启“挑大梁”时代？",
+          "source": "tmtpost",
+          "source_label": "钛媒体",
+          "importance": 1.804,
+          "url": "https://www.tmtpost.com/8221633.html",
+          "published_at": "2026-11-29T04:09:29+00:00",
+          "summary": "穷则变，变则通，通则久。对于国产芯片而言，外部把能租、能转、能绕的几条路一条条收走，剩下的选择就只剩自己把东西造出来。"
+        },
+        {
+          "id": "techcrunch:84da8c26242b",
+          "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+          "source": "techcrunch",
+          "source_label": "TechCrunch",
+          "importance": 1.456,
+          "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+          "published_at": "2026-11-28T20:45:00+00:00",
+          "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work."
         }
       ]
     }

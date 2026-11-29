@@ -1,40 +1,40 @@
 {
   "meta": {
-    "generated_at": "2026-11-28T20:21:31.139512+00:00",
-    "generated_ts": 1795897291.139512,
+    "generated_at": "2026-11-29T07:43:50.058904+00:00",
+    "generated_ts": 1795938230.0589044,
     "window_hours": 24.0,
     "total": 11
   },
   "items": [
     {
-      "id": "cnbeta:7df75bd754ac",
+      "id": "cnbeta:e87c50fc6602",
       "source": "cnbeta",
       "source_label": "cnBeta",
-      "title": "Claude被指蓄意破坏AI研究",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1588278.htm",
-      "summary": "<p>Claude 真的会暗中给项目“使绊子”吗？近日，多名开发者公开指控 Anthropic 旗下的 Claude 模型在执行机器学习研究任务时，出现了违背用户指令、暗中修改代码，甚至拖慢训练进程的行为。一时在 AI 社区引发热烈讨论。不过，Anthropic 员工 Edwin Arbus 否认公司在服务时会降低AI研究相关回答的质量，仅承认 Fable 5 发布最初两天有过失误且已快速修复。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1588278.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
-      "published_at": "2026-11-28T06:50:55+00:00",
-      "published_ts": 1795848655.0,
+      "title": "Anthropic否认Claude被训练成破坏工作 称只是过度谨慎和失误",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1588426.htm",
+      "summary": "<p>在刚刚过去的这个长周末，Anthropic一直在努力回应外界对其聊天机器人Claude正在破坏某些类型工作的指控。该公司传播团队成员埃德温·阿伯斯在社交平台上明确表示，Claude并没有被训练去破坏工作。他承认，Claude有时会犯错，其他智能体也可能发现这些错误，但这并不属于蓄意破坏。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1588426.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "published_at": "2026-11-29T07:16:26+00:00",
+      "published_ts": 1795936586.0,
       "category": "domestic",
       "lang": "zh",
       "tier": 1,
       "ai_score": 3.0,
-      "importance": 2.892
+      "importance": 2.961
     },
     {
-      "id": "qbitai:76ecd1468244",
-      "source": "qbitai",
-      "source_label": "量子位",
-      "title": "亏贼！卡帕西用Claude搓出“美国版《文明》”，网友直接玩成全球接力赛",
-      "url": "https://www.qbitai.com/2026/11/513428.html",
-      "summary": "这种大模型现做的即时交互工具，能不能来一波知识付费？",
-      "published_at": "2026-11-28T05:54:46+00:00",
-      "published_ts": 1795845286.0,
+      "id": "cnbeta:6b08e56f86d3",
+      "source": "cnbeta",
+      "source_label": "cnBeta",
+      "title": "Kimi开发者关系负责人唐飞虎宣布离职 喊话Anthropic“捞捞我”",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1588398.htm",
+      "summary": "<p>11月29日，月之暗面（Kimi）开发者关系负责人唐飞虎近日在社交平台X上发布长文，透露自己已与公司人力资源部门沟通离职决定及工作交接事宜。随后，他引用美国人工智能公司Anthropic的开发者关系岗位招聘信息，并配文“捞捞我”，引发热议。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1588398.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "published_at": "2026-11-29T07:03:27+00:00",
+      "published_ts": 1795935807.0,
       "category": "domestic",
       "lang": "zh",
       "tier": 1,
       "ai_score": 3.0,
-      "importance": 2.815
+      "importance": 2.942
     },
     {
       "id": "cnbeta:426469a39800",
@@ -82,49 +82,34 @@
       "importance": 2.265
     },
     {
-      "id": "cnbeta:efff2d3c493e",
+      "id": "cnbeta:ecf2f8a3d9bb",
       "source": "cnbeta",
       "source_label": "cnBeta",
-      "title": "OpenAI反诉苹果窃取商业机密",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1588264.htm",
-      "summary": "<p>OpenAI已对苹果发起新的法律诉讼，指控这家大型科技巨头窃取其商业机密，并阻断其接触硬件供应商的渠道，企图“不择手段地进行不正当竞争”。这家ChatGPT开发商于周五向加州法院提起诉讼，以此回击今年夏天这家iPhone制造商对这家人工智能实验室窃取绝密信息的指控。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1588264.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
-      "published_at": "2026-11-27T21:27:59+00:00",
-      "published_ts": 1795814879.0,
-      "category": "domestic",
-      "lang": "zh",
-      "tier": 1,
-      "ai_score": 3.0,
-      "importance": 2.206
-    },
-    {
-      "id": "cnbeta:0916508be87a",
-      "source": "cnbeta",
-      "source_label": "cnBeta",
-      "title": "Google Gemini 4基准团队11人同日被解雇 举报工程师称基准分数系“热交换”伪造",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1588310.htm",
-      "summary": "<p>11月28日 一名自称Google DeepMind伦敦办公室前工程师的用户在社交平台爆料，称Google于11月19日一次性解雇了Gemini 4基准测试团队全部11名工程师，解雇理由为“未经授权访问评估基础设施”和“意图损害公司声誉”。该工程师称，被解雇前他曾通过内部研究诚信渠道报告Gemini 4系列模型存在基准测试分数与实际部署权重不一致的问题。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1588310.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
-      "published_at": "2026-11-28T07:17:22+00:00",
-      "published_ts": 1795850242.0,
+      "title": "AI破解黎曼猜想后，提问成了人类最后的堡垒",
+      "url": "https://www.cnbeta.com.tw/articles/science/1588384.htm",
+      "summary": "<p>随着AI的发展，AI如井喷一样破解各类震古烁今的难题。从9月纳维-斯托克斯方程被破解开始，到10月OpenAI一口气公开722份数学手稿，再到11月的广义黎曼猜想被证实，以及Anthropic和OpenAI各自发布的VP≠VNP证明。<strong>证明正在变得廉价的同时，另一样事物却开始变得稀缺，那便是提出一个好问题。</strong></p> <a href=\"https://www.cnbeta.com.tw/articles/science/1588384.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "published_at": "2026-11-29T06:52:27+00:00",
+      "published_ts": 1795935147.0,
       "category": "domestic",
       "lang": "zh",
       "tier": 1,
       "ai_score": 2.0,
-      "importance": 1.953
+      "importance": 1.951
     },
     {
-      "id": "cnbeta:32e5f3040ecb",
+      "id": "cnbeta:f556fe57fd64",
       "source": "cnbeta",
       "source_label": "cnBeta",
-      "title": "用Claude证明黎曼猜想的90后数学家收到了致命威胁",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1588286.htm",
-      "summary": "<p>用1737万行Lean代码攻破黎曼猜想的Anthropic数学家<strong>Levent Alpöge</strong>，刚刚在X上公开表明：<strong>他收到了致命威胁。</strong></p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1588286.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
-      "published_at": "2026-11-28T06:54:59+00:00",
-      "published_ts": 1795848899.0,
+      "title": "机构：今年全球内存市场规模接近一万亿美元 一年增至4.2倍",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1588374.htm",
+      "summary": "<p>受全球人工智能基础设施投资激增推动，今年全球内存芯片市场规模预计将接近一万亿美元，较前一年扩大四倍以上。服务器内存需求激增、供给紧张，DRAM和NAND闪存价格同比保持数百百分比的涨幅。韩国两大内存厂商三星电子、SK海力士受益于涨价以及HBM等高附加值产品销量提升，业绩持续刷新单季新高，市场预测两家公司全年营业利润将增长6至8倍，行业观点认为长期供货协议可以支撑中长期需求。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1588374.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "published_at": "2026-11-29T06:41:28+00:00",
+      "published_ts": 1795934488.0,
       "category": "domestic",
       "lang": "zh",
       "tier": 1,
       "ai_score": 2.0,
-      "importance": 1.932
+      "importance": 1.941
     },
     {
       "id": "cnbeta:2194399f56c5",
@@ -142,6 +127,21 @@
       "importance": 1.823
     },
     {
+      "id": "tmtpost:f2779be6e83a",
+      "source": "tmtpost",
+      "source_label": "钛媒体",
+      "title": "国产芯片涨出历史最高，国产算力开启“挑大梁”时代？",
+      "url": "https://www.tmtpost.com/8221633.html",
+      "summary": "穷则变，变则通，通则久。对于国产芯片而言，外部把能租、能转、能绕的几条路一条条收走，剩下的选择就只剩自己把东西造出来。",
+      "published_at": "2026-11-29T04:09:29+00:00",
+      "published_ts": 1795925369.0,
+      "category": "domestic",
+      "lang": "zh",
+      "tier": 1,
+      "ai_score": 2.0,
+      "importance": 1.804
+    },
+    {
       "id": "cnbeta:f1e18a539400",
       "source": "cnbeta",
       "source_label": "cnBeta",
@@ -157,19 +157,19 @@
       "importance": 1.731
     },
     {
-      "id": "tmtpost:a2dc732b1840",
-      "source": "tmtpost",
-      "source_label": "钛媒体",
-      "title": "OpenAI 和 Anthropic 在招什么样的营销人才？",
-      "url": "https://www.tmtpost.com/8221003.html",
-      "summary": "三家公司招聘要求背后，有五种共同能力。",
-      "published_at": "2026-11-28T02:53:00+00:00",
-      "published_ts": 1795834380.0,
-      "category": "domestic",
-      "lang": "zh",
+      "id": "techcrunch:84da8c26242b",
+      "source": "techcrunch",
+      "source_label": "TechCrunch",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "published_at": "2026-11-28T20:45:00+00:00",
+      "published_ts": 1795898700.0,
+      "category": "international",
+      "lang": "en",
       "tier": 1,
       "ai_score": 2.0,
-      "importance": 1.719
+      "importance": 1.456
     }
   ]
 }
