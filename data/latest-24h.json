@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-11-29T07:43:50.058904+00:00",
-    "generated_ts": 1795938230.0589044,
+    "generated_at": "2026-11-29T20:42:47.140446+00:00",
+    "generated_ts": 1795984967.140446,
     "window_hours": 24.0,
-    "total": 11
+    "total": 8
   },
   "items": [
     {
@@ -37,51 +37,6 @@
       "importance": 2.942
     },
     {
-      "id": "cnbeta:426469a39800",
-      "source": "cnbeta",
-      "source_label": "cnBeta",
-      "title": "马斯克再谈SpaceX算力租赁 嘲讽对手是“慢吞吞的伪超大规模厂商”",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1588342.htm",
-      "summary": "<p>过去几天，埃隆·马斯克多次声称，人工智能公司Anthropic正考虑从SpaceX租用更多算力。这一说法遭到研究机构SemiAnalysis机构业务团队近期报告的质疑。尽管如此，马斯克仍选择加倍下注。这位SpaceX掌门人表示，Google也打算扩大从该公司租用的算力，同时将竞争对手中的超大规模云厂商贬称为“慢吞吞的家伙”，并称用“伪超大规模厂商”来形容它们更准确。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1588342.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
-      "published_at": "2026-11-28T15:07:26+00:00",
-      "published_ts": 1795878446.0,
-      "category": "domestic",
-      "lang": "zh",
-      "tier": 1,
-      "ai_score": 3.0,
-      "importance": 2.579
-    },
-    {
-      "id": "qbitai:1c50bd5c7b39",
-      "source": "qbitai",
-      "source_label": "量子位",
-      "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
-      "url": "https://www.qbitai.com/2026/11/513535.html",
-      "summary": "国产芯片训千亿大模型，终于有人把施工图纸摊开了",
-      "published_at": "2026-11-28T14:12:50+00:00",
-      "published_ts": 1795875170.0,
-      "category": "domestic",
-      "lang": "zh",
-      "tier": 1,
-      "ai_score": 3.0,
-      "importance": 2.512
-    },
-    {
-      "id": "tmtpost:50ff49ace006",
-      "source": "tmtpost",
-      "source_label": "钛媒体",
-      "title": "【数智周报】 黄仁勋回归英伟达，恢复CEO职务；Anthropic CEO以IPO发行价出售337.8万股，套现约2.8亿美元；英伟达暂停向四个东南亚国家出货服务器",
-      "url": "https://www.tmtpost.com/8221485.html",
-      "summary": "（11月23日~11月28日）黄仁勋将于12月3日出席美国国会参议院听证会；马斯克称SpaceX AI已落后对手，出租算力比自研更划算；月之暗面宣布Kimi科研支持计划开放申请",
-      "published_at": "2026-11-28T10:37:58+00:00",
-      "published_ts": 1795862278.0,
-      "category": "domestic",
-      "lang": "zh",
-      "tier": 1,
-      "ai_score": 3.0,
-      "importance": 2.265
-    },
-    {
       "id": "cnbeta:ecf2f8a3d9bb",
       "source": "cnbeta",
       "source_label": "cnBeta",
@@ -112,21 +67,6 @@
       "importance": 1.941
     },
     {
-      "id": "cnbeta:2194399f56c5",
-      "source": "cnbeta",
-      "source_label": "cnBeta",
-      "title": "台积电最新路线图显示多数芯片厂商将在2纳米节点停留更久",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1588362.htm",
-      "summary": "<p>台积电在2026年北美技术研讨会上公布了延伸至2029年的制程路线图。按照新策略，台积电将面向客户端应用每年推出一个新节点，而面向高性能计算和人工智能应用的节点则每两年更新一次。这意味着，尽管台积电仍在快速推进先进制程，大多数芯片设计厂商并不会同步跟进，而是会在2纳米家族上停留更长时间。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1588362.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
-      "published_at": "2026-11-28T17:08:58+00:00",
-      "published_ts": 1795885738.0,
-      "category": "domestic",
-      "lang": "zh",
-      "tier": 1,
-      "ai_score": 2.0,
-      "importance": 1.823
-    },
-    {
       "id": "tmtpost:f2779be6e83a",
       "source": "tmtpost",
       "source_label": "钛媒体",
@@ -142,19 +82,19 @@
       "importance": 1.804
     },
     {
-      "id": "cnbeta:f1e18a539400",
+      "id": "cnbeta:68aabc0b6f6a",
       "source": "cnbeta",
       "source_label": "cnBeta",
-      "title": "盖茨警告：开放权重AI或引发网络攻击浪潮 呼吁美国政府决定是否放行",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1588354.htm",
-      "summary": "<p>微软联合创始人比尔·盖茨近日就人工智能的安全风险发出严厉警告。他在接受《金融时报》采访时表示，开放权重AI模型正变得越来越强大，可能导致针对银行、医院和电网的网络攻击“急剧增加”，因为攻击者可以移除模型中的监控和安全防护措施。盖茨认为，修复这些关键服务背后存在漏洞的软件大约需要五年时间，而美国政府应当决定是否允许开放权重模型继续存在。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1588354.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
-      "published_at": "2026-11-28T15:21:28+00:00",
-      "published_ts": 1795879288.0,
+      "title": "Claude帮助R星 禁止AI复刻《GTA6》非官方PC版",
+      "url": "https://www.cnbeta.com.tw/articles/game/1588444.htm",
+      "summary": "<p>Anthropic近期悄然更新了Claude，限制对《GTA6》等现有游戏进行逆向工程。Tom’s Hardware披露，Claude Code新增了一条文本规则，禁止AI复刻某款已经存在的授权产品。与此同时，这款游戏的非官方PC移植竞赛仍在继续。</p> <a href=\"https://www.cnbeta.com.tw/articles/game/1588444.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "published_at": "2026-11-29T12:30:14+00:00",
+      "published_ts": 1795955414.0,
       "category": "domestic",
       "lang": "zh",
       "tier": 1,
       "ai_score": 2.0,
-      "importance": 1.731
+      "importance": 1.578
     },
     {
       "id": "techcrunch:84da8c26242b",
@@ -170,6 +110,21 @@
       "tier": 1,
       "ai_score": 2.0,
       "importance": 1.456
+    },
+    {
+      "id": "tmtpost:c0afd9754438",
+      "source": "tmtpost",
+      "source_label": "钛媒体",
+      "title": "具身智能的终局玩家，可能不是机器人公司",
+      "url": "https://www.tmtpost.com/8221832.html",
+      "summary": "五到十年内，具身智能出货量最大的公司大概率不是纯机器人公司，而是同时握有数据飞轮、量产能力和真实场景的车企；机器人创业公司更可能成为灵巧手、大模型与垂直场景的合作伙伴。",
+      "published_at": "2026-11-29T08:08:39+00:00",
+      "published_ts": 1795939719.0,
+      "category": "domestic",
+      "lang": "zh",
+      "tier": 1,
+      "ai_score": 2.0,
+      "importance": 1.391
     }
   ]
 }
