@@ -1,129 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-11-30T08:44:41.170964+00:00",
+    "generated_at": "2026-12-01T02:41:40.869829+00:00",
     "max_days": 30
   },
   "batches": [
-    {
-      "generated_at": "2026-10-31T12:49:54.947784+00:00",
-      "generated_ts": 1793450994.9477837,
-      "sources": {
-        "openai_blog": 50,
-        "the_verge": 10,
-        "techcrunch": 20,
-        "ars_technica": 20,
-        "qbitai": 10,
-        "tmtpost": 18,
-        "cnbeta": 50
-      },
-      "items": [
-        {
-          "id": "qbitai:19b64f9a4cfb",
-          "title": "世界模型首次指导设计芯片！超大核NPU700TOPS，99%算力可用",
-          "source": "qbitai",
-          "source_label": "量子位",
-          "importance": 2.406,
-          "url": "https://www.qbitai.com/2026/10/506866.html",
-          "published_at": "2026-10-31T05:11:19+00:00",
-          "summary": "AI算力利用“九九成”"
-        },
-        {
-          "id": "tmtpost:9bdb957644fd",
-          "title": "让AI拼我用了12天完成的1000片“纯白地狱”，它五小时就崩溃了",
-          "source": "tmtpost",
-          "source_label": "钛媒体",
-          "importance": 1.97,
-          "url": "https://www.tmtpost.com/8188396.html",
-          "published_at": "2026-10-31T12:18:13+00:00",
-          "summary": "我耗时 12 天拼完 1000 片纯白地狱拼图，尝试交给大模型挑战，它 5 小时便陷入崩溃。不是 AI 不能拼，而是擅长看图描述的生成式大模型缺少精密测量与全局约束能力；传统机器视觉方案反倒可行。这件实验，也照见我们当下思考外包、本末倒置的认知困境。"
-        },
-        {
-          "id": "tmtpost:4237f2a073ac",
-          "title": "芯片的大买主们，快没钱了？",
-          "source": "tmtpost",
-          "source_label": "钛媒体",
-          "importance": 1.95,
-          "url": "https://www.tmtpost.com/8188472.html",
-          "published_at": "2026-10-31T11:57:20+00:00",
-          "summary": "算力订单还在增加，买芯片的钱却越来越难安排。"
-        },
-        {
-          "id": "tmtpost:86cab2999907",
-          "title": "从算法到芯片，Momenta正在下一盘什么棋？",
-          "source": "tmtpost",
-          "source_label": "钛媒体",
-          "importance": 1.937,
-          "url": "https://www.tmtpost.com/8188282.html",
-          "published_at": "2026-10-31T11:43:34+00:00",
-          "summary": "下一阶段，决定新芯航途能走多远的，不是700 TOPS，而是它能否把技术优势持续转化为规模化的产业竞争力。"
-        },
-        {
-          "id": "cnbeta:e87db88f96b2",
-          "title": "Claude宣布取消5小时限制 首批Ultra用户已“解封”",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.736,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1584540.htm",
-          "published_at": "2026-10-31T07:56:21+00:00",
-          "summary": "<p>Claude200美元的订阅用户，终于可以和烦人的5小时限制说再见了！！就在刚刚，Anthropic突然宣布调整Claude订阅计划。原来的Max 5x和Max 20x正式改名，分别变成Max和Ultra。价格倒是没变，依旧是每月100美元和200美元。但这回，200美元档位的Ultra用户，还迎来了一项实打实的变化——取消5小时使用限制。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1584540.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:3fa330069855",
-          "title": "OpenAI已将最新一轮融资目标从300亿美元下调至约200亿美元",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.723,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1584516.htm",
-          "published_at": "2026-10-31T07:40:14+00:00",
-          "summary": "<p>10月31日消息，据英国《金融时报》援引多名知情人士报道，ChatGPT开发商OpenAI已将最新一轮融资目标从300亿美元下调至约200亿美元，拟议估值也从此前的1.4万亿美元降至1.25万亿美元。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1584516.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:79749894ccfe",
-          "title": "AI硬件危机蔓延至电路板：PCB供应严重短缺 部分订单交货期延长至30个月",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.713,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1584508.htm",
-          "published_at": "2026-10-31T07:27:48+00:00",
-          "summary": "<p>人工智能数据中心建设热潮正在对全球电子产业供应链产生越来越广泛的影响。此前，市场已经经历了DRAM内存、NAND闪存、SSD和GPU等产品的供应紧张及价格上涨，如今连看似普通的印刷电路板（PCB）也开始出现严重短缺。随着PCB制造商将更多产能转向利润更高的AI服务器订单，传统PC、笔记本电脑和消费电子产品正在面临新的供应压力。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1584508.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        }
-      ]
-    },
-    {
-      "generated_at": "2026-10-31T21:44:47.119527+00:00",
-      "generated_ts": 1793483087.1195273,
-      "sources": {
-        "openai_blog": 50,
-        "the_verge": 10,
-        "techcrunch": 20,
-        "ars_technica": 20,
-        "qbitai": 10,
-        "tmtpost": 19,
-        "cnbeta": 50
-      },
-      "items": [
-        {
-          "id": "cnbeta:127e1bfe5b0a",
-          "title": "Anthropic收紧Claude使用边界 禁止逆向工程复刻现有游戏",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.756,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1584568.htm",
-          "published_at": "2026-10-31T17:14:38+00:00",
-          "summary": "<p>近段时间以来，借助 AI 克隆游戏、逆向工程与反编译的做法愈发流行，一批游戏项目几乎在一夜之间涌现，形成了一种小规模的“家庭作坊式”产业。这些项目类型多样，既有引发争议的《堡垒之夜》与《辐射》克隆作品，也有玩家自制的游戏主机移植版本。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1584568.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:d64456af4fb2",
-          "title": "英特尔将18A产能从Panther Lake转向至强服务器芯片以缓解供应紧张",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.699,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1584566.htm",
-          "published_at": "2026-10-31T16:06:25+00:00",
-          "summary": "<p>英特尔正把部分制造产能从消费级芯片上转移出来，以满足其至强（Xeon）服务器处理器的需求。在2026年第三季度财报电话会议上，公司表示将把俄勒冈州工厂的部分Intel 18A资源转换为Intel 3工艺，后者正是至强6“Granite Rapids”所采用的制程节点。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1584566.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        }
-      ]
-    },
     {
       "generated_at": "2026-11-01T06:26:32.761194+00:00",
       "generated_ts": 1793514392.7611938,
@@ -5312,6 +5192,171 @@
           "url": "https://www.cnbeta.com.tw/articles/tech/1588510.htm",
           "published_at": "2026-11-30T06:11:17+00:00",
           "summary": "<p>全球科技界和密码学界正被一则未经证实的消息搅动：一家前沿人工智能（AI）实验室可能已经攻破RSA-2048加密算法。这一算法被广泛应用于互联网通信、数字证书、身份认证及金融交易等领域，是现代信息安全体系的重要基础之一。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1588510.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        }
+      ]
+    },
+    {
+      "generated_at": "2026-12-01T02:41:40.869829+00:00",
+      "generated_ts": 1796092900.8698287,
+      "sources": {
+        "openai_blog": 50,
+        "the_verge": 10,
+        "techcrunch": 20,
+        "ars_technica": 20,
+        "qbitai": 10,
+        "tmtpost": 16,
+        "cnbeta": 50
+      },
+      "items": [
+        {
+          "id": "tmtpost:97f38dcc65d3",
+          "title": "【钛晨报】中国发布伦理指引规范智能机器人研发；中国对部分腿式机器人相关物项实施出口管制；大摩最新发声：新一轮上涨行情开启，应提高周期股以及高风险股票配置比例",
+          "source": "tmtpost",
+          "source_label": "钛媒体",
+          "importance": 2.722,
+          "url": "https://www.tmtpost.com/8223572.html",
+          "published_at": "2026-11-30T23:20:00+00:00",
+          "summary": "生物制造产业发展“十五五”规划发布；品胜旗舰店已下架全部充电宝；奈雪的茶回应网传创始人资不抵税：为不实信息；腾讯混元研究员谭旭加入智元机器人？智元：目前没有更多信息透露；DeepSeek招聘AI Agent方向实习生及全职员工；特朗普透露英伟达将推出两款全新芯片；Anthropic首席执行官：已将下一代模型的预训练推迟了至少六周；“2026中国企业500强”发布，千亿级企业扩容；12月5日起国内航线燃油附加费调整"
+        },
+        {
+          "id": "cnbeta:a413b4891d14",
+          "title": "英伟达宣布在以色列建设AI基础设施 2030年前部署逾20万颗芯片",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.672,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1588654.htm",
+          "published_at": "2026-11-30T22:41:14+00:00",
+          "summary": "<p>英伟达当地时间周一表示，<strong>未来四年将向以色列AI数据中心供应超过20万颗人工智能(AI)芯片，帮助该国扩充本土算力资源，以满足训练和运行AI模型的需求。</strong></p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1588654.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:f7cac0c143ba",
+          "title": "Anthropic推迟下一代AI模型发布 CEO呼吁政府必要时叫停人工智能开发",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.67,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1588648.htm",
+          "published_at": "2026-11-30T22:39:28+00:00",
+          "summary": "<p>Anthropic首席执行官Dario Amodei表示，公司已推迟下一代AI模型的发布，他呼吁赋予美国政府以安全为由暂时叫停先进AI系统开发的权力。Amodei周一发表了一篇涉及内容广泛的文章，其中列出了他认为美国议员在AI安全立法方面应优先处理的事项，包括要求开发商开展风险评估、让外部评估人员进驻AI公司，以及授权政府叫停能力已强大到难以轻易控制的模型的开发。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1588648.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:743a3d19caa5",
+          "title": "Google撤回争议性AI训练政策 用户搜索历史可与AI训练数据脱钩",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.265,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1588646.htm",
+          "published_at": "2026-11-30T16:57:56+00:00",
+          "summary": "<p>Google正在放弃今年早些时候宣布的一项颇具争议的政策调整。该政策原本允许这家科技巨头利用用户的搜索历史来训练其人工智能模型，除非用户彻底关闭搜索历史记录功能。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1588646.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:2777f37aea89",
+          "title": "Anthropic 为\"自进化\"AI 设定等待期 推迟下一代模型预训练",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.139,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1588624.htm",
+          "published_at": "2026-11-30T14:58:27+00:00",
+          "summary": "<p>据路透社报道，人工智能公司 Anthropic 首席执行官达里奥·阿莫代伊30日在其博客文章中宣布，公司将在部署任何新的前沿模型之前设置一段短暂的等待期，以提升未来 AI 模型的能力，此举体现了该公司对人工智能安全开发的坚持。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1588624.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:a0758e8e9a69",
+          "title": "OpenAI反问印度法院：训练不在印度，凭什么归你管？",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.044,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1588596.htm",
+          "published_at": "2026-11-30T13:24:36+00:00",
+          "summary": "<p>据路透社报道，OpenAI已向德里高等法院提出申请，主张印度版权法不应适用于在境外服务器上完成的AI模型训练，并要求法院推翻此前有关印度版权法适用范围的部分认定。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1588596.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:1c2099581028",
+          "title": "前OpenAI研究员：我觉得Anthropic不喜欢招中国人，这话说出来不太好但这是事实",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.894,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1588586.htm",
+          "published_at": "2026-11-30T10:45:47+00:00",
+          "summary": "<p>前OpenAI研究员威尔·德普（Will DePue）近日在一次内容广泛的访谈中，对当下流行的“末日囤货”风潮泼了一盆冷水。这位23岁的前沿AI从业者直言，那些为了应对可能出现的AI驱动反乌托邦而到偏远蒙大拿州买农场的人，其实大可不必——“你的威胁模型完全跑偏了。”</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1588586.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:f92b7bedd1ef",
+          "title": "前OpenAI研究员称Anthropic“不喜欢招中国人”",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.89,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1588580.htm",
+          "published_at": "2026-11-30T10:42:19+00:00",
+          "summary": "<p>前OpenAI研究员、Sora核心贡献者威尔·德普（Will DePue）在一档播客中声称，Anthropic“不喜欢招聘中国人”。这番言论出自《Sabrina Halper Show》发布的访谈节目《Inside the intelligence explosion》。主持人萨布丽娜·哈尔珀询问OpenAI与Anthropic是否仍存在根本区别，以及两家公司的员工能否相互流动。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1588580.htm\" target=\"_blank\"><strong>阅读全文</strong></"
+        },
+        {
+          "id": "openai_blog:fac010f77291",
+          "title": "Netomi unlocks the agentic web for the enterprise",
+          "source": "openai_blog",
+          "source_label": "openai_blog",
+          "importance": 1.748,
+          "url": "https://openai.com/business/customer-stories/netomi-2026",
+          "published_at": "2026-11-30T08:00:00+00:00",
+          "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it."
+        },
+        {
+          "id": "techcrunch:d6fbcc349334",
+          "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+          "source": "techcrunch",
+          "source_label": "TechCrunch",
+          "importance": 1.711,
+          "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+          "published_at": "2026-11-30T21:17:40+00:00",
+          "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement."
+        },
+        {
+          "id": "ars_technica:c9706c901884",
+          "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+          "source": "ars_technica",
+          "source_label": "Ars Technica",
+          "importance": 1.528,
+          "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+          "published_at": "2026-11-30T17:22:08+00:00",
+          "summary": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\""
+        },
+        {
+          "id": "cnbeta:858a40376d60",
+          "title": "Anthropic想要药物研发数据 但生物科技企业不愿拱手相让",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.505,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1588636.htm",
+          "published_at": "2026-11-30T16:51:26+00:00",
+          "summary": "<p>Anthropic首席执行官达里奥·阿莫代（Dario Amodei）毫不掩饰自己想要征服药物研发领域的雄心。今年春天，Anthropic在旧金山设立一间湿法实验室，用于开展药物发现实验。公司在X平台上招揽科研人员应聘。阿莫代也不放过任何机会宣扬他的观点：人工智能很快将攻克绝大多数疾病。在Anthropic估值万亿的IPO敲钟仪式上，他近期再次重申了这一看法。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1588636.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "techcrunch:f15f7b14aac8",
+          "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+          "source": "techcrunch",
+          "source_label": "TechCrunch",
+          "importance": 1.468,
+          "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+          "published_at": "2026-11-30T15:59:45+00:00",
+          "summary": "Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story."
+        },
+        {
+          "id": "cnbeta:f504cef36c9b",
+          "title": "黄仁勋表态：英伟达将强化AI芯片出口管制合规",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.43,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1588634.htm",
+          "published_at": "2026-11-30T15:04:46+00:00",
+          "summary": "<p>英伟达首席执行官黄仁勋近日宣布，公司计划&quot;强化&quot;用于阻止被禁国家获得其最先进人工智能芯片的合规、培训与运营流程。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1588634.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "qbitai:f4fcf48837be",
+          "title": "百川智能携手国家超算济南中心助力山东医疗健康数智化升级",
+          "source": "qbitai",
+          "source_label": "量子位",
+          "importance": 1.187,
+          "url": "https://www.qbitai.com/2026/11/513915.html",
+          "published_at": "2026-11-30T08:37:57+00:00",
+          "summary": "覆盖山东全省各级医疗卫生机构的省级医疗人工智能公共服务平台，正式迎来核心循证底座模型。"
         }
       ]
     }
