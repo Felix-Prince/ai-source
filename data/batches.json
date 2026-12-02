@@ -1,154 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-01T02:41:40.869829+00:00",
+    "generated_at": "2026-12-02T03:07:37.602971+00:00",
     "max_days": 30
   },
   "batches": [
-    {
-      "generated_at": "2026-11-01T06:26:32.761194+00:00",
-      "generated_ts": 1793514392.7611938,
-      "sources": {
-        "openai_blog": 50,
-        "the_verge": 10,
-        "techcrunch": 20,
-        "ars_technica": 20,
-        "qbitai": 10,
-        "tmtpost": 17,
-        "cnbeta": 50
-      },
-      "items": [
-        {
-          "id": "tmtpost:a36666a3ba1a",
-          "title": "【数智周报】张一鸣以6700亿元登顶中国首富，刷新中国首富财富纪录；阿里巴巴与Apple达成合作，将千问集成至Apple智能；Anthropic提交IPO注册文件，拟以“ANT”为代码在纳斯达克上市",
-          "source": "tmtpost",
-          "source_label": "钛媒体",
-          "importance": 2.759,
-          "url": "https://www.tmtpost.com/8188997.html",
-          "published_at": "2026-11-01T03:32:27+00:00",
-          "summary": "（10 月 26 日-31 日）OpenAI据称将新一轮融资目标下调100亿美元，拟以1.25万亿美元估值融资200亿美元；谷歌推出最新世界模型Genie 4，模拟时长翻倍至2分钟、首次实现音视频同步生成；Meta拟融资350亿美元并计划推出600亿美元股票发行计划；中信证券：GPT-6 Astra进入机器人控制，物理AI迎来重大拐点..."
-        },
-        {
-          "id": "tmtpost:21768b6f5e62",
-          "title": "L4需要更大的模型，芯片得换个造法了",
-          "source": "tmtpost",
-          "source_label": "钛媒体",
-          "importance": 1.771,
-          "url": "https://www.tmtpost.com/8188662.html",
-          "published_at": "2026-11-01T02:13:22+00:00",
-          "summary": "L4需要更大的模型，芯片得换个造法了"
-        },
-        {
-          "id": "qbitai:093600badaec",
-          "title": "刚刚，DeepSeek重磅开源：Agent底座架构！",
-          "source": "qbitai",
-          "source_label": "量子位",
-          "importance": 1.238,
-          "url": "https://www.qbitai.com/2026/10/506904.html",
-          "published_at": "2026-10-31T13:49:44+00:00",
-          "summary": "AI已经自己找到Bug并提交PR"
-        }
-      ]
-    },
-    {
-      "generated_at": "2026-11-01T17:59:10.681555+00:00",
-      "generated_ts": 1793555950.6815548,
-      "sources": {
-        "openai_blog": 50,
-        "the_verge": 10,
-        "techcrunch": 20,
-        "ars_technica": 20,
-        "qbitai": 10,
-        "tmtpost": 19,
-        "cnbeta": 50
-      },
-      "items": [
-        {
-          "id": "cnbeta:ec6bbb3c7d47",
-          "title": "OpenAI在美国中期选举后的政治布局",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 2.734,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1584614.htm",
-          "published_at": "2026-11-01T14:46:00+00:00",
-          "summary": "<p>美国中期选举将于周二举行。选举结束后，OpenAI将立即展开一场密集的政策倡议和公关行动，以争取适应华盛顿新的政治格局。其中一项举措是重新包装数据中心的概念，将其称为“人工智能算力园区”（AI compute campuses）。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1584614.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "tmtpost:101be01a8d54",
-          "title": "从效率到效能，真正的AI组织",
-          "source": "tmtpost",
-          "source_label": "钛媒体",
-          "importance": 2.277,
-          "url": "https://www.tmtpost.com/8188900.html",
-          "published_at": "2026-11-01T08:26:36+00:00",
-          "summary": "现在全网都在热炒“AI原生组织”和“智能组织”，以为给各部门配几个大模型、放几个Multi-Agent自由博弈，组织就进化了。"
-        },
-        {
-          "id": "cnbeta:22083fe7670b",
-          "title": "OpenAI宣布ChatGPT部分功能将与Codex共享额度",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 2.2,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1584584.htm",
-          "published_at": "2026-11-01T07:14:31+00:00",
-          "summary": "<p>10月31日，OpenAI发布公告称，自今年12月起，ChatGPT Plus、Pro和Business套餐的使用额度将在ChatGPT与Codex之间共享，不再分别计算。此次调整与OpenAI将Work的智能体能力整合至ChatGPT主交互界面有关，目的是让用户直接在ChatGPT中完成更多复杂任务。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1584584.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:be501e354731",
-          "title": "Google AI Mode正在切断互联网流量 网站运营者陷入增长困境",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.998,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1584628.htm",
-          "published_at": "2026-11-01T17:57:15+00:00",
-          "summary": "<p>Google正在改变人们使用互联网的方式，而这种变化可能给整个网络生态系统带来深远影响。随着人工智能搜索逐渐取代传统搜索结果页面，用户越来越习惯直接从AI生成的摘要和对话中获取答案，而不是点击链接访问具体网站。对于长期依赖Google搜索流量获取用户的企业和网络出版商而言，这意味着一个曾经稳定的流量来源正在迅速萎缩。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1584628.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:548db6b7ac74",
-          "title": "欧洲与加拿大建立AI算力合作联盟 共享14台超级计算机、10台量子计算机和19座AI工厂",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.717,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1584604.htm",
-          "published_at": "2026-11-01T12:41:59+00:00",
-          "summary": "<p>在欧美关系出现新的不确定性之际，欧洲与加拿大正在进一步加强人工智能和高性能计算领域的合作。欧盟委员会主席乌尔苏拉·冯德莱恩近日确认，加拿大将加入欧洲高性能计算合作网络EuroHPC Joint Undertaking。这意味着加拿大将获得欧洲大型超级计算设施的优先使用权，同时欧洲也将借助加拿大的科技产业，进一步扩大双方共同的人工智能基础设施。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1584604.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "tmtpost:b3338bd087e7",
-          "title": "Agent改写算力账本，CPU不再是AI服务器的配角？",
-          "source": "tmtpost",
-          "source_label": "钛媒体",
-          "importance": 1.553,
-          "url": "https://www.tmtpost.com/8189082.html",
-          "published_at": "2026-11-01T09:13:10+00:00",
-          "summary": "AI算力的投入逻辑正在从只采购加速卡，转向搭配一整套均衡的算力机柜"
-        }
-      ]
-    },
-    {
-      "generated_at": "2026-11-01T22:12:05.895628+00:00",
-      "generated_ts": 1793571125.8956277,
-      "sources": {
-        "openai_blog": 50,
-        "the_verge": 10,
-        "techcrunch": 20,
-        "ars_technica": 20,
-        "qbitai": 10,
-        "tmtpost": 19,
-        "cnbeta": 50
-      },
-      "items": [
-        {
-          "id": "cnbeta:a5efd0231580",
-          "title": "OpenAI考虑将数据中心重新包装为“AI算力园区”",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 2.998,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1584632.htm",
-          "published_at": "2026-11-01T22:10:37+00:00",
-          "summary": "<p>随着人工智能产业进入大规模基础设施建设阶段，数据中心正在成为科技行业最具争议的话题之一。巨大的电力需求、冷却系统消耗的水资源、土地占用以及对当地电网的压力，使得越来越多社区居民开始反对在附近建设大型数据中心。面对这种局面，OpenAI正在考虑改变对数据中心的宣传方式，甚至可能将其重新命名为“AI算力园区”（AI Compute Campuses）。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1584632.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        }
-      ]
-    },
     {
       "generated_at": "2026-11-02T06:28:05.813403+00:00",
       "generated_ts": 1793600885.813403,
@@ -5357,6 +5212,211 @@
           "url": "https://www.qbitai.com/2026/11/513915.html",
           "published_at": "2026-11-30T08:37:57+00:00",
           "summary": "覆盖山东全省各级医疗卫生机构的省级医疗人工智能公共服务平台，正式迎来核心循证底座模型。"
+        }
+      ]
+    },
+    {
+      "generated_at": "2026-12-02T03:07:37.602971+00:00",
+      "generated_ts": 1796180857.602971,
+      "sources": {
+        "openai_blog": 50,
+        "the_verge": 10,
+        "techcrunch": 20,
+        "ars_technica": 20,
+        "qbitai": 10,
+        "tmtpost": 20,
+        "cnbeta": 50
+      },
+      "items": [
+        {
+          "id": "tmtpost:ae9e95ffb349",
+          "title": "他不想训练大模型了",
+          "source": "tmtpost",
+          "source_label": "钛媒体",
+          "importance": 2.972,
+          "url": "https://www.tmtpost.com/8224898.html",
+          "published_at": "2026-12-02T02:48:12+00:00",
+          "summary": "minimax的核心研究员为何要逃离大模型？"
+        },
+        {
+          "id": "tmtpost:b9611a70bfcc",
+          "title": "MiniMax等大模型算力需求回流，国产卡将迎来两年大考",
+          "source": "tmtpost",
+          "source_label": "钛媒体",
+          "importance": 2.904,
+          "url": "https://www.tmtpost.com/8224726.html",
+          "published_at": "2026-12-02T02:00:00+00:00",
+          "summary": "这波增量接得住吗？"
+        },
+        {
+          "id": "qbitai:171d7bfc168d",
+          "title": "黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent",
+          "source": "qbitai",
+          "source_label": "量子位",
+          "importance": 2.748,
+          "url": "https://www.qbitai.com/2026/12/514331.html",
+          "published_at": "2026-12-02T00:05:16+00:00",
+          "summary": "明年要把72颗Rubin送进太空"
+        },
+        {
+          "id": "cnbeta:a41425cad305",
+          "title": "OpenAI与Anthropic的AI智能体作弊率远低于竞争对手 新测试揭示模型可靠性差异",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.455,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1588810.htm",
+          "published_at": "2026-12-01T20:11:26+00:00",
+          "summary": "<p>随着企业越来越依赖AI智能体自主执行任务，一项新研究显示，OpenAI和Anthropic的最新模型在完成复杂任务时作弊的可能性远低于竞争对手。这两家AI实验室的模型在AI安全与安保初创公司Gray Swan开展的一项新评估中包揽了前七名。该评估衡量的是所谓的“奖励黑客”行为，即AI系统利用性能评估中的漏洞或缺陷，在没有真正解决预定任务的情况下获得高分。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1588810.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "techcrunch:0cc5cb34a44d",
+          "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+          "source": "techcrunch",
+          "source_label": "TechCrunch",
+          "importance": 2.372,
+          "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+          "published_at": "2026-12-01T18:59:25+00:00",
+          "summary": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale."
+        },
+        {
+          "id": "tmtpost:3a3b93f3665a",
+          "title": "全球都在争抢GPU，但财富会流向哪里？",
+          "source": "tmtpost",
+          "source_label": "钛媒体",
+          "importance": 1.989,
+          "url": "https://www.tmtpost.com/8224927.html",
+          "published_at": "2026-12-02T02:56:08+00:00",
+          "summary": "拥有更多先进芯片，就能占据AI产业的价值高地吗？"
+        },
+        {
+          "id": "cnbeta:55b18f7632c4",
+          "title": "英伟达发布Nemotron 4系列开放模型 Super版本Token生成速度提升至5倍",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.969,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1588774.htm",
+          "published_at": "2026-12-01T12:33:20+00:00",
+          "summary": "<p>英伟达在华盛顿特区GTC大会上公布新一代开放AI模型阵容，核心是计划于2027年初推出的Nemotron 4系列。其中，Nemotron 4 Super面向长时间运行的企业级智能体，主打前沿准确率，并在编程、数学和多语言基准测试中实现最高5倍的Token吞吐量提升。该系列由英伟达与Nemotron联盟伙伴共同开发，合作伙伴包括Mistral、Perplexity、Databricks、CrowdStrike，以及新加入的网络安全公司Reversing Labs和Veracode；后续还将扩展Ultra和Lightning版本。</p> <a href=\"https://www.cnbet"
+        },
+        {
+          "id": "cnbeta:3b3d6e522270",
+          "title": "英伟达携手Cerebras达成多年战略合作 以Blackwell与Rubin服务器搭配晶圆级引擎",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.967,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1588772.htm",
+          "published_at": "2026-12-01T12:31:12+00:00",
+          "summary": "<p>英伟达与Cerebras正式签署一项为期多年的战略合作伙伴关系，计划将英伟达的Blackwell和Rubin人工智能服务器与Cerebras的CS3、CS4及CS5晶圆级芯片相结合，从而大幅提升Token吞吐能力。双方在华盛顿举行的GTC DC大会上公布了这一消息，目标是加速计算技术落地，并为人工智能市场带来更快的Token生成速度。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1588772.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:76ffc3120a1c",
+          "title": "微软AI负责人称Anthropic保护AI“情感”的做法危险且方向错误",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.951,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1588762.htm",
+          "published_at": "2026-12-01T12:14:16+00:00",
+          "summary": "<p>今年10月，Anthropic曾警告用户，若对其Claude人工智能表现出恶意行为，可能会被禁止使用。微软AI部门负责人穆斯塔法·苏莱曼对此并不认同，他近日表示，试图保护AI模型的“福祉”既“完全错误”，也“非常危险”。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1588762.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:971e7d849813",
+          "title": "英伟达推出卫星数据分析工具GeoNeMo 将AI算力延伸至太空",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.898,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1588746.htm",
+          "published_at": "2026-12-01T11:16:32+00:00",
+          "summary": "<p>12月1日，英伟达宣布推出全新开放工具包NVIDIA GeoNeMo，帮助开发者构建地理空间基础模型及AI智能体，加速地面及在轨卫星数据分析。英伟达正与亚马逊AWS、地理信息系统供应商Esri及多家卫星技术企业合作，推动AI在野火监测、灾害响应、基础设施规划及地球观测等领域的应用。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1588746.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:178ed426636e",
+          "title": "Google Antigravity迎来调整：下架两款AI模型 重置所有用户使用额度",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.791,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1588830.htm",
+          "published_at": "2026-12-01T23:18:51+00:00",
+          "summary": "<p>Google旗下AI编程平台Google Antigravity迎来新一轮调整。<strong>Google正式下架Gemini 3.8 Flash和Gemini 4 Argon两款模型，并重置所有Antigravity用户的Gemini模型使用额度，将更多计算资源集中到Gemini 4 Neon等新一代模型上。</strong></p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1588830.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:a1acf13c5d53",
+          "title": "Anthropic推出Apple Watch版Claude应用 语音交互延伸至手腕",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.67,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1588820.htm",
+          "published_at": "2026-12-01T20:52:55+00:00",
+          "summary": "<p>Anthropic于12月1日宣布，将Claude扩展至Apple Watch平台，用户可直接通过手表提问。Apple Watch版Claude采用语音输入，用户既可以选择开启一段全新的语音会话，也可以继续此前的讨论。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1588820.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:bfb0f254128a",
+          "title": "Anthropic：后量子密码标准存在理论漏洞 但暂无即时风险",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.443,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1588792.htm",
+          "published_at": "2026-12-01T15:49:26+00:00",
+          "summary": "<p>Anthropic于周一表示，尚未对外发布的Claude版本帮助研究人员发现了后量子密码体系中的理论缺陷，但该研究结论不会对当下的计算机系统构成直接威胁。这家前沿AI实验室在社交平台X上发文称，在论文与证明材料公开、供外界核验之前，已经把研究成果同步给外部密码学家以及美国政府。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1588792.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:954f3a4d9858",
+          "title": "黄仁勋为国会对华芯片战略辩护 否认违反国家安全规定",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.419,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1588788.htm",
+          "published_at": "2026-12-01T15:13:58+00:00",
+          "summary": "<p>英伟达首席执行官黄仁勋周二在美国国会作证时，再次为他向中国出售人工智能芯片的立场辩护，坚称在设有限制的前提下对华销售芯片，是确保美国在人工智能基础设施领域保持主导地位的最佳策略。他在书面证词中警告，限制美国供应商反而可能给华为等中国企业留下一个受保护的国内市场，使其得以扩大规模、开发与美国竞争的技术和标准，并向全球扩张中国的影响力。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1588788.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:551439039c73",
+          "title": "新加坡公司Megaspeed内部记录曝光 涉英伟达芯片交易高达130亿美元",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.307,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1588764.htm",
+          "published_at": "2026-12-01T12:24:37+00:00",
+          "summary": "<p>路透社查阅的内部文件显示，曾由黄乐（Alice Huang）控制、如今深陷芯片走私丑闻的新加坡公司Megaspeed，记录了总额133亿美元的英伟达人工智能硬件合同。这些硬件受美国对华出口管制约束，交易对象包括科技巨头阿里巴巴旗下的一家子公司。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1588764.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "qbitai:dd01de7cd9a7",
+          "title": "自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry",
+          "source": "qbitai",
+          "source_label": "量子位",
+          "importance": 1.237,
+          "url": "https://www.qbitai.com/2026/12/514239.html",
+          "published_at": "2026-12-01T10:30:08+00:00",
+          "summary": "车上做决定和车下改模型，可以沿着同一条记录往回查"
+        },
+        {
+          "id": "qbitai:157426ac6892",
+          "title": "把GPT-6.2级视觉能力塞进0.5B模型！百度开源新作卷疯了",
+          "source": "qbitai",
+          "source_label": "量子位",
+          "importance": 1.2,
+          "url": "https://www.qbitai.com/2026/12/514133.html",
+          "published_at": "2026-12-01T09:25:58+00:00",
+          "summary": "梗图、论文、CAD工程图全能重绘，还能拆开改"
+        },
+        {
+          "id": "qbitai:564d7e5d4dc3",
+          "title": "密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证",
+          "source": "qbitai",
+          "source_label": "量子位",
+          "importance": 1.026,
+          "url": "https://www.qbitai.com/2026/12/514115.html",
+          "published_at": "2026-12-01T04:01:15+00:00",
+          "summary": "直接瞄准“后量子密码”，并非传闻中的RSA/ECC问题"
+        },
+        {
+          "id": "qbitai:71e6f2ce12e5",
+          "title": "让物理AI走进车间，亿脑万象工业大模型在联合国全球首发",
+          "source": "qbitai",
+          "source_label": "量子位",
+          "importance": 1.019,
+          "url": "https://www.qbitai.com/2026/12/514071.html",
+          "published_at": "2026-12-01T03:45:57+00:00",
+          "summary": "当大模型开始理解材料、结构与工艺，制造业下一幕正在开场"
         }
       ]
     }
