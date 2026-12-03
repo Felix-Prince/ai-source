@@ -1,344 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-02T03:07:37.602971+00:00",
+    "generated_at": "2026-12-03T07:52:47.375857+00:00",
     "max_days": 30
   },
   "batches": [
-    {
-      "generated_at": "2026-11-02T06:28:05.813403+00:00",
-      "generated_ts": 1793600885.813403,
-      "sources": {
-        "openai_blog": 50,
-        "the_verge": 10,
-        "techcrunch": 20,
-        "ars_technica": 20,
-        "qbitai": 10,
-        "tmtpost": 18,
-        "cnbeta": 50
-      },
-      "items": [
-        {
-          "id": "cnbeta:13465f911e58",
-          "title": "千禧年数学难题被AI一周攻克 陶哲轩却说整个学科正面临危机",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 2.988,
-          "url": "https://www.cnbeta.com.tw/articles/science/1584672.htm",
-          "published_at": "2026-11-02T06:19:49+00:00",
-          "summary": "<p>《纽约客》杂志近日刊发特稿，记录了2026年人工智能给基础数学界带来的剧烈震荡。随着OpenAI与Anthropic接连攻克多项世纪数学难题，菲尔兹奖得主陶哲轩与多位顶尖学者开始呼吁学界踩下刹车，警惕人类数学直觉与学术生态在算力狂飙中遭到破坏。</p> <a href=\"https://www.cnbeta.com.tw/articles/science/1584672.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:84b471f3a5c2",
-          "title": "OpenAI宣布额度新规：ChatGPT与Codex共用 即时聊天不限量",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 2.981,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1584666.htm",
-          "published_at": "2026-11-02T06:14:42+00:00",
-          "summary": "<p>OpenAI近日向用户发送通知称，随着ChatGPT“聊天”和“工作”功能整合，未来几周内，用户使用ChatGPT和Codex将共用同一份额度。根据OpenAI帮助中心的说明，这一变化将从<strong>12月</strong>开始，适用于<strong>Plus、Pro和Business套餐</strong>。额度消耗取决于用户选择的模型和执行的任务，通常情况下，更高级的模型和更复杂的任务会消耗更多额度。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1584666.htm\" target=\"_blank\"><strong>阅"
-        },
-        {
-          "id": "cnbeta:42108939a191",
-          "title": "Claude发现潜伏在Linux内核中长达11年的严重漏洞",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 2.968,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1584658.htm",
-          "published_at": "2026-11-02T06:06:04+00:00",
-          "summary": "<p>Anthropic近日发布的安全研究披露，其内部未发布的Claude模型在系统性测试中，发现了一个潜伏在Linux内核中长达11年的严重漏洞。该漏洞编号CVE-2026-98432，CVSS严重性评分高达9.8分，属于远程代码执行级别的最高危漏洞。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1584658.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:e0eb2d085699",
-          "title": "OpenAI即将发布新模型？GPT-6.2 Astra曝光",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 2.946,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1584646.htm",
-          "published_at": "2026-11-02T05:50:11+00:00",
-          "summary": "<p>11月2日，多位用户在X发帖称，OpenAI似乎已经开始测试GPT-6.2 Astra模型。目前，OpenAI公开发布的最新模型为GPT-6.1 Terra，还没有推出GPT-6.1 Astra。跟踪AI模型最新动态的X用户Token Gremlin发帖称，OpenAI正在悄悄对一个名为GPT-6.2 Astra的新版本进行A/B测试，而该型号已经出现在Codex的使用情况统计数据中。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1584646.htm\" target=\"_blank\"><strong>阅读全文</strong"
-        },
-        {
-          "id": "cnbeta:2ad9dca95509",
-          "title": "韩国将向AI、数据中心投资21.3万亿韩元 4.6万亿押注自研顶尖大模型",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 2.92,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1584636.htm",
-          "published_at": "2026-11-02T05:31:37+00:00",
-          "summary": "<p>韩国总统李在明周一表态，将对人工智能及其他未来增长引擎产业加大力度投入，以此提振韩国经济潜在增速，落实他所提出的“全民共享增长”目标。李在明在国会发表讲话时作出上述承诺，同时呼吁朝野两党协力，推动2027年度预算案顺利通过。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1584636.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:9f5113f8cbf4",
-          "title": "奔驰新款长轴E级车上市：首次搭载中国团队开发的AI座舱",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.973,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1584654.htm",
-          "published_at": "2026-11-02T06:00:05+00:00",
-          "summary": "<p>11月2日，2026年款梅赛德斯-奔驰长轴距E级车今日上市，起售价为42.38万元。新车率先搭载由奔驰中国研发团队主导、独立开发的全新AI智能座舱，车载虚拟助手融合豆包AI大模型，新增声纹识别等功能。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1584654.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "tmtpost:388a25419ed1",
-          "title": "Kimi 半年三次道歉：模型越强，生意却越难做？",
-          "source": "tmtpost",
-          "source_label": "钛媒体",
-          "importance": 1.914,
-          "url": "https://www.tmtpost.com/8189784.html",
-          "published_at": "2026-11-02T04:56:23+00:00",
-          "summary": "Kimi这次为何栽在“烧额度”上？"
-        },
-        {
-          "id": "qbitai:4a74cd32f7f2",
-          "title": "GPT-6.2 Astra开启灰测！Claude Mythos 5.5同日曝光",
-          "source": "qbitai",
-          "source_label": "量子位",
-          "importance": 1.888,
-          "url": "https://www.qbitai.com/2026/11/507082.html",
-          "published_at": "2026-11-02T04:28:53+00:00",
-          "summary": "HuggingFace疑似泄露权重已被下5000次"
-        },
-        {
-          "id": "tmtpost:c789a4d105a1",
-          "title": "PPTV创始人再创业做“算力版滴滴”，日均消耗token超万亿，却难赚到钱？",
-          "source": "tmtpost",
-          "source_label": "钛媒体",
-          "importance": 1.795,
-          "url": "https://www.tmtpost.com/8189387.html",
-          "published_at": "2026-11-02T02:43:00+00:00",
-          "summary": "是真风口，还是假热闹？"
-        }
-      ]
-    },
-    {
-      "generated_at": "2026-11-02T21:49:00.695273+00:00",
-      "generated_ts": 1793656140.6952727,
-      "sources": {
-        "openai_blog": 50,
-        "the_verge": 10,
-        "techcrunch": 20,
-        "ars_technica": 20,
-        "qbitai": 10,
-        "tmtpost": 19,
-        "cnbeta": 50
-      },
-      "items": [
-        {
-          "id": "the_verge:b628aad82e09",
-          "title": "Anthropic clamps down on Claude’s AI video game clones",
-          "source": "the_verge",
-          "source_label": "The Verge",
-          "importance": 2.76,
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1024632/anthropic-claude-ai-video-game-clones",
-          "published_at": "2026-11-02T18:56:02+00:00",
-          "summary": "Anthropic has updated Claude Code's system prompt to prevent the AI tool from being used to recreate existing video games, as reported by Tom's Hardware. Retro gaming is currently being overrun with AI-made decompilations, recompilations, and ports, but while Anthropic will still let people use Clau"
-        },
-        {
-          "id": "tmtpost:75575c481434",
-          "title": "Qwen on China’s iPhones Is Less About Cloud Tokens Than Checkout",
-          "source": "tmtpost",
-          "source_label": "钛媒体",
-          "importance": 2.145,
-          "url": "https://www.tmtpost.com/8190486.html",
-          "published_at": "2026-11-02T10:12:05+00:00",
-          "summary": "Apple will let mainland users add Alibaba’s Qwen as an optional system extension. List-price inference looks too small to move Alibaba’s cloud results. The real stake is whether shopping and payment intent still opens inside Alibaba’s world."
-        },
-        {
-          "id": "cnbeta:c107561713ff",
-          "title": "嫌YouTube推荐太烂 AI大神卡帕西用2小时“手搓”出替代网站",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 2.081,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1584700.htm",
-          "published_at": "2026-11-02T09:09:07+00:00",
-          "summary": "<p>前特斯拉AI总监、OpenAI联合创始成员安德烈·卡帕西（Andrej Karpathy）近日发布了一个名为HackerTube的周末项目。他因为不满YouTube的算法推荐，利用Anthropic旗下AI编程工具Claude Code，从科技社区Hacker News过去20年的4300万条评论中筛选出6454个被用户反复推荐的视频，并搭建了一个全新的视频推荐网站。整个过程仅耗时约2小时。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1584700.htm\" target=\"_blank\"><strong>阅读全文</str"
-        },
-        {
-          "id": "cnbeta:1d5a6ac02092",
-          "title": "Anthropic：不许恶意对待Claude 这无关它有没有情绪",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 2.075,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1584696.htm",
-          "published_at": "2026-11-02T09:03:22+00:00",
-          "summary": "<p>10月初，AI巨头Anthropic在用户使用协议中新增条款。除了禁止用户利用Claude研发生物武器、售卖违禁药品之外，新增了一条规定：用户不得“持续、无必要地对模型实施辱骂、恶意对待行为”。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1584696.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "qbitai:48ee77a42df6",
-          "title": "OpenAI重写大模型法则，第一条：忠于人类！！",
-          "source": "qbitai",
-          "source_label": "量子位",
-          "importance": 1.982,
-          "url": "https://www.qbitai.com/2026/11/507225.html",
-          "published_at": "2026-11-02T07:27:54+00:00",
-          "summary": "新版“机器人三定律”。"
-        },
-        {
-          "id": "cnbeta:8287818cff6f",
-          "title": "A社/O社/谷歌/微软联合起草拒绝AI训练声明 网站只需要添加声明即可阻止",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.929,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1584678.htm",
-          "published_at": "2026-11-02T06:31:41+00:00",
-          "summary": "<p>Google、微软、OpenAI 以及 Anthropic 正在支持新的 AI 训练偏好声明，该声明允许网站通过修改 robots.txt 表明是否允许内容被 AI 公司用于训练模型。按照该草案，网站管理员只需要添加一组规则就可以向多家支持该规则的 AI 公司表达声明。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1584678.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "techcrunch:84616a8176b7",
-          "title": "New York Times and other outlets sue web browser Brave over alleged content scraping",
-          "source": "techcrunch",
-          "source_label": "TechCrunch",
-          "importance": 1.861,
-          "url": "https://techcrunch.com/2026/11/02/new-york-times-and-other-outlets-sue-web-browser-brave-over-alleged-content-scraping/",
-          "published_at": "2026-11-02T19:19:17+00:00",
-          "summary": "The New York Times is suing privacy-focused web browser company Brave for allegedly scraping the outlet’s copyrighted content and unlawfully distributing it to its own customers, like Anthropic and Perplexity."
-        },
-        {
-          "id": "cnbeta:c0c676d79b2e",
-          "title": "Anthropic IPO前营收猛增 第三季度已达上年同期12倍",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.663,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1584758.htm",
-          "published_at": "2026-11-02T15:25:26+00:00",
-          "summary": "<p>截至9月30日，Anthropic PBC第三季度营收接近170亿美元，是上年同期的12倍左右，这势将进一步推高市场对这家人工智能实验室可能创纪录IPO的期待。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1584758.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:69f3e2e6f034",
-          "title": "OpenAI承诺：极端天气下 旗下美国数据中心可削减用电负荷",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.6,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1584742.htm",
-          "published_at": "2026-11-02T14:05:06+00:00",
-          "summary": "<p>OpenAI承诺，在美国由其直接投建的数据中心园区，当极端天气或其他紧急情况造成电网承压时，将主动降低用电量。正当AI算力中心的高耗电问题引发公众与政界反对、拖累行业扩张计划之际，OpenAI正推进自建数据中心。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1584742.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "techcrunch:fdfdd9fe0305",
-          "title": "OpenAI is finally merging ChatGPT’s Chat and Work tabs",
-          "source": "techcrunch",
-          "source_label": "TechCrunch",
-          "importance": 1.594,
-          "url": "https://techcrunch.com/2026/11/02/openai-is-finally-merging-chatgpts-chat-and-work-tabs/",
-          "published_at": "2026-11-02T13:57:53+00:00",
-          "summary": "OpenAI said that ChatGPT and Codex will draw usage from the same allocation pool after this change."
-        },
-        {
-          "id": "cnbeta:6464f9af8040",
-          "title": "韩国出口额逼近万亿美元大关 AI存储芯片热潮成最大推手",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.529,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1584732.htm",
-          "published_at": "2026-11-02T12:31:01+00:00",
-          "summary": "<p>受全球人工智能产业持续扩张带动，韩国出口表现迎来历史性突破。韩国政府最新公布的数据显示，今年10月韩国出口额达到1152.8亿美元，同比增长93.7%，创下历史第二高单月纪录，仅次于9月份的表现。随着出口持续强劲增长，今年前10个月韩国累计出口额已达到9300亿美元，距离全年突破1万亿美元大关仅剩约700亿美元。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1584732.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:8b19a1bd1ceb",
-          "title": "谷歌能源负责人：太空数据中心成本最高可达地面的100倍",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.383,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1584694.htm",
-          "published_at": "2026-11-02T09:02:48+00:00",
-          "summary": "<p>谷歌数据中心能源负责人本周表示，太空数据中心的成本最高可能达到地面数据中心的100倍。谷歌自身正在轨道上测试AI服务器芯片，此番表态，给火热的太空算力概念泼了一盆现实冷水。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1584694.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:a88f7c9bc035",
-          "title": "ChatGPT将加强暴力内容限制 若用户反复出现危险对话则可能会被封号",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.292,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1584682.htm",
-          "published_at": "2026-11-02T06:41:00+00:00",
-          "summary": "<p>OpenAI 日前宣布将在未来几周内加强 ChatGPT 对暴力相关内容的限制，为未成年人用户增加武器和安全系统信息方面的保护。根据新措施，当对话显示用户持续关注暴力或严重伤害他人的想法时，ChatGPT 可以自行结束对话，若多次因此类问题被结束对话，甚至账号都会被封禁。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1584682.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        }
-      ]
-    },
-    {
-      "generated_at": "2026-11-03T07:00:03.666729+00:00",
-      "generated_ts": 1793689203.6667295,
-      "sources": {
-        "openai_blog": 50,
-        "the_verge": 10,
-        "techcrunch": 20,
-        "ars_technica": 20,
-        "qbitai": 10,
-        "tmtpost": 16,
-        "cnbeta": 50
-      },
-      "items": [
-        {
-          "id": "tmtpost:06570a716fdc",
-          "title": "【钛晨报】联手稳市场，三部门最新部署；六大行大额存单全部重启发行；中上协：前三季度境内股票市场上市公司合计实现归母净利润5.1万亿元，同比增长8.5%",
-          "source": "tmtpost",
-          "source_label": "钛媒体",
-          "importance": 2.404,
-          "url": "https://www.tmtpost.com/8190922.html",
-          "published_at": "2026-11-02T23:20:00+00:00",
-          "summary": "Meta与中国企业合作开发人形机器人？傅利叶回应；度小满与香港科技大学联合发布轩辕4.5金融大模型；比亚迪王朝10月销售20.3万辆，同比增长13.6%；Anthropic第三季度营收同比增长1127%；中国证监会：研究推出股债恒定比例等多资产指数基金，丰富场外中低波动型产品；金融法草案二审稿充实金融消费者、投资者保护相关内容；《民航绿色发展“十五五”实施方案》印发；央行：将于11月3日开展证券、基金、保险公司互换便利操作，申请额度超1000亿元；香港交易所旗下衍生产品结算所现接受中国国债、政策性银行债券及财政部债券作抵押品；迈威尔将以全股票交易收购光迅科技Lumentum，交易完成后后者股东"
-        },
-        {
-          "id": "cnbeta:1158c702ac9a",
-          "title": "OpenAI将停用旧版ChatGPT Classic应用 合并聊天和工作标签页",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.95,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1584812.htm",
-          "published_at": "2026-11-03T06:07:54+00:00",
-          "summary": "<p>据科技网站9to5mac报道，OpenAI已通知仍在使用旧版ChatGPT Classic应用的用户，该应用将很快停用。同时，OpenAI也正在准备将聊天(Chat)和工作(Work)合并为一个统一的界面。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1584812.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "tmtpost:9f0318f238cd",
-          "title": "不与大模型对抗，星尘智能想用AOS接住通用智能的红利",
-          "source": "tmtpost",
-          "source_label": "钛媒体",
-          "importance": 1.793,
-          "url": "https://www.tmtpost.com/8191171.html",
-          "published_at": "2026-11-03T03:13:20+00:00",
-          "summary": "投降or对抗？星尘智能决定选第三条路：保持开放，既要又要。"
-        },
-        {
-          "id": "qbitai:a9f0847dcced",
-          "title": "MIT：GPT-6 Astra能直接修改Qwen权重，数学能力暴涨6倍",
-          "source": "qbitai",
-          "source_label": "量子位",
-          "importance": 1.729,
-          "url": "https://www.qbitai.com/2026/11/507322.html",
-          "published_at": "2026-11-03T01:57:30+00:00",
-          "summary": "指令执行能力也同步提升"
-        },
-        {
-          "id": "qbitai:033e9d941c2c",
-          "title": "爱诗科技PixVerse 与 OpenAI 共同推出产品集成和创作者教育计划，高效打通 AI 创意全流程",
-          "source": "qbitai",
-          "source_label": "量子位",
-          "importance": 1.72,
-          "url": "https://www.qbitai.com/2026/11/507313.html",
-          "published_at": "2026-11-03T01:46:55+00:00",
-          "summary": "近日，爱诗科技（AIsphere）旗下模型和开放平台PixVerse 与 OpenAI 宣布开启深度合作"
-        },
-        {
-          "id": "techcrunch:f16256b17fda",
-          "title": "Y Combinator’s Garry Tan uses AI agents so much, he spends up to $200K a year on tokens",
-          "source": "techcrunch",
-          "source_label": "TechCrunch",
-          "importance": 1.662,
-          "url": "https://techcrunch.com/2026/11/02/y-combinators-garry-tan-uses-ai-agents-so-much-he-spends-up-to-200k-a-year-on-tokens/",
-          "published_at": "2026-11-03T00:35:52+00:00",
-          "summary": "Y Combinator Garry Tan has jokingly admitted that he's suffered from \"cyber psychosis” and barely sleeps sometimes because he’s so excited to be working with his AI agents. On a new episode of Walter Isaacson’s podcast, The Builders, Tan put a price tag on his passion."
-        },
-        {
-          "id": "techcrunch:577e89226cc6",
-          "title": "Anthropic warns that it’s very close to RSI capability, aka self-building AI",
-          "source": "techcrunch",
-          "source_label": "TechCrunch",
-          "importance": 1.553,
-          "url": "https://techcrunch.com/2026/11/02/anthropic-warns-that-its-very-close-to-rsi-capability-aka-self-building-ai/",
-          "published_at": "2026-11-02T22:14:50+00:00",
-          "summary": "RSI is the point at which AI grows so good at training itself that it spawns a dramatic acceleration of AI capabilities. To the AI doomers, RSI represents the cataclysm from which there is no return."
-        }
-      ]
-    },
     {
       "generated_at": "2026-11-03T19:39:04.996686+00:00",
       "generated_ts": 1793734744.9966862,
@@ -5417,6 +5082,161 @@
           "url": "https://www.qbitai.com/2026/12/514071.html",
           "published_at": "2026-12-01T03:45:57+00:00",
           "summary": "当大模型开始理解材料、结构与工艺，制造业下一幕正在开场"
+        }
+      ]
+    },
+    {
+      "generated_at": "2026-12-03T07:52:47.375857+00:00",
+      "generated_ts": 1796284367.375857,
+      "sources": {
+        "openai_blog": 50,
+        "the_verge": 10,
+        "techcrunch": 20,
+        "ars_technica": 20,
+        "qbitai": 10,
+        "tmtpost": 18,
+        "cnbeta": 50
+      },
+      "items": [
+        {
+          "id": "cnbeta:f9ed9c2a212e",
+          "title": "OpenAI与SpaceX达成新协议 Cursor模型访问禁令正式撤销",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.834,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1589050.htm",
+          "published_at": "2026-12-03T05:54:50+00:00",
+          "summary": "<p>OpenAI已经改变此前切断Cursor访问其模型的决定。今年8月，OpenAI曾公开宣布，由于SpaceX收购了这款人工智能编程产品，将从11月12日起停止Cursor使用其模型。OpenAI与SpaceX首席执行官埃隆·马斯克在2026年上半年一直在法庭上争执，双方都曾互相抨击，关系紧张。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1589050.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "tmtpost:b8e2b61a6c4f",
+          "title": "【钛晨报】事关基础教育，中办、国办部署5方面17项重点任务；国务院国资委：经国务院批准，组建中国特种化工集团有限公司；沃伦·巴菲特逝世，享年96岁",
+          "source": "tmtpost",
+          "source_label": "钛媒体",
+          "importance": 2.344,
+          "url": "https://www.tmtpost.com/8226664.html",
+          "published_at": "2026-12-02T23:20:00+00:00",
+          "summary": "腾讯混元 Hy4 单日 Tokens 调用破 100 万亿；比亚迪与速卖通达成出海合作，首站落地英国；OpenAI正式推出新模型GPT-6.2 Cyber；中国将实施“人工智能+城市治理”行动；工信部：组织开展“智赋万企”人工智能赋能中小企业全国行活动；国务院国资委：新建第四批9个中央企业创新联合体；体育总局：改革完善竞技体育管理体制和运行机制；央行：11月中期借贷便利（MLF）净回笼2000亿元；今年以来140只新股发行募资2311.12亿元；多平台客服回应“2027年电脑数码国补取消”传闻：暂未接到相关通知"
+        },
+        {
+          "id": "openai_blog:acc91344bbad",
+          "title": "The demand for frontier intelligence",
+          "source": "openai_blog",
+          "source_label": "openai_blog",
+          "importance": 2.129,
+          "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+          "published_at": "2026-12-02T20:00:00+00:00",
+          "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities."
+        },
+        {
+          "id": "cnbeta:9ead202a2e8b",
+          "title": "Google推出Gemini 4 Live语音模型 响应速度提升逾3倍 新增主动视频监测功能",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.097,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1589014.htm",
+          "published_at": "2026-12-02T19:28:29+00:00",
+          "summary": "<p>Google于12月2日发布新一代实时语音AI模型Gemini 4 Live。Google表示，新模型的响应速度较上一代提升超过3倍，能够更自然地进行实时语音交流，并在处理复杂任务时兼顾推理能力。此次更新还引入了面向开发者的“主动视频”功能，使AI能够持续分析实时摄像头画面或屏幕内容，并在发现变化时主动向用户发出提醒，而不必等待用户提出问题。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1589014.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "tmtpost:ba190f915c25",
+          "title": "12小时质询，一场GTC产业链总动员：卡住英伟达的不止是芯片",
+          "source": "tmtpost",
+          "source_label": "钛媒体",
+          "importance": 1.95,
+          "url": "https://www.tmtpost.com/8227251.html",
+          "published_at": "2026-12-03T06:59:42+00:00",
+          "summary": "推理已经不能整体交给某一类芯片完成。"
+        },
+        {
+          "id": "cnbeta:b243e383faa0",
+          "title": "英伟达CEO黄仁勋将赴参议院银行委员会作证 承诺彻查芯片转运风波",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.92,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1589064.htm",
+          "published_at": "2026-12-03T06:27:51+00:00",
+          "summary": "<p>英伟达首席执行官黄仁勋计划于周四出席美国参议院银行委员会的公开听证会，就公司先进人工智能芯片是否被转运至中国一事接受质询。根据事先准备的开场陈述，黄仁勋将表示，英伟达并未在知情情况下向任何他相信正在或将会把芯片转运至中国的客户出售受限制的芯片，其中包括总部位于新加坡的Megaspeed公司。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1589064.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "tmtpost:8a321fb71191",
+          "title": "黄仁勋现身GTC时，阿莫迪的“扫黄联盟”又出狠招",
+          "source": "tmtpost",
+          "source_label": "钛媒体",
+          "importance": 1.909,
+          "url": "https://www.tmtpost.com/8227080.html",
+          "published_at": "2026-12-03T06:16:08+00:00",
+          "summary": "芯片最好便宜一点，模型嘛，另说。"
+        },
+        {
+          "id": "cnbeta:e609dd7026f5",
+          "title": "斯坦福科学家发现有望革新计算机芯片的新材料",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.885,
+          "url": "https://www.cnbeta.com.tw/articles/science/1589044.htm",
+          "published_at": "2026-12-03T05:49:27+00:00",
+          "summary": "<p>随着人工智能需求持续增长，芯片制造商正努力把更多晶体管塞进更小的空间，以建造性能更强的计算机。在一枚不过邮票大小的芯片内部，大约有62英里长的铜导线连接着数十亿个元件，其中一些导线比人类头发还要细1000多倍。在如此微小的尺度下，铜的导电能力开始明显下降，寻找替代材料成为提升未来芯片速度与能效的关键。</p> <a href=\"https://www.cnbeta.com.tw/articles/science/1589044.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "techcrunch:72eeec54e523",
+          "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+          "source": "techcrunch",
+          "source_label": "TechCrunch",
+          "importance": 1.82,
+          "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+          "published_at": "2026-12-02T14:35:00+00:00",
+          "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots."
+        },
+        {
+          "id": "tmtpost:c5ec09b43f8f",
+          "title": "贵3倍也要上天，国际巨头押注太空算力到底在赌什么？",
+          "source": "tmtpost",
+          "source_label": "钛媒体",
+          "importance": 1.769,
+          "url": "https://www.tmtpost.com/8227031.html",
+          "published_at": "2026-12-03T03:38:11+00:00",
+          "summary": "地面数据中心扩张长期受限，而芯片产能继续扩张。那时，太空将成为大规模扩张AI算力的主要出路。"
+        },
+        {
+          "id": "openai_blog:3fa49e12d865",
+          "title": "Joint statement on transition to post-quantum cryptography",
+          "source": "openai_blog",
+          "source_label": "openai_blog",
+          "importance": 1.505,
+          "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+          "published_at": "2026-12-02T08:00:00+00:00",
+          "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards."
+        },
+        {
+          "id": "techcrunch:357123441e45",
+          "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+          "source": "techcrunch",
+          "source_label": "TechCrunch",
+          "importance": 1.398,
+          "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+          "published_at": "2026-12-02T19:29:16+00:00",
+          "summary": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool."
+        },
+        {
+          "id": "cnbeta:d5d3601c3a41",
+          "title": "特斯拉与英特尔洽谈生产AI芯片 曾与阿斯麦会谈",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.274,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1588992.htm",
+          "published_at": "2026-12-02T16:15:29+00:00",
+          "summary": "<p>知情人士表示，特斯拉最近与英特尔举行了会谈，讨论在英特尔的晶圆代工厂生产特斯拉人工智能（AI）芯片的可能性。Terafab团队已开始从英特尔获取有关其最新一代芯片制造工艺14A的信息。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1588992.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "techcrunch:a5027a6017e3",
+          "title": "AWS is making Anthropic Claude available on-premises for the first time",
+          "source": "techcrunch",
+          "source_label": "TechCrunch",
+          "importance": 1.193,
+          "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+          "published_at": "2026-12-02T14:00:00+00:00",
+          "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time."
         }
       ]
     }
