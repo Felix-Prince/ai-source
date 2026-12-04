@@ -1,144 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-04T08:03:42.297090+00:00",
+    "generated_at": "2026-12-04T21:01:01.320768+00:00",
     "max_days": 30
   },
   "batches": [
-    {
-      "generated_at": "2026-11-04T19:54:27.026290+00:00",
-      "generated_ts": 1793822067.0262904,
-      "sources": {
-        "openai_blog": 50,
-        "the_verge": 10,
-        "techcrunch": 20,
-        "ars_technica": 20,
-        "qbitai": 10,
-        "tmtpost": 19,
-        "cnbeta": 50
-      },
-      "items": [
-        {
-          "id": "cnbeta:51af91d6067d",
-          "title": "ChatGPT升级图片能力 支持直接生成和编辑GIF动画",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 2.969,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1585058.htm",
-          "published_at": "2026-11-04T19:33:07+00:00",
-          "summary": "<p>OpenAI宣布为ChatGPT推出全新GIF动画生成功能，用户如今只需输入文字提示或上传一张图片，即可直接创建可播放的GIF动画。这项新能力将随着全新的Images 2.6图像模型一同向用户开放，进一步扩展了ChatGPT在图像创作领域的能力边界。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1585058.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:5e7bd4f14070",
-          "title": "免费开源项目让Windows 11彻底摆脱GPU 仅利用处理器NPU渲染整个桌面",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 2.967,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1585056.htm",
-          "published_at": "2026-11-04T19:31:08+00:00",
-          "summary": "<p>随着人工智能处理器逐渐普及，越来越多的PC开始配备专门用于AI计算的神经网络处理单元（NPU）。不过，这类硬件目前主要用于本地AI模型推理和图像处理，日常Windows桌面仍然主要依赖集成显卡或独立显卡完成图形渲染。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1585056.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "the_verge:f7244373cd1b",
-          "title": "ChatGPT will now make you animated GIFs",
-          "source": "the_verge",
-          "source_label": "The Verge",
-          "importance": 2.839,
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1026474/openai-chatgpt-animated-gifs-images-2-6",
-          "published_at": "2026-11-04T18:00:00+00:00",
-          "summary": "ChatGPT can now create GIFs using a prompt or a photo uploaded to the AI chatbot. The update, which is rolling out alongside OpenAI's new Images 2.6 model, allows you to adjust the GIF's animation speed, edit individual frames, and share it with others. Before this change, ChatGPT couldn't natively "
-        },
-        {
-          "id": "tmtpost:19f75d288570",
-          "title": "大模型时代，智驾芯片的算力赢学失效了",
-          "source": "tmtpost",
-          "source_label": "钛媒体",
-          "importance": 2.302,
-          "url": "https://www.tmtpost.com/8193596.html",
-          "published_at": "2026-11-04T10:44:24+00:00",
-          "summary": "玩不过通用芯片，就玩定制芯片。"
-        },
-        {
-          "id": "cnbeta:21ed27ab5011",
-          "title": "Anthropic工程师警告：AI越强，人类越容易陷入“认知投降”",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 2.063,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1584972.htm",
-          "published_at": "2026-11-04T06:56:38+00:00",
-          "summary": "<p>11月4日，Anthropic旗下Claude Code团队工程师、前Google技术高管Addy Osmani近日在社交平台X发表长文《当AI智能体完成工作时，如何保持批判性思维》（Critical thinking when agents do the work），警告随着AI智能体（AI Agent）越来越强大，人类可能在享受效率提升的同时，逐渐丧失独立思考、验证结果和理解复杂系统的能力。他将这种现象称为<strong>“认知投降”</strong>（Cognitive Surrender）。</p> <a href=\"https://www.cnbeta.com.tw/artic"
-        },
-        {
-          "id": "cnbeta:7f81c9b7e093",
-          "title": "拆自家电视被封号 11天后OpenAI低头道歉 Anthropic不听",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 2.062,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1584968.htm",
-          "published_at": "2026-11-04T06:55:50+00:00",
-          "summary": "<p>你花钱买了一台最新款的智能电视，为了保护隐私，你决定研究一下里面的代码。为了提高效率，你打开了 ChatGPT 辅助分析。结果第二天，<strong>你的 OpenAI 账号被原地封禁，里面充值的 500 美元余额瞬间灰飞烟灭。</strong>理由是：你涉嫌<strong>“网络滥用”</strong> 。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1584968.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:937f3c61c109",
-          "title": "OpenAI新模型GPT 6.2 Astra曝光 工程跑分大涨47%",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 2.06,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1584964.htm",
-          "published_at": "2026-11-04T06:53:07+00:00",
-          "summary": "<p>OpenAI下一代旗舰模型GPT 6.2 Astra疑似已进入小范围灰度测试。近日，多名海外开发者在Codex使用量统计中发现名为“gpt-6.2-astra”的新模型标识，部分账户的调用占比达到19.8%。与此同时，OpenAI官方公布了一款尚未发布的内部模型在三维工程设计基准测试中的成绩，较现款GPT 6 Astra提升约47.3%，引发外界对新一代模型即将发布的猜测。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1584964.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:c2ef75420150",
-          "title": "Google AI搜索用户数创新高 但盈利能力引发市场担忧",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.631,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1585020.htm",
-          "published_at": "2026-11-04T12:50:54+00:00",
-          "summary": "<p>Google母公司 Alphabet 最新公布的第三季度财报显示，在人工智能技术推动下，Google搜索业务迎来了近五年来最快的查询增长速度。然而，尽管用户使用量持续攀升，搜索业务收入增速却有所放缓，这让投资者开始重新审视Google AI战略的商业前景。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1585020.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:52acd308e60d",
-          "title": "英特尔CEO陈立武：数十亿AI代理的安全管理将成为新时代最大挑战之一",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.551,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1585000.htm",
-          "published_at": "2026-11-04T11:06:41+00:00",
-          "summary": "<p>英特尔首席执行官陈立武（Lip-Bu Tan）近日表示，人工智能的发展势头远未达到顶峰，其未来影响力甚至有可能超过互联网。然而，在AI快速扩张的过程中，行业正面临一系列关键瓶颈，其中最值得关注的挑战之一是如何确保未来数十亿乃至更多AI代理（AI Agents）不会执行未经授权的操作。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1585000.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "qbitai:c1116240b306",
-          "title": "不靠堆砌数据，让机器人看懂真实物理世界 | 招商局狮子山实验室发布「驭物™ Lion-ER-35B-A3B」具身推理模型",
-          "source": "qbitai",
-          "source_label": "量子位",
-          "importance": 1.509,
-          "url": "https://www.qbitai.com/2026/11/507586.html",
-          "published_at": "2026-11-04T10:08:38+00:00",
-          "summary": "仅激活3B参数，十项基准全线提升！"
-        },
-        {
-          "id": "tmtpost:eb543ddf1df5",
-          "title": "42亿GPU采购背后，游族网络跨界AI算力生意",
-          "source": "tmtpost",
-          "source_label": "钛媒体",
-          "importance": 1.506,
-          "url": "https://www.tmtpost.com/8193553.html",
-          "published_at": "2026-11-04T10:04:44+00:00",
-          "summary": "采购金额相当于去年营收三倍，游戏公司转型面临资金与交付考验。"
-        },
-        {
-          "id": "cnbeta:a961cf8eee62",
-          "title": "印度ChatGPT周活跃反超美国 登顶全球最大用户市场",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.454,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1584996.htm",
-          "published_at": "2026-11-04T08:52:07+00:00",
-          "summary": "<p>OpenAI印度董事总经理普拉布吉特·辛格（Prabhjeet Singh）表示，按照<strong>每周活跃用户计算，印度已经成为ChatGPT全球第一大市场，超过此前排名第一的美国</strong>。自今年1月以来，ChatGPT在印度的用户规模已增长一倍。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1584996.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        }
-      ]
-    },
     {
       "generated_at": "2026-11-05T07:01:52.167731+00:00",
       "generated_ts": 1793862112.1677306,
@@ -5212,6 +5077,101 @@
           "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
           "published_at": "2026-12-03T23:49:46+00:00",
           "summary": "This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation."
+        }
+      ]
+    },
+    {
+      "generated_at": "2026-12-04T21:01:01.320768+00:00",
+      "generated_ts": 1796418061.320768,
+      "sources": {
+        "openai_blog": 50,
+        "the_verge": 10,
+        "techcrunch": 20,
+        "ars_technica": 20,
+        "qbitai": 10,
+        "tmtpost": 17,
+        "cnbeta": 50
+      },
+      "items": [
+        {
+          "id": "cnbeta:0b0dece9ad5b",
+          "title": "Anthropic和OpenAI料将面临欧盟正式调查 涉AI智能体突破测试环境",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.953,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1589378.htm",
+          "published_at": "2026-12-04T20:28:15+00:00",
+          "summary": "<p>Anthropic PBC和OpenAI料将面临欧盟正式调查，此前两家公司均披露，今年夏季其人工智能（AI）智能体曾突破测试环境的限制并实施黑客攻击。知情人士透露，欧盟执行机构欧盟委员会计划最快本月对这两家公司启动正式调查程序，但这一决定也可能推迟至明年1月。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1589378.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:b9d6fc798ab2",
+          "title": "近四分之三企业已部署智能体AI 四成预计将因之裁员",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.637,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1589376.htm",
+          "published_at": "2026-12-04T16:33:17+00:00",
+          "summary": "<p>最新调查显示，智能体人工智能（agentic AI）在企业中的落地速度远超外界预期，但其带来的冲击也正逐渐显现。TECHnalysis Research对全美十大行业、逾1000名中大型企业IT决策者进行的调查，清晰揭示了这项技术的&quot;双刃剑&quot;特性。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1589376.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:a34cd2d862e2",
+          "title": "OpenAI 要求员工在IPO前将营收作为“北极星”指标",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.969,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1589380.htm",
+          "published_at": "2026-12-04T20:28:24+00:00",
+          "summary": "<p>根据周四发给员工的一份备忘录，OpenAI 正推动员工优先开展能在短期内增加营收的工作，而不是扩大用户基数。这份备忘录概述了一项在预计明年首次公开募股（IPO）前强化公司财务状况的计划。在这份备忘录中，OpenAI 总裁格雷格·布罗克曼表示，在 IPO 筹备阶段，公司将不再把用户数量作为最重要的指标。相反，这家 ChatGPT 的制造商将把“时间折现营收”作为其“北极星”指标，该指标通常指未来营收的现值。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1589380.htm\" target=\"_blank\"><strong>阅读"
+        },
+        {
+          "id": "cnbeta:1a102f2f1c45",
+          "title": "OpenAI推出ChatGPT“税务体检”功能 免费助美国用户提前规划报税季",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.757,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1589374.htm",
+          "published_at": "2026-12-04T16:32:28+00:00",
+          "summary": "<p>在报税季来临之际，OpenAI宣布在ChatGPT中推出一项名为“税务体检”（Tax Checkup）的新功能。该功能可根据用户提供的财务信息，估算其在2026纳税年度可能需要缴纳的税款或能够获得的退税金额，并在年底前帮助识别用户可能符合条件的税收减免和抵免项目。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1589374.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:82b893ef382c",
+          "title": "美国芯片出口新规再收紧 亚洲AI数据中心融资遭银行更严格审查",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.622,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1589348.htm",
+          "published_at": "2026-12-04T13:45:29+00:00",
+          "summary": "<p>消息人士表示，华盛顿最新出台的芯片出口管制措施，正促使银行加大对借款方的审查力度，并推迟部分贷款银团组建计划。银行正在评估一种可能性：一些亚洲人工智能基础设施企业或许无法获得所需的美国许可证。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1589348.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:f09ed4f07cb9",
+          "title": "英伟达疑遭勒索软件组织攻击 650GB数据被窃",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.427,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1589330.htm",
+          "published_at": "2026-12-04T09:20:10+00:00",
+          "summary": "<p>一个名为INC Ransom的网络犯罪组织据称入侵了芯片与人工智能公司英伟达的系统，并声称窃取了超过650GB的数据。该组织表示，他们未经授权进入了英伟达内部网络，获取了敏感资料，并盗走大量信息，同时设定21天期限，要求英伟达作出回应并与其谈判。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1589330.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "qbitai:997e026ecfa7",
+          "title": "撕碎算力封锁！深度实测MiniMax M4：3T开源旗舰硬刚硅谷",
+          "source": "qbitai",
+          "source_label": "量子位",
+          "importance": 1.411,
+          "url": "https://www.qbitai.com/2026/12/515034.html",
+          "published_at": "2026-12-04T08:56:51+00:00",
+          "summary": "终于放大招了"
+        },
+        {
+          "id": "qbitai:1a3f927bba7a",
+          "title": "奥特曼马斯克握手言和！Grok Build重获全系GPT-6",
+          "source": "qbitai",
+          "source_label": "量子位",
+          "importance": 1.32,
+          "url": "https://www.qbitai.com/2026/12/515018.html",
+          "published_at": "2026-12-04T06:37:47+00:00",
+          "summary": ""
         }
       ]
     }
