@@ -1,179 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-03T07:52:47.375857+00:00",
+    "generated_at": "2026-12-04T08:03:42.297090+00:00",
     "max_days": 30
   },
   "batches": [
-    {
-      "generated_at": "2026-11-03T19:39:04.996686+00:00",
-      "generated_ts": 1793734744.9966862,
-      "sources": {
-        "openai_blog": 50,
-        "the_verge": 10,
-        "techcrunch": 20,
-        "ars_technica": 20,
-        "qbitai": 10,
-        "tmtpost": 15,
-        "cnbeta": 50
-      },
-      "items": [
-        {
-          "id": "tmtpost:6c8a0ebd6e31",
-          "title": "推理时代，算力产业需要换一套账本丨ToB产业观察",
-          "source": "tmtpost",
-          "source_label": "钛媒体",
-          "importance": 2.337,
-          "url": "https://www.tmtpost.com/8191692.html",
-          "published_at": "2026-11-03T11:00:09+00:00",
-          "summary": "推理的崛起，除了改变了原有的算里账本之外，也在改写着芯片产业的结构。"
-        },
-        {
-          "id": "tmtpost:a7ed3e7d3f68",
-          "title": "DeepSeek不满足于模型，还要让AI自己干活",
-          "source": "tmtpost",
-          "source_label": "钛媒体",
-          "importance": 2.247,
-          "url": "https://www.tmtpost.com/8190971.html",
-          "published_at": "2026-11-03T09:38:34+00:00",
-          "summary": "DeepSeek开源Super-agent原型，探索自主智能体架构。"
-        },
-        {
-          "id": "cnbeta:5959529d5a8f",
-          "title": "传DeepSeek V5明年有望基于华为升腾950芯片完成训练",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 2.151,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1584854.htm",
-          "published_at": "2026-11-03T08:08:06+00:00",
-          "summary": "<p>有媒体从产业链知情人士处获悉，DeepSeek下一代大模型DeepSeek V5计划采用华为昇腾950芯片作为核心训练算力，项目节奏指向2027年落地。据悉，目前DeepSeek方面与华为昇腾的核心研发对接团队常驻杭州，双方已在V4阶段完成大量底层算子适配及定制化开发，为后续模型训练迁移和算力协同打下基础。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1584854.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "openai_blog:3d98331e17b9",
-          "title": "Heimstaden is changing residential real estate management with AI",
-          "source": "openai_blog",
-          "source_label": "openai_blog",
-          "importance": 2.143,
-          "url": "https://openai.com/index/heimstaden",
-          "published_at": "2026-11-03T08:00:00+00:00",
-          "summary": "Discover how Heimstaden uses OpenAI’s ChatGPT Enterprise and Codex to transform property management, cut costs, and empower employees across Europe."
-        },
-        {
-          "id": "cnbeta:901fbc645f4d",
-          "title": "微软公布AI PC发展路线图：8GB入门机到128GB“超级计算机”全面覆盖",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 2.14,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1584846.htm",
-          "published_at": "2026-11-03T07:57:19+00:00",
-          "summary": "<p>微软日前披露下一代Windows AI PC发展路线图，试图为未来数年的人工智能个人电脑市场建立统一分级体系。根据规划，微软将依据设备内存容量、AI处理能力以及本地运行大模型的能力，将未来AI PC划分为四个不同层级，覆盖从入门级办公设备到具备工作站级算力的高端系统。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1584846.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "techcrunch:4716114fcc46",
-          "title": "AI inference startup Fal doubles its valuation to $16B as demand surges",
-          "source": "techcrunch",
-          "source_label": "TechCrunch",
-          "importance": 1.996,
-          "url": "https://techcrunch.com/2026/11/03/ai-inference-startup-fal-doubles-its-valuation-to-16b-as-demand-surges/",
-          "published_at": "2026-11-03T19:34:43+00:00",
-          "summary": "The five-year-old startup raised a $1.3  billion round led by Bessemer."
-        },
-        {
-          "id": "the_verge:552e8b3b354d",
-          "title": "OpenAI says ChatGPT is catching up to Google in search",
-          "source": "the_verge",
-          "source_label": "The Verge",
-          "importance": 1.935,
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1025482/openai-says-chatgpt-is-catching-up-to-google-in-search",
-          "published_at": "2026-11-03T18:30:42+00:00",
-          "summary": "In many circles, \"Ask Chat\" has replaced \"Google it,\" and that's reflected in a new announcement from OpenAI: the volume of search queries run through ChatGPT now equals 20 percent of the volume run through Google. Adam Fry, OpenAI's consumer product lead for ChatGPT, made the announcement at a pres"
-        },
-        {
-          "id": "cnbeta:a34c79554db5",
-          "title": "传英特尔将停产B580显卡 转向更赚钱的工作站产品",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.907,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1584914.htm",
-          "published_at": "2026-11-03T18:00:17+00:00",
-          "summary": "<p>英特尔Arc B580显卡可能即将停产，因为该公司将优先发展利润更高的工作站和AI推理显卡。这一传闻与近期有关英伟达将GB202芯片的生产线从RTX 5090转移的报道相呼应，尽管两家公司均未证实这一消息。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1584914.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:a51a9449c8a2",
-          "title": "Google承认搜索与AI已无法分离 关闭AI功能或意味着放弃搜索服务",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.899,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1584910.htm",
-          "published_at": "2026-11-03T17:51:48+00:00",
-          "summary": "<p>Google近日宣布，将从2027年开始调整面向K-12学校教育用户的人工智能策略，允许学校自主决定是否启用Gemini等AI工具。然而，这项看似给予学校更多选择权的新政策，却引发了教育界的广泛讨论，因为Google同时确认，若学校决定完全禁用AI功能，学生也将无法继续使用Google Search搜索服务。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1584910.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:33fded5da847",
-          "title": "OpenAI披露ChatGPT最新增长数据：每周活跃用户达12亿",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.805,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1584900.htm",
-          "published_at": "2026-11-03T16:05:54+00:00",
-          "summary": "<p>OpenAI消费者产品负责人Adam Fry近日在接受科技媒体Big Technology采访时披露了ChatGPT的一系列最新运营数据。根据他的介绍，ChatGPT每周活跃用户已经达到12亿，过去两个月新增了约2亿用户；其搜索类查询量目前约为Google的五分之一。此外，ChatGPT每周生成的图片达到15亿张，语音输入和语音对话的合计周活跃用户也已经达到2.5亿。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1584900.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:01ebe0038b64",
-          "title": "DeepSeek服务已恢复 今年以来至少已有10次大范围故障",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.689,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1584884.htm",
-          "published_at": "2026-11-03T13:48:28+00:00",
-          "summary": "<p>11月3日下午，DeepSeek出现对话功能无法使用，聊天界面显示“服务器繁忙，请稍后重试”。目前，DeepSeek官网更新状态称，此前发生的网页及API服务部分中断问题已实施修复，正在监控修复效果。不过，DeepSeek V4 Pro、DeepSeek V4.1 Flash的API服务及对话服务仍存在性能下降的情况。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1584884.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:e108d24ed77d",
-          "title": "OpenAI聘请美国前陆军部长 负责国家安全现代化事务",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.433,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1584852.htm",
-          "published_at": "2026-11-03T08:05:51+00:00",
-          "summary": "<p>据CNBC报道，<strong>OpenAI已聘请美国前陆军部长丹·德里斯科尔（Dan Driscoll）担任国家安全现代化高级顾问</strong>。这是OpenAI新设立的职位，主要聚焦人工智能在国家安全和网络安全领域的应用。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1584852.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        }
-      ]
-    },
-    {
-      "generated_at": "2026-11-04T06:42:40.775285+00:00",
-      "generated_ts": 1793774560.7752855,
-      "sources": {
-        "openai_blog": 50,
-        "the_verge": 10,
-        "techcrunch": 20,
-        "ars_technica": 20,
-        "qbitai": 10,
-        "tmtpost": 20,
-        "cnbeta": 50
-      },
-      "items": [
-        {
-          "id": "cnbeta:9fdac4cf8900",
-          "title": "Claude Code核心负责人离职 Anthropic上市前夕失去关键产品主管",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 2.972,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1584952.htm",
-          "published_at": "2026-11-04T06:23:07+00:00",
-          "summary": "<p>人工智能公司 Anthropic 在筹备大规模首次公开募股（IPO）之际，遭遇一项重要人事变动。长期负责 Claude Code 产品工作的高级产品负责人 Cat Wu 已正式离开公司。消息公布后，引发业界对于这家 AI 独角兽未来产品战略和管理稳定性的关注。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1584952.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "tmtpost:c8d9fa0b9ffa",
-          "title": "“太空AI第一股”来了，80后造出百亿独角兽",
-          "source": "tmtpost",
-          "source_label": "钛媒体",
-          "importance": 1.861,
-          "url": "https://www.tmtpost.com/8192734.html",
-          "published_at": "2026-11-04T04:13:00+00:00",
-          "summary": "43岁学者下海，把大模型搬上太空。"
-        }
-      ]
-    },
     {
       "generated_at": "2026-11-04T19:54:27.026290+00:00",
       "generated_ts": 1793822067.0262904,
@@ -5237,6 +5067,151 @@
           "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
           "published_at": "2026-12-02T14:00:00+00:00",
           "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time."
+        }
+      ]
+    },
+    {
+      "generated_at": "2026-12-04T08:03:42.297090+00:00",
+      "generated_ts": 1796371422.2970898,
+      "sources": {
+        "openai_blog": 50,
+        "the_verge": 10,
+        "techcrunch": 20,
+        "ars_technica": 20,
+        "qbitai": 10,
+        "tmtpost": 20,
+        "cnbeta": 50
+      },
+      "items": [
+        {
+          "id": "cnbeta:2e49f33af016",
+          "title": "Qwen4-35B-A3B 正式发布 可在个人电脑本地运行",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.898,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1589292.htm",
+          "published_at": "2026-12-04T06:52:09+00:00",
+          "summary": "<p>阿里巴巴旗下 Qwen 团队近日正式发布了新一代开源权重模型 Qwen4-35B-A3B。此前，随着 Qwen4-Max 的亮相，整个开源 AI 社区都在期待其本地模型的推出。不少人原本希望看到一个 270 亿参数的稠密模型，但 Qwen 团队最终率先推出了这款混合专家（MoE）架构的模型 。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1589292.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:81ab9b2384a8",
+          "title": "首份AI智能体安全榜出炉：有的模型嘴上拒绝，手上已经动了",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.661,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1589280.htm",
+          "published_at": "2026-12-04T03:54:57+00:00",
+          "summary": "<p>据Arena官方博客及X账号声明，<strong>第三方AI评测平台Arena发布首份智能体安全榜。</strong>Arena来自加州大学伯克利分校2023年的研究项目，靠用户盲测投票给模型排名，2025年注册成公司。这次它测了15个开放权重模型（即公开参数、可自行下载部署的开源模型），看它们在帮人干活时，有多少次会真的配合一个危险请求。<strong>答案是：平均约15%。</strong></p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1589280.htm\" target=\"_blank\"><strong>阅读全文</s"
+        },
+        {
+          "id": "cnbeta:9fb4606d21ce",
+          "title": "Google Gemini Tasks智能体功能向所有用户免费开放",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.601,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1589228.htm",
+          "published_at": "2026-12-04T03:07:06+00:00",
+          "summary": "<p>Google日前宣布向全球 190 多个国家免费推出 Gemini Tasks，符合条件的用户无需购买Google AI 订阅就可以让 Gemini 在后台处理研究、文件整理和其他多步骤任务。Gemini Tasks 就是此前的 Gemini Spark 应用，Google从 11 月开始先在美国、韩国和日本等市场免费开放，现在则是面向全球大多数国家和地区的用户免费开放使用。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1589228.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:7c9e913789a3",
+          "title": "阿里巴巴“百慕大”科研大模型向全球科学家开放",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.968,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1589320.htm",
+          "published_at": "2026-12-04T07:29:46+00:00",
+          "summary": "<p>12月4日，<strong>阿里巴巴宣布，正式向全球科学家开放其自主研发的“百慕大”科研大模型系统。</strong>该系统基于千问大模型构建，旨在通过AI与科学家的深度协作，推动跨学科知识融合，加速科学发现与创新。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1589320.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:0c5f1523f249",
+          "title": "Anthropic甩出重磅报告 用了Claude半年，有人觉得自己变傻了？",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.965,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1589312.htm",
+          "published_at": "2026-12-04T07:27:19+00:00",
+          "summary": "<p>用了Claude半年，有人觉得自己“变傻”了？今天，Anthropic官方发布一篇长文：《使用AI与人类的幸福感有什么联系？》这个研究，Anthropic追踪了半年。今年3月，他们招募了2000多名Claude用户填问卷，半年后，对其中624人进行了细致的回访。这份47页的报告，不少数据极其反直觉。准备好，我们来一一解读！</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1589312.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:82d32b272a2d",
+          "title": "马斯克：特斯拉辅助驾驶会比人类驾驶安全100倍 长期来看人形机器人会占特斯拉收入80%",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.959,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1589308.htm",
+          "published_at": "2026-12-04T07:20:13+00:00",
+          "summary": "<p>特斯拉股东大会正式举办。马斯克在会上谈到了人形机器人、辅助驾驶、产能扩张和芯片等议题。11月21日，特斯拉辅助驾驶V15在北美市场开始推送。官方表示其对关键安全场景的处理能力提升至上一版本的25倍，同时新增Tesla Reality View实时驾驶可视化功能，能够由驾驶模型实时渲染车辆周边世界并显示行驶意图。更好地识别路标、动物、路面障碍物和积水，避开坑洼路面，在学校区域、极端天气下更自然地控制车速。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1589308.htm\" target=\"_blank\"><strong>阅读全"
+        },
+        {
+          "id": "cnbeta:460a46bf4eb2",
+          "title": "微软发布MAI-Transcribe-2.5 一小时音频转录不到6秒",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.931,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1589290.htm",
+          "published_at": "2026-12-04T06:50:41+00:00",
+          "summary": "<p>微软近日发布新一代语音转录模型MAI-Transcribe-2.5。该模型在价格不变的情况下实现多项性能提升，支持65种语言和最多1万个领域特定关键词，定价仍为每小时音频0.10美元。语音转录模型利用语音识别和语言处理技术，将 spoken audio 转换为书面文字。近年来，OpenAI、Google等多家AI实验室和科技公司都推出了各自的转录模型。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1589290.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:e5638b70faaf",
+          "title": "DeepSeek公布模型风险管理政策 高风险模型可能会暂缓开源",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.927,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1589286.htm",
+          "published_at": "2026-12-04T06:46:32+00:00",
+          "summary": "<p>深度求索日前发布《AI 系统性风险管理政策摘要》，为模型部署和权重发布设立风险评估框架。深度求索表示会继续坚持开放权重路线，但如果模型的剩余风险不可接受，可能会暂停发布、更换版本或去除危险能力。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1589286.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:a1f2cb08d223",
+          "title": "OpenAI被指排放将超挪威爱尔兰总和 环保组织向联合国投诉",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.774,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1589278.htm",
+          "published_at": "2026-12-04T03:54:01+00:00",
+          "summary": "<p>12月4日，据ClientEarth公告，环保法律组织ClientEarth和研究机构Leitmotiv当天就OpenAI的温室气体排放，向联合国人权理事会特别程序提交投诉。<strong>两家机构认为，OpenAI随算力扩张而增加的排放，正加剧气候变化，进而威胁饮水、粮食与生计。</strong></p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1589278.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:7b7a838eb222",
+          "title": "美政府、科技巨头为何紧急呼吁升级加密？英媒：还有更重大发现",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.768,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1589268.htm",
+          "published_at": "2026-12-04T03:47:44+00:00",
+          "summary": "<p>12月4日，据《金融时报》报道，<strong>OpenAI和Anthropic在技术上取得的突破，本周促使美国国家安全局(NSA)和科技行业发出警告，强调企业迫切需要采用更先进的加密技术。</strong>多位知情人士表示，这些发现(技术突破)表明，当前的加密标准将比预期更早地受到AI的威胁。知情人士称，<strong>OpenAI、Anthropic和美国政府就如何应对这些新发现进行了合作。</strong></p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1589268.htm\" target=\"_blank\"><stron"
+        },
+        {
+          "id": "cnbeta:f11e099ee615",
+          "title": "英伟达CEO黄仁勋国会作证 两党参议员轮番质疑：\"你在这里没有信誉\"",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.749,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1589242.htm",
+          "published_at": "2026-12-04T03:24:44+00:00",
+          "summary": "<p>在周四的听证会上，美国参议员对英伟达首席执行官黄仁勋毫不留情，多次指责他为追逐利润而损害国家安全，并利用其政治关系逃避责任。在长达三小时的尖锐质询中，黄仁勋明显显得坐立不安。自黄仁勋与前Megaspeed高管、被指为中国间谍的黄乐存在婚外情的消息曝光以来，他一直处于舆论的审视之下。Megaspeed因涉嫌将人工智能芯片转运至中国而正在接受联邦调查。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1589242.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:25552bc54505",
+          "title": "受加密算法可能被AI破解的担忧 部分沉睡17年的老钱包接连转出650枚比特币",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.736,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1589230.htm",
+          "published_at": "2026-12-04T03:09:55+00:00",
+          "summary": "<p>美国政府就人工智能和密码学的新进展发出联合声明后，市场对加密技术安全性的担忧持续升温。12 月 3 日比特币跌至 5.2 万美元，为 2024 年 8 月以来的最低水平。与此同时至少有 13 个沉眠近 17 年的早期比特币钱包接连转出 650 枚比特币。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1589230.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "techcrunch:50d21a411497",
+          "title": "Inference startup Baseten raises $3B at $30B valuation",
+          "source": "techcrunch",
+          "source_label": "TechCrunch",
+          "importance": 1.577,
+          "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+          "published_at": "2026-12-03T23:49:46+00:00",
+          "summary": "This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation."
         }
       ]
     }
