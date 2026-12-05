@@ -1,124 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-05T08:05:13.245845+00:00",
+    "generated_at": "2026-12-05T20:42:51.284879+00:00",
     "max_days": 30
   },
   "batches": [
-    {
-      "generated_at": "2026-11-05T20:07:31.156460+00:00",
-      "generated_ts": 1793909251.1564596,
-      "sources": {
-        "openai_blog": 50,
-        "the_verge": 10,
-        "techcrunch": 20,
-        "ars_technica": 20,
-        "qbitai": 10,
-        "tmtpost": 15,
-        "cnbeta": 50
-      },
-      "items": [
-        {
-          "id": "openai_blog:e94ef1ec9199",
-          "title": "GPT‑6 Cyber: Advancing the frontier of aligned cybersecurity agents",
-          "source": "openai_blog",
-          "source_label": "openai_blog",
-          "importance": 3.263,
-          "url": "https://openai.com/index/introducing-gpt-6-cyber",
-          "published_at": "2026-11-05T09:00:00+00:00",
-          "summary": "Introducing GPT‑6 Cyber, OpenAI’s cybersecurity model for finding exploitable vulnerabilities and developing fixes, trained to stay within authorized scope."
-        },
-        {
-          "id": "cnbeta:ede8f2e126c4",
-          "title": "中国AI需求旺盛却迟迟未放开大规模进口 60万颗英伟达H200滞留香港",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 2.957,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1585188.htm",
-          "published_at": "2026-11-05T19:37:27+00:00",
-          "summary": "<p>在人工智能算力需求持续激增的背景下，大批英伟达先进AI芯片正滞留香港等待进入中国内地。知情人士透露，约60万颗英伟达H200人工智能芯片目前储存在香港仓库中，但由于相关进口审批尚未获批，这批芯片迟迟无法大规模进入中国市场。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1585188.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:743ffa8cf60b",
-          "title": "Anthropic推出个人理财工具 Claude可直接分析用户消费记录",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 2.956,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1585186.htm",
-          "published_at": "2026-11-05T19:36:35+00:00",
-          "summary": "<p>人工智能公司Anthropic宣布，为旗下AI助手Claude推出全新“Personal Finance（个人理财）”功能，帮助用户更直观地了解自身财务状况。通过这一工具，用户可将银行账户和信用卡账户接入Claude，并直接以自然语言询问各类财务问题。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1585186.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:f826338f9da4",
-          "title": "OpenAI推出GPT-6 Cyber：漏洞挖掘能力大幅提升 越权攻击风险显著降低",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 2.801,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1585170.htm",
-          "published_at": "2026-11-05T17:44:41+00:00",
-          "summary": "<p>OpenAI正式推出新一代网络安全人工智能模型GPT-6 Cyber，重点提升软件漏洞发现、网络安全防御以及自主执行安全测试的能力。与此前版本相比，新模型不仅在网络安全相关基准测试中取得更高成绩，还显著降低了执行任务时偏离授权范围、擅自攻击其他平台的概率。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1585170.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:1a6cf02d4292",
-          "title": "OpenAI新模型发现948个Linux内核高危漏洞 可帮助攻击者获取Root权限",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 2.106,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1585134.htm",
-          "published_at": "2026-11-05T07:52:18+00:00",
-          "summary": "<p>OpenAI日前公布了一项引发业界广泛关注的安全研究成果。该公司表示，其即将推出的一款网络安全专用人工智能模型成功发现了948个Linux内核本地权限提升漏洞。这些漏洞一旦被利用，可能允许普通本地用户获得系统最高级别的Root权限。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1585134.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "the_verge:6ac77c6c37cc",
-          "title": "Claude AI can plug directly into your bank account",
-          "source": "the_verge",
-          "source_label": "The Verge",
-          "importance": 1.881,
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1027652/anthropic-claude-plaid-personal-finance",
-          "published_at": "2026-11-05T18:00:00+00:00",
-          "summary": "Anthropic has a new pitch for managing your personal finances: let Claude do it instead, with a new Personal Finance feature that connects it to your bank and card accounts via the Plaid bank bridging platform. You can ask the chatbot \"where did my money go this month,\" for example, and it'll create"
-        },
-        {
-          "id": "techcrunch:23c3c6ac0748",
-          "title": "Dropbox acquires Tigris Data for $350M to bolster its AI infrastructure",
-          "source": "techcrunch",
-          "source_label": "TechCrunch",
-          "importance": 1.741,
-          "url": "https://techcrunch.com/2026/11/05/dropbox-acquires-tigris-data-for-350m-to-bolster-its-ai-iinfrastructure/",
-          "published_at": "2026-11-05T15:19:05+00:00",
-          "summary": "The deal is expected to support the development of DBX Agent Cloud, a new storage platform aimed at developers building AI models and agents."
-        },
-        {
-          "id": "techcrunch:6b070bc4d7f7",
-          "title": "Box taps Nvidia’s Nemotron for new agent-first content retrieval system",
-          "source": "techcrunch",
-          "source_label": "TechCrunch",
-          "importance": 1.676,
-          "url": "https://techcrunch.com/2026/11/05/box-taps-nvidias-nemotron-for-new-agent-first-content-retrieval-system/",
-          "published_at": "2026-11-05T14:00:00+00:00",
-          "summary": "The system can supposedly answer queries four times faster, with 20% fewer errors and 90% fewer tokens used."
-        },
-        {
-          "id": "cnbeta:3c80f717f445",
-          "title": "大选凸显AI相关担忧 OpenAI承诺自行承担数据中心电力费用",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.659,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1585146.htm",
-          "published_at": "2026-11-05T13:39:38+00:00",
-          "summary": "<p>就在选民通过投票对人工智能快速扩张表达态度的两天之后，OpenAI 于周四公布多项承诺，再次重申将全额承担旗下数据中心的供电成本。这家人工智能企业在承诺文件中写明：对于公司自有运营的数据中心，将征集社区意见、公开建设规划，并且不再与公职人员签署保密协议。此外，OpenAI 在政策纲领中呼吁政策制定者，把同类承诺上升为法律。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1585146.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "tmtpost:4494817fb13d",
-          "title": "具身大脑行业迎来“终极反派”",
-          "source": "tmtpost",
-          "source_label": "钛媒体",
-          "importance": 1.466,
-          "url": "https://www.tmtpost.com/8194579.html",
-          "published_at": "2026-11-05T09:22:36+00:00",
-          "summary": "Astra突破具身智能边界，展现通用大模型操控机械臂画金门大桥的能力，引发行业对机器人大脑的热议。"
-        }
-      ]
-    },
     {
       "generated_at": "2026-11-06T07:01:49.759986+00:00",
       "generated_ts": 1793948509.7599864,
@@ -5142,6 +5027,161 @@
           "url": "https://www.cnbeta.com.tw/articles/tech/1589388.htm",
           "published_at": "2026-12-04T21:02:48+00:00",
           "summary": "<p>据CNBC报道，台积电12月4日（周五）在亚利桑那州凤凰城举行第五座晶圆厂动工仪式，并宣布追加1000亿美元投资。该园区目前累计投资规模已达2650亿美元，台积电2024年已在这里开始为人工智能生产美国最先进的芯片。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1589388.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        }
+      ]
+    },
+    {
+      "generated_at": "2026-12-05T20:42:51.284879+00:00",
+      "generated_ts": 1796503371.2848787,
+      "sources": {
+        "openai_blog": 50,
+        "the_verge": 10,
+        "techcrunch": 20,
+        "ars_technica": 20,
+        "qbitai": 10,
+        "tmtpost": 16,
+        "cnbeta": 50
+      },
+      "items": [
+        {
+          "id": "the_verge:a0e494d12a5e",
+          "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+          "source": "the_verge",
+          "source_label": "The Verge",
+          "importance": 2.924,
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+          "published_at": "2026-12-05T19:49:32+00:00",
+          "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the"
+        },
+        {
+          "id": "cnbeta:f5236301c91d",
+          "title": "AI正在改变劳动力市场 即使它并未消灭工作岗位",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.482,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1589474.htm",
+          "published_at": "2026-12-05T14:09:01+00:00",
+          "summary": "<p>在OpenAI推出ChatGPT并引爆人工智能热潮四年后，这项技术并未像一些人担心的那样导致美国就业市场大规模萎缩。但它确实在劳动力市场引发了无数较小的变化。<strong>企业改变了招聘时看重的素质。求职者正在以不同方式思考如何脱颖而出</strong>。员工也可以因为AI机器人自动处理琐碎任务而以不同方式度过每一天。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1589474.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:973f29481c0a",
+          "title": "Mozilla发布Llamafile 0.10.7 升级底层并初步引入Agentfile",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.375,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1589472.htm",
+          "published_at": "2026-12-05T12:37:21+00:00",
+          "summary": "<p>Mozilla旗下的开源人工智能项目Llamafile近日发布0.10.7版本。这是该项目自9月以来的首个更新，距离上一版发布已过去约三个月，在人工智能和大语言模型技术快速演进的背景下，这一更新周期显得相对较长。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1589472.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:f55e02dccf6c",
+          "title": "Epic Games CEO蒂姆·斯威尼称赞Gemini Neon“极其聪明” 推理能力让自己难以跟上",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.366,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1589466.htm",
+          "published_at": "2026-12-05T12:29:56+00:00",
+          "summary": "<p>Epic Games 创始人兼首席执行官蒂姆·斯威尼近日公开称赞Google的 Gemini Neon 人工智能模型“极其聪明”。他在处理一项涉及编程语言类型系统的复杂数学问题时使用该模型，并表示其展现出的高级理论理解能力，已经改变了传统的人机协作方式，甚至让他自己需要努力追赶模型的输出速度。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1589466.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "qbitai:59d6d0ab59ce",
+          "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
+          "source": "qbitai",
+          "source_label": "量子位",
+          "importance": 2.163,
+          "url": "https://www.qbitai.com/2026/12/515552.html",
+          "published_at": "2026-12-05T09:22:59+00:00",
+          "summary": "循环放进编码器，真的更有用吗？"
+        },
+        {
+          "id": "qbitai:397c5bb79b26",
+          "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
+          "source": "qbitai",
+          "source_label": "量子位",
+          "importance": 2.159,
+          "url": "https://www.qbitai.com/2026/12/515539.html",
+          "published_at": "2026-12-05T09:19:34+00:00",
+          "summary": "Anthropic公开历代Claude训练底牌"
+        },
+        {
+          "id": "openai_blog:46d60c3ff1d2",
+          "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+          "source": "openai_blog",
+          "source_label": "openai_blog",
+          "importance": 2.139,
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+          "published_at": "2026-12-05T09:00:00+00:00",
+          "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected."
+        },
+        {
+          "id": "techcrunch:4de2fd8e430d",
+          "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+          "source": "techcrunch",
+          "source_label": "TechCrunch",
+          "importance": 1.981,
+          "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+          "published_at": "2026-12-05T20:22:40+00:00",
+          "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies."
+        },
+        {
+          "id": "cnbeta:aa6606c38b65",
+          "title": "美光证实已不再生产移动NAND存储器",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.935,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1589492.htm",
+          "published_at": "2026-12-05T19:34:31+00:00",
+          "summary": "<p>美光公司证实已基本退出移动端NAND存储芯片市场，将产能和业务重心全面转向数据中心及人工智能领域。这一战略调整可能使全球存储芯片供应进一步趋紧，并推高手机、平板等消费电子产品的存储成本。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1589492.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "the_verge:393821c9c2d4",
+          "title": "Hallmark’s PlayStation ornament is a great console replica for just $20",
+          "source": "the_verge",
+          "source_label": "The Verge",
+          "importance": 1.744,
+          "url": "https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale",
+          "published_at": "2026-12-05T15:58:00+00:00",
+          "summary": "As a child of the ’90s, I admittedly have a soft spot for Sony’s original PlayStation console, which hit store shelves in the halcyon days of &#8217;95. That’s probably why Hallmark’s new-ish Keepsake ornament hits me as hard as it does, even if the MSRP of $28.99 has often discouraged me from picki"
+        },
+        {
+          "id": "cnbeta:a05477f83099",
+          "title": "NAND存储芯片短缺推高Switch 2实体卡带成本 任天堂或加速转向“游戏钥匙卡”",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.573,
+          "url": "https://www.cnbeta.com.tw/articles/game/1589464.htm",
+          "published_at": "2026-12-05T12:23:46+00:00",
+          "summary": "<p>任天堂最新发布的《星之卡比：超越世界》实体版售价达80美元，比数字版高出10美元，但卡带本身并不包含完整游戏数据，仅用于解锁数字下载。这一做法引发玩家强烈不满，不过最新报道显示，人工智能热潮推动NAND存储芯片价格暴涨，可能是任天堂改变发行策略的重要原因。</p> <a href=\"https://www.cnbeta.com.tw/articles/game/1589464.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "tmtpost:5b97089dd6e9",
+          "title": "云厂商和芯片厂商，开始互换身份",
+          "source": "tmtpost",
+          "source_label": "钛媒体",
+          "importance": 1.495,
+          "url": "https://www.tmtpost.com/8229993.html",
+          "published_at": "2026-12-05T10:38:32+00:00",
+          "summary": "买芯片的开始卖芯片，卖芯片的开始做算力系统。"
+        },
+        {
+          "id": "tmtpost:e83e6e4a9967",
+          "title": "大模型越强，机器人的“大脑”越不值钱",
+          "source": "tmtpost",
+          "source_label": "钛媒体",
+          "importance": 1.386,
+          "url": "https://www.tmtpost.com/8229539.html",
+          "published_at": "2026-12-05T08:01:34+00:00",
+          "summary": "具身智能进入“大脑贬值，身体升值”的时代"
+        },
+        {
+          "id": "qbitai:39a20045dfde",
+          "title": "Claude之父：黄仁勋是个贪婪的人",
+          "source": "qbitai",
+          "source_label": "量子位",
+          "importance": 1.281,
+          "url": "https://www.qbitai.com/2026/12/515393.html",
+          "published_at": "2026-12-05T05:16:43+00:00",
+          "summary": "CEO顶着面包来开会，员工在Slack上跟他吵架，这就是Anthropic。"
         }
       ]
     }
