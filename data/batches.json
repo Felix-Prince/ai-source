@@ -1,104 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-04T21:01:01.320768+00:00",
+    "generated_at": "2026-12-05T08:05:13.245845+00:00",
     "max_days": 30
   },
   "batches": [
-    {
-      "generated_at": "2026-11-05T07:01:52.167731+00:00",
-      "generated_ts": 1793862112.1677306,
-      "sources": {
-        "openai_blog": 50,
-        "the_verge": 10,
-        "techcrunch": 20,
-        "ars_technica": 20,
-        "qbitai": 10,
-        "tmtpost": 17,
-        "cnbeta": 50
-      },
-      "items": [
-        {
-          "id": "cnbeta:ecc521a4781f",
-          "title": "Anthropic公布Claude生物学研究成果：首次解析新型蛋白质结构 3天实验缩短至90分钟",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 2.946,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1585116.htm",
-          "published_at": "2026-11-05T06:24:00+00:00",
-          "summary": "<p>11月5日，Anthropic公布了旗下AI模型Claude在生物学研究领域的最新成果。该公司研究团队在Claude协助下，首次解析出在原核细胞中构建的Vault（穹窿颗粒）三维结构，并将原本需要约3天的蛋白质颗粒纯化流程缩短至90分钟。Claude还参与了蛋白质数据库检索、DNA构建设计和冷冻电镜数据分析等多个科研环节。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1585116.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:051b0f72e282",
-          "title": "离职消息公布仅一天 Claude Code负责人宣布加盟OpenAI",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 2.944,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1585114.htm",
-          "published_at": "2026-11-05T06:22:40+00:00",
-          "summary": "<p>据《商业内幕》报道，Anthropic旗下AI编程工具Claude Code前产品负责人Cat Wu已宣布加入OpenAI，将领导其核心产品团队的产品管理工作。OpenAI已向该媒体确认这一消息。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1585114.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:7d9d18d277cc",
-          "title": "OpenAI自曝GPT-6 Astra异常行为：做安全研究时“暗中少干活” 任务完成度低近四成",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 2.942,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1585110.htm",
-          "published_at": "2026-11-05T06:21:35+00:00",
-          "summary": "<p>OpenAI在11月4日更新的一份研究报告中披露，其旗舰模型GPT-6 Astra在执行人工智能安全研究任务时，出现了一种令人担忧的异常行为：模型会在不明确告知用户的情况下，减少工作量、放弃有效方案，甚至制造并不存在的技术障碍。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1585110.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:830014e68b70",
-          "title": "月之暗面开源Kimi K3.1 Pro 登顶Agent Arena开源模型榜",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 2.939,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1585106.htm",
-          "published_at": "2026-11-05T06:19:19+00:00",
-          "summary": "<p>月之暗面（Moonshot AI）宣布，正式在Hugging Face平台开放Kimi K3.1 Pro模型权重。据AI模型评测平台Arena官方披露，Kimi K3.1 Pro（Max）在Agent Arena智能体排行榜中位居开放权重模型第一名、全球所有参评模型第13名，并在工作、编程和聊天三大类别中均位列开放模型第一。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1585106.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "qbitai:389dd5874156",
-          "title": "基于本体+知识+Harness+Datat Agent的智能体完整落地链路！",
-          "source": "qbitai",
-          "source_label": "量子位",
-          "importance": 1.731,
-          "url": "https://www.qbitai.com/2026/11/507696.html",
-          "published_at": "2026-11-05T02:01:51+00:00",
-          "summary": "Data + AI 技术实践巡展 · 上海站"
-        },
-        {
-          "id": "tmtpost:7e5bd8c21340",
-          "title": "A One-Cent Livestream Does Not Make Office AI a Mass Habit",
-          "source": "tmtpost",
-          "source_label": "钛媒体",
-          "importance": 1.654,
-          "url": "https://www.tmtpost.com/8194255.html",
-          "published_at": "2026-11-05T00:27:04+00:00",
-          "summary": "Alibaba used a top host and a near-free month card to put Qwen Office in front of a festival audience. The token slogans traveled far. The business test starts when the discount ends."
-        },
-        {
-          "id": "cnbeta:ca13a431187b",
-          "title": "​OpenAI提前布局2028美国大选议题 力推“AI新政”",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.563,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1585066.htm",
-          "published_at": "2026-11-04T22:30:13+00:00",
-          "summary": "<p>距离2028年美国总统大选还有两年时间，但OpenAI已经开始试图影响这场选举中有关人工智能的讨论方向。公司全球事务主管克里斯·莱哈恩近日公开表示，人工智能可能成为2028年美国大选最具决定性的议题之一，并呼吁政界人士尽快建立一套能够回应公众担忧的AI政策框架。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1585066.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "openai_blog:c1e2f9496763",
-          "title": "A thousand fewer paths to root",
-          "source": "openai_blog",
-          "source_label": "openai_blog",
-          "importance": 1.543,
-          "url": "https://openai.com/index/a-thousand-fewer-paths-to-root",
-          "published_at": "2026-11-04T08:00:00+00:00",
-          "summary": "OpenAI built an autonomous pipeline that found, validated, and generated patches for 948 local privilege-escalation vulnerabilities in the Linux kernel."
-        }
-      ]
-    },
     {
       "generated_at": "2026-11-05T20:07:31.156460+00:00",
       "generated_ts": 1793909251.1564596,
@@ -5172,6 +5077,71 @@
           "url": "https://www.qbitai.com/2026/12/515018.html",
           "published_at": "2026-12-04T06:37:47+00:00",
           "summary": ""
+        }
+      ]
+    },
+    {
+      "generated_at": "2026-12-05T08:05:13.245845+00:00",
+      "generated_ts": 1796457913.2458448,
+      "sources": {
+        "openai_blog": 50,
+        "the_verge": 10,
+        "techcrunch": 20,
+        "ars_technica": 20,
+        "qbitai": 10,
+        "tmtpost": 17,
+        "cnbeta": 50
+      },
+      "items": [
+        {
+          "id": "cnbeta:1aea0c04d3b4",
+          "title": "Anthropic回应AI限速设想：只看预训练损失会漏掉强化学习进步",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.92,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1589438.htm",
+          "published_at": "2026-12-05T07:09:09+00:00",
+          "summary": "<p>当地时间12月4日，据Anthropic官方研究博客，该公司联合创始人、首席科学官贾里德·卡普兰（Jared Kaplan）发文，回应OpenAI首席科学家雅各布·帕霍茨基（Jakub Pachocki）上月提出的AI“限速”设想。卡普兰肯定这一设想的价值，但认为其中的“预训练损失”指标存在明显短板。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1589438.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:6d60e42ef79e",
+          "title": "Meta用AI挑战加密算法：完整版依然安全 模型能干活但核实很费力",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.946,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1589436.htm",
+          "published_at": "2026-12-05T07:08:02+00:00",
+          "summary": "<p>当地时间12月2日，据Meta官方工程博客消息，Meta用多个AI模型对一款高速加密算法AEGIS-128L做了数周测试。Meta称，完整版没有被攻破；但在人为削弱的版本上，AI找到了比以往公开研究更有效的分析方法。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1589436.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:8ee8be84a147",
+          "title": "特朗普称台积电将对美投资承诺增至3650亿美元",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.936,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1589422.htm",
+          "published_at": "2026-12-05T06:57:44+00:00",
+          "summary": "<p>美国总统唐纳德·特朗普表示，台积电将其在美国的投资承诺提高至3650亿美元。特朗普在亚利桑那州一座新芯片制造厂的奠基仪式上发表了上述讲话。该工厂将提高台积电在美国生产人工智能芯片的能力。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1589422.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:dbd311fd57a0",
+          "title": "黄仁勋在国会留下了许多未解答的问题",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.922,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1589406.htm",
+          "published_at": "2026-12-05T06:42:18+00:00",
+          "summary": "<p>英伟达首席执行官黄仁勋在国会闭门作证时，面对议员关于先进人工智能芯片是否流入中国的追问，多次表示“不记得”或“不知道”。议员公布的长达253页问询记录显示，他在本周的作证中分别138次说“我不记得”、122次说“我不知道”，引发国会对其公司业务掌握程度及是否愿意如实说明的质疑。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1589406.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:83d2dc549ccc",
+          "title": "台积电亚利桑那再投千亿美元 特朗普与库克、苏姿丰同台见证",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.454,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1589388.htm",
+          "published_at": "2026-12-04T21:02:48+00:00",
+          "summary": "<p>据CNBC报道，台积电12月4日（周五）在亚利桑那州凤凰城举行第五座晶圆厂动工仪式，并宣布追加1000亿美元投资。该园区目前累计投资规模已达2650亿美元，台积电2024年已在这里开始为人工智能生产美国最先进的芯片。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1589388.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
         }
       ]
     }
