@@ -1,114 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-06T07:51:34.978495+00:00",
+    "generated_at": "2026-12-06T20:44:21.118193+00:00",
     "max_days": 30
   },
   "batches": [
-    {
-      "generated_at": "2026-11-06T19:33:26.861193+00:00",
-      "generated_ts": 1793993606.8611927,
-      "sources": {
-        "openai_blog": 50,
-        "the_verge": 10,
-        "techcrunch": 20,
-        "ars_technica": 20,
-        "qbitai": 10,
-        "tmtpost": 14,
-        "cnbeta": 50
-      },
-      "items": [
-        {
-          "id": "tmtpost:cd400cf326c6",
-          "title": "Claude Code华人一姐，闪电跳槽到OpenAI，大厂为何留不住人才？",
-          "source": "tmtpost",
-          "source_label": "钛媒体",
-          "importance": 2.247,
-          "url": "https://www.tmtpost.com/8196354.html",
-          "published_at": "2026-11-06T09:33:29+00:00",
-          "summary": "AI圈顶级人才，开始扎堆跳槽了！  11月5日，硅谷爆出一则重磅人事变动：前一天刚宣布告别Anthropic的王牌产品掌门人Cat Wu（Catherine Wu），转头就官宣加盟OpenAI，负责核心产品团队的产品管理。从宣布离职到入职新东家，几乎无缝衔接。"
-        },
-        {
-          "id": "cnbeta:0034f04767c5",
-          "title": "OpenAI全新GPT-6登场 强到不敢公开",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 2.096,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1585258.htm",
-          "published_at": "2026-11-06T07:08:21+00:00",
-          "summary": "<p>就在刚刚，OpenAI亲手放出了一个“超级AI黑客”！全新模型GPT-6 Cyber，今天正式登场。那个刷爆全网、单枪匹马把Linux内核挖穿、一口气端掉948个提权漏洞的“神秘杀器”，就是它。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1585258.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "qbitai:8dabffd8ee47",
-          "title": "腾讯 Hy4 调用激增已十倍扩容，Agent 能力开源模型第一",
-          "source": "qbitai",
-          "source_label": "量子位",
-          "importance": 1.807,
-          "url": "https://www.qbitai.com/2026/11/507967.html",
-          "published_at": "2026-11-06T02:00:11+00:00",
-          "summary": "11月 5 日，腾讯宣布因 Hy4 调用激增，WorkBuddy 已进行十倍扩容"
-        },
-        {
-          "id": "cnbeta:681987a44017",
-          "title": "AMD游戏业务收入暴跌40% 苏姿丰宣布公司转向“数据中心优先”",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.774,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1585316.htm",
-          "published_at": "2026-11-06T15:23:50+00:00",
-          "summary": "<p>人工智能数据中心对芯片和存储资源的巨大需求，正在彻底改变全球半导体产业的竞争格局。曾经以PC处理器和游戏显卡闻名的AMD，如今也正式将自身定位转向人工智能和数据中心业务。AMD首席执行官苏姿丰在接受采访时明确表示，公司已经是一家“数据中心优先”的企业。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1585316.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "openai_blog:97d2e1f9a870",
-          "title": "Measuring how AI agents handle everyday wet-lab science",
-          "source": "openai_blog",
-          "source_label": "openai_blog",
-          "importance": 1.705,
-          "url": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
-          "published_at": "2026-11-06T00:00:00+00:00",
-          "summary": "OpenAI introduces BioBasicsBench, a 100-task benchmark measuring how well AI agents interpret raw experimental data and handle everyday wet-lab science."
-        },
-        {
-          "id": "cnbeta:b39c3484025b",
-          "title": "OpenAI急谋算力出路 奥特曼考虑在沙漠建数据中心",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.64,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1585288.htm",
-          "published_at": "2026-11-06T12:40:44+00:00",
-          "summary": "<p>11月6日，据《华尔街日报》报道，就在周三的美国中期选举尚未尘埃落定时，OpenAI的高管们就已开始面对一个紧迫问题：选举结果是否会让公司更难获得维持业务增长所需的海量算力？</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1585288.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:988f04320768",
-          "title": "AI加速自身发展，研究称Anthropic模型改进速度近乎翻倍",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.399,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1585264.htm",
-          "published_at": "2026-11-06T07:10:24+00:00",
-          "summary": "<p>据路透社报道，一项独立研究发现，随着AI在开发更强大后续模型的过程中发挥越来越大的作用，Anthropic的AI模型改进速度已接近此前的两倍。这一发现进一步印证了近期的行业警告：AI技术进步可能快过风险评估工作。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1585264.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:70e31f128839",
-          "title": "美国男子起诉OpenAI：ChatGPT涉嫌教妻子如何毒杀自己",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.398,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1585262.htm",
-          "published_at": "2026-11-06T07:10:03+00:00",
-          "summary": "<p>据Ars Technica报道，一份本周公开的诉讼文件称，ChatGPT被指在数月中逐步生成“个性化方案”，帮助北卡罗来纳州女子谢丽尔·盖茨（Cheryl Gates）策划毒杀丈夫詹姆斯·盖茨（James Gates）。詹姆斯同时指控OpenAI及其CEO萨姆·奥尔特曼（Sam Altman）未设置足够技术防护，阻止相关对话。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1585262.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "qbitai:2c3589d2e0bb",
-          "title": "DeepSeek带火稀疏计算，国产芯片公司加速突围：这家公司又融近10亿",
-          "source": "qbitai",
-          "source_label": "量子位",
-          "importance": 1.392,
-          "url": "https://www.qbitai.com/2026/11/508155.html",
-          "published_at": "2026-11-06T07:00:29+00:00",
-          "summary": "Q3营收实现数倍增长"
-        }
-      ]
-    },
     {
       "generated_at": "2026-11-07T06:14:37.256978+00:00",
       "generated_ts": 1794032077.256978,
@@ -5182,6 +5077,101 @@
           "url": "https://www.cnbeta.com.tw/articles/science/1589508.htm",
           "published_at": "2026-12-06T04:10:32+00:00",
           "summary": "<p>AI 要帮助人类对癌症发起新的猛攻了。最近 Google DeepMind 发布了一款名为 CellGemma 的生物学基础模型。它可以预测人类细胞在受到药物、基因编辑等干预之后，会发生什么变化。CellGemma 能在消费级 GPU 本地运行，Google也已经开源了这款模型。这真是最近为数不多能令人兴奋的 AI 进展了。</p> <a href=\"https://www.cnbeta.com.tw/articles/science/1589508.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        }
+      ]
+    },
+    {
+      "generated_at": "2026-12-06T20:44:21.118193+00:00",
+      "generated_ts": 1796589861.1181934,
+      "sources": {
+        "openai_blog": 50,
+        "the_verge": 10,
+        "techcrunch": 20,
+        "ars_technica": 20,
+        "qbitai": 10,
+        "tmtpost": 18,
+        "cnbeta": 50
+      },
+      "items": [
+        {
+          "id": "cnbeta:fe57fbfa8eed",
+          "title": "比特币止住四连跌 Anthropic和OpenAI表示将加快系统迁移",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.635,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1589586.htm",
+          "published_at": "2026-12-06T16:14:32+00:00",
+          "summary": "<p>特币周日止住连续四天累计近30%的跌势。此前，市场担忧人工智能和量子计算可能威胁数字资产未来的安全性，导致这种最早的加密货币跌至近三年低点。比特币——按市值计算最大的数字资产——周日一度上涨8.3%，至47247美元，仍较2025年10月创下的约126000美元历史高点下跌约60%，成为这种自2009年初问世以来经常大幅波动的代币所经历的最严重熊市之一。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1589586.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "tmtpost:f767593c9871",
+          "title": "MiniMax的加减法，CEO闫俊杰首谈M4背后技术经验及工程优化",
+          "source": "tmtpost",
+          "source_label": "钛媒体",
+          "importance": 2.325,
+          "url": "https://www.tmtpost.com/8230850.html",
+          "published_at": "2026-12-06T11:55:03+00:00",
+          "summary": "在国产大模型算力受限的当下，MiniMax与DeepSeek、Kimi等模型厂商正在采取不同的技术路线。"
+        },
+        {
+          "id": "cnbeta:d15331ecc88c",
+          "title": "英伟达顶尖GPU价格首次“环比下跌”，需求崩了吗？",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.29,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1589574.htm",
+          "published_at": "2026-12-06T11:23:03+00:00",
+          "summary": "<p>半导体研究机构SemiAnalysis最新数据显示，英伟达顶级芯片B300和GB300的租赁合同价格在11月出现首次环比下跌，跌幅达10%，引发市场对人工智能算力需求见顶的担忧。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1589574.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:c5a40b0fa577",
+          "title": "SK海力士拟停产24GB LPDDR5X内存 手机运行千亿参数大模型的愿景面临现实阻力",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.28,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1589570.htm",
+          "published_at": "2026-12-06T11:14:01+00:00",
+          "summary": "<p>高通首席执行官克里斯蒂亚诺·安蒙此前曾表示，到2028年，智能手机有望在本地运行1000亿参数级别的大型语言模型。然而，韩国存储巨头SK海力士计划于明年停止生产24GB LPDDR5X移动DRAM，这一消息可能给上述愿景带来重大冲击。据韩国媒体Money Today报道，随着低功耗存储芯片价格持续上涨，手机厂商正在放弃昂贵的大容量DRAM，转而采用主流容量配置，以维持利润空间。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1589570.htm\" target=\"_blank\"><strong>阅读全文</strong></a"
+        },
+        {
+          "id": "cnbeta:9c3633c93279",
+          "title": "消息称美国国家安全局正秘密推动放缓AI研发进程",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.932,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1589608.htm",
+          "published_at": "2026-12-06T19:31:59+00:00",
+          "summary": "<p>美国国家安全局秘密推动放缓AI研发进程，以应对前沿模型可能带来的加密安全风险。据报道，至少三家前沿人工智能公司向美国国家安全局及人工智能标准与创新中心表示，它们在破解加密所需的复杂数学问题上取得进展的速度远超预期。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1589608.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:0db834d6ec0a",
+          "title": "英国商业大臣认为专门规范人工智能的新法律出台不应过于仓促",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.876,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1589604.htm",
+          "published_at": "2026-12-06T18:31:11+00:00",
+          "summary": "<p>英国商业大臣乔纳森·雷诺兹日前表示，英国不应仓促出台一部专门规范人工智能的新法律。他认为，若因此失去接触国外最前沿人工智能模型的机会，反而会损害英国利益，并使监管失去意义。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1589604.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:ae722a5a5192",
+          "title": "OpenAI、Anthropic又共同发声 互联网即将暴露一大批风险？",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.393,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1589566.htm",
+          "published_at": "2026-12-06T08:13:06+00:00",
+          "summary": "<p>过去两天，没有比加密货币领域更恐慌的了。12月5日，美东时间上午8时许，比特币一度跌破4.1万美元，创下2024年1月以来的新低。此前，比特币已经连续多个交易日下跌。市场恐慌的背后，是一场尚未完全公开的密码学风波。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1589566.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:ce28db4b4619",
+          "title": "深度求索撤下DeepSeek AI风险管理文件 网传是法务员工使用AI生成的",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.388,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1589546.htm",
+          "published_at": "2026-12-06T08:05:54+00:00",
+          "summary": "<p><strong>深度求索此前在官网公布的 AI 系统性风险管理政策摘要目前已经撤下，原 PDF 文件链接返回错误。</strong>该文件曾提出对模型进行风险分级，在特定条件下限制公开前沿模型权重，这引起外界对深度求索开源策略的关注。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1589546.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
         }
       ]
     }
