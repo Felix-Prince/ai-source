@@ -1,44 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-06T20:44:21.118193+00:00",
+    "generated_at": "2026-12-07T08:37:51.856793+00:00",
     "max_days": 30
   },
   "batches": [
-    {
-      "generated_at": "2026-11-07T06:14:37.256978+00:00",
-      "generated_ts": 1794032077.256978,
-      "sources": {
-        "openai_blog": 50,
-        "the_verge": 10,
-        "techcrunch": 20,
-        "ars_technica": 20,
-        "qbitai": 10,
-        "tmtpost": 16,
-        "cnbeta": 50
-      },
-      "items": [
-        {
-          "id": "the_verge:90effe4145ba",
-          "title": "OpenAI valued at $1.25 trillion, as rival Anthropic nears its IPO",
-          "source": "the_verge",
-          "source_label": "The Verge",
-          "importance": 1.659,
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1029380/openai-1-25-trillion-investment-valuation",
-          "published_at": "2026-11-06T23:46:18+00:00",
-          "summary": "OpenAI is now valued at $1.25 trillion in a new round of funding that has raised another $11 billion, according to Bloomberg. That would make it one of the world's most valuable companies, not long after raising $122 billion from investors in March at a valuation of $852 billion. Echoing FT and Wall"
-        },
-        {
-          "id": "ars_technica:79f7609967c0",
-          "title": "Chainalysis says hackers stole credentials and tokens for all of its customers",
-          "source": "ars_technica",
-          "source_label": "Ars Technica",
-          "importance": 1.529,
-          "url": "https://arstechnica.com/security/2026/11/chainalysis-says-hackers-stole-credentials-and-tokens-for-all-of-its-customers/",
-          "published_at": "2026-11-06T20:56:41+00:00",
-          "summary": "Company said a \"multifront cyberattack\" included AI agents and an on-path data snatch."
-        }
-      ]
-    },
     {
       "generated_at": "2026-11-07T13:19:20.507620+00:00",
       "generated_ts": 1794057560.5076199,
@@ -5172,6 +5137,121 @@
           "url": "https://www.cnbeta.com.tw/articles/tech/1589546.htm",
           "published_at": "2026-12-06T08:05:54+00:00",
           "summary": "<p><strong>深度求索此前在官网公布的 AI 系统性风险管理政策摘要目前已经撤下，原 PDF 文件链接返回错误。</strong>该文件曾提出对模型进行风险分级，在特定条件下限制公开前沿模型权重，这引起外界对深度求索开源策略的关注。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1589546.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        }
+      ]
+    },
+    {
+      "generated_at": "2026-12-07T08:37:51.856793+00:00",
+      "generated_ts": 1796632671.8567927,
+      "sources": {
+        "openai_blog": 50,
+        "the_verge": 10,
+        "techcrunch": 20,
+        "ars_technica": 20,
+        "qbitai": 10,
+        "tmtpost": 20,
+        "cnbeta": 50
+      },
+      "items": [
+        {
+          "id": "cnbeta:ac8d701ef4b7",
+          "title": "超过Claude、GPT拿下AI编程榜第一 微软Copilot Fusion什么来头？",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.832,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1589668.htm",
+          "published_at": "2026-12-07T06:38:04+00:00",
+          "summary": "<p>12月7日，微软旗下GitHub推出的AI编程工具Copilot Fusion，在第三方机构Artificial Analysis的编程智能体榜单中位居第一。它的特别之处在于：<strong>可以调用OpenAI、Anthropic等多家公司的模型，共同完成编程任务。</strong></p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1589668.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:082c2d15e070",
+          "title": "OpenAI将在首尔开设韩国首家ChatGPT快闪店 展示AI代理Dots的日常生活应用",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.779,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1589638.htm",
+          "published_at": "2026-12-07T05:58:58+00:00",
+          "summary": "<p>OpenAI于12月7日宣布，将在首尔圣水洞开设其在韩国的首家ChatGPT快闪店“Dots Life Headquarters”（Dots生活总部）。该空间旨在让希望过上自律而充实生活的人，亲身体验人工智能代理Dots如何融入日常生活。例如，想要规律运动的人可以制定符合自身时间安排的计划，想培养新爱好的人也能了解需要做哪些准备。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1589638.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:97e91b209873",
+          "title": "OpenAI宣称人工智能再破数学难题 庞加莱猜想四维版本或被证伪",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.776,
+          "url": "https://www.cnbeta.com.tw/articles/science/1589636.htm",
+          "published_at": "2026-12-07T05:56:28+00:00",
+          "summary": "<p>美国人工智能公司OpenAI于12月4日宣布，其人工智能模型在拓扑学领域取得重大突破，可能证伪了广义庞加莱猜想在四维情形下的一个关键版本。若相关结果获得独立验证，这项研究将为一个延续逾百年的数学难题画上句号，也将成为人工智能今年在数学领域取得的又一项里程碑式成果。</p> <a href=\"https://www.cnbeta.com.tw/articles/science/1589636.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "qbitai:749617662081",
+          "title": "百万美金“掀翻”大模型牌桌！这家AI初创让搞模型不再是大厂专利",
+          "source": "qbitai",
+          "source_label": "量子位",
+          "importance": 2.696,
+          "url": "https://www.qbitai.com/2026/12/515669.html",
+          "published_at": "2026-12-07T04:55:49+00:00",
+          "summary": "模型、数据、训练框架都开源了"
+        },
+        {
+          "id": "qbitai:ca7dd6d97497",
+          "title": "评测，正在成为端侧AI的“最后一公里”",
+          "source": "qbitai",
+          "source_label": "量子位",
+          "importance": 1.967,
+          "url": "https://www.qbitai.com/2026/12/515814.html",
+          "published_at": "2026-12-07T08:03:39+00:00",
+          "summary": "评测已经从研发流程末端的一道工序，变成与算力、模型并列的第三种产能"
+        },
+        {
+          "id": "cnbeta:7eb8e2f5f438",
+          "title": "Anthropic CEO阿莫迪将亲推美国AI监管护栏 主张联邦规则作为最低标准",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.951,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1589694.htm",
+          "published_at": "2026-12-07T07:46:45+00:00",
+          "summary": "<p>12月7日，Anthropic CEO达里奥·阿莫迪在社交平台X发文称，<strong>未来几个月将成为人工智能立法的密集期，他本人将深度参与推动更有约束力的AI监管护栏</strong>，相关工作将同时覆盖美国州和联邦两个层面。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1589694.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:a6bc91aa397e",
+          "title": "聊到一半频繁报错，ChatGPT发生了什么？",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.951,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1589692.htm",
+          "published_at": "2026-12-07T07:46:06+00:00",
+          "summary": "<p>12月7日，OpenAI官方状态页面显示，部分用户在使用ChatGPT对话功能时出现错误率升高的问题。目前，OpenAI已经部署缓解措施，并正在监控受影响的服务，以确认其是否恢复正常。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1589692.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:a22455c1eb15",
+          "title": "Anthropic CEO呼吁全球放缓AI研发进程 争取至少一至两年的安全研究时间",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.944,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1589684.htm",
+          "published_at": "2026-12-07T07:39:12+00:00",
+          "summary": "<p>12月7日周一，Anthropic股价在美股盘前交易中下跌。此前，公司首席执行官达里奥·阿莫代伊（Dario Amodei）再次呼吁全球协调放缓人工智能研发进程，以应对日益严峻的网络安全风险，并为AI安全及对齐研究争取更多时间。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1589684.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "qbitai:73571f2c58e4",
+          "title": "中国电信的285B大模型正式发布！我们一口气测了7个场景",
+          "source": "qbitai",
+          "source_label": "量子位",
+          "importance": 1.928,
+          "url": "https://www.qbitai.com/2026/12/515753.html",
+          "published_at": "2026-12-07T07:21:56+00:00",
+          "summary": "还有福利可以领取"
+        },
+        {
+          "id": "tmtpost:cd9cdb981800",
+          "title": "阶跃星辰困在期权诉讼里",
+          "source": "tmtpost",
+          "source_label": "钛媒体",
+          "importance": 1.853,
+          "url": "https://www.tmtpost.com/8231159.html",
+          "published_at": "2026-12-07T05:59:14+00:00",
+          "summary": "一家估值百亿美元、正在冲刺港股的大模型公司，最近被十来个离职员工拖进了法院。公司据称为此备好了1亿元人民币回购款，但谈判没有谈拢。"
         }
       ]
     }
