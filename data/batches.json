@@ -1,98 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-08T02:21:04.815558+00:00",
+    "generated_at": "2026-12-08T18:49:45.922727+00:00",
     "max_days": 30
   },
   "batches": [
-    {
-      "generated_at": "2026-11-08T06:20:14.096745+00:00",
-      "generated_ts": 1794118814.096745,
-      "sources": {
-        "openai_blog": 50,
-        "the_verge": 10,
-        "techcrunch": 20,
-        "ars_technica": 20,
-        "qbitai": 10,
-        "tmtpost": 16,
-        "cnbeta": 50
-      },
-      "items": []
-    },
-    {
-      "generated_at": "2026-11-08T13:41:22.542527+00:00",
-      "generated_ts": 1794145282.5425267,
-      "sources": {
-        "openai_blog": 50,
-        "the_verge": 10,
-        "techcrunch": 20,
-        "ars_technica": 20,
-        "qbitai": 10,
-        "tmtpost": 18,
-        "cnbeta": 50
-      },
-      "items": [
-        {
-          "id": "cnbeta:b3486ecf065b",
-          "title": "GPT-6.1 Sol参与活体小鼠脑手术：连续操作三次 定位误差减半",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 2.529,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1585444.htm",
-          "published_at": "2026-11-08T07:46:49+00:00",
-          "summary": "<p>据《WIRED》此前报道及生物科技公司Exin Therapeutics最新披露，OpenAI旗下AI模型GPT-6.1 Sol已被用于活体小鼠脑部手术实验，并在连续三次操作中，通过外科医生的反馈改善了定位表现。到第三次操作时，其识别关键解剖标志的耗时从169秒缩短至86秒，定位误差从0.6毫米降至0.3毫米。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1585444.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:4a258db68efd",
-          "title": "ChatGPT突现封号风波 200美元Pro用户也遭殃",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.707,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1585460.htm",
-          "published_at": "2026-11-08T08:12:06+00:00",
-          "summary": "<p>近日，多名用户在Reddit及OpenAI官方开发者社区反映，自己的ChatGPT账号突然遭到停用，其中包括每月订阅费用为200美元的Pro用户。部分用户表示，账号被封前没有收到任何通知，长期积累的聊天记录和工作资料也因此无法访问。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1585460.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:48f497c567e6",
-          "title": "OpenAI 无预警大规模封号",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.705,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1585452.htm",
-          "published_at": "2026-11-08T08:09:42+00:00",
-          "summary": "<p>一觉醒来，多个GPT账号被封号了！OpenAI突然开启大屠杀模式，没有任何邮件通知，直接把账号彻底删除注销。屏幕上只有一行报错：“<strong>您的账户已被删除或停用</strong>（You do not have an account because it has been deleted or deactivated）”。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1585452.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:24a824331b87",
-          "title": "Anthropic未发布模型参与研究 实验室称3天证明量子计算重要猜想",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.704,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1585450.htm",
-          "published_at": "2026-11-08T08:08:38+00:00",
-          "summary": "<p>据Business Insider报道，物理超智能实验室Physical Superintelligence（PSI）称，其利用一款尚未公开的Anthropic模型，在3天内找到了量子计算领域“阿伦森—安拜尼斯猜想”的证明。该猜想自2008年提出以来一直悬而未决，涉及量子计算机在何种情况下能够大幅快于传统计算机。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1585450.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:7b9a80c4bc8d",
-          "title": "消息称Anthropic拟感恩节前上市 寻求募资至多1000亿美元",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.686,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1585442.htm",
-          "published_at": "2026-11-08T07:46:11+00:00",
-          "summary": "<p>据《金融时报》报道，尽管科技股近期遭遇大幅抛售，人工智能公司Anthropic仍在推进首次公开募股（IPO），计划在美国感恩节前上市，寻求融资800亿至1000亿美元，目标估值为1.25万亿至1.75万亿美元。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1585442.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "tmtpost:091d0131ac52",
-          "title": "从资本密集到人力密集：全球AI的瓶颈，卡在缺乏“电工”",
-          "source": "tmtpost",
-          "source_label": "钛媒体",
-          "importance": 1.645,
-          "url": "https://www.tmtpost.com/8194549.html",
-          "published_at": "2026-11-08T06:55:09+00:00",
-          "summary": "AI 基建瓶颈几经转移：从 GPU、电力、电气设备，如今落到电工等施工人力。资本可买断设备排期，却无法压缩技工数年培养周期。这场 AI 竞赛，正从资本密集转向人力密集，人力供给约束，或将决定算力扩张长期上限。"
-        }
-      ]
-    },
     {
       "generated_at": "2026-11-08T22:16:33.288869+00:00",
       "generated_ts": 1794176193.288869,
@@ -5298,6 +5209,221 @@
           "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
           "published_at": "2026-12-07T15:47:33+00:00",
           "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal."
+        }
+      ]
+    },
+    {
+      "generated_at": "2026-12-08T18:49:45.922727+00:00",
+      "generated_ts": 1796755785.922727,
+      "sources": {
+        "openai_blog": 50,
+        "the_verge": 10,
+        "techcrunch": 20,
+        "ars_technica": 20,
+        "qbitai": 10,
+        "tmtpost": 17,
+        "cnbeta": 50
+      },
+      "items": [
+        {
+          "id": "techcrunch:601e08d6273d",
+          "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+          "source": "techcrunch",
+          "source_label": "TechCrunch",
+          "importance": 2.688,
+          "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+          "published_at": "2026-12-08T15:01:22+00:00",
+          "summary": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity."
+        },
+        {
+          "id": "cnbeta:133dcaa246bc",
+          "title": "《纽约时报》起诉SpaceX 指控其未经授权使用新闻内容训练并运营Grok",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.648,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1589910.htm",
+          "published_at": "2026-12-08T14:30:22+00:00",
+          "summary": "<p>《纽约时报》已对埃隆·马斯克旗下的太空探索技术公司SpaceX提起版权侵权诉讼，指控该公司未经许可使用其新闻文章来训练和运行人工智能聊天机器人Grok。该诉讼于周一在旧金山联邦法院提交。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1589910.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "techcrunch:fbd6ca166941",
+          "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+          "source": "techcrunch",
+          "source_label": "TechCrunch",
+          "importance": 2.393,
+          "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+          "published_at": "2026-12-08T11:00:00+00:00",
+          "summary": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead."
+        },
+        {
+          "id": "cnbeta:0ef4ae021288",
+          "title": "被Claude封号逼疯的中国人 已经飞去非洲农村收账号了",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.183,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1589858.htm",
+          "published_at": "2026-12-08T07:49:20+00:00",
+          "summary": "<p>“凌晨三点，在非洲布隆迪的原始部落，一位从没上过学的五十多岁大妈，在AI智能体Claude Code上写了三行代码，还敲了几十个简体中文页面，并消耗了500万Token。”与此同时，位于旧金山的Claude母公司Anthropic的工作人员，在后台看到了非洲大妈的这番操作，陷入了沉思：传说中的瓦坎达难道真的存在？</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1589858.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:eefb80232854",
+          "title": "微软AI负责人：落后于最前沿模型两到三个月是有意为之",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.176,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1589854.htm",
+          "published_at": "2026-12-08T07:42:40+00:00",
+          "summary": "<p>微软人工智能（Microsoft AI）首席执行官穆斯塔法·苏莱曼（Mustafa Suleyman）表示，在人工智能模型方面略微落后于 OpenAI 和 Anthropic 的顶尖产品，是他们有意为之的选择。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1589854.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:582c3c57009d",
+          "title": "OpenAI、微软和英伟达希望让用户更轻松地在不同AI代理之间切换",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.131,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1589844.htm",
+          "published_at": "2026-12-08T06:59:13+00:00",
+          "summary": "<p>OpenAI、微软、英伟达与Notion联合发起“可互操作上下文”工作组，希望让用户在不同AI智能体之间更方便地迁移和复用已有信息、工具与设置。目前，几乎所有主要科技公司都在开发面向不同场景的AI智能体，但行业尚未形成统一的构建标准。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1589844.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "openai_blog:b5a35ae97fbc",
+          "title": "Millennium expands access to OpenAI models and expertise",
+          "source": "openai_blog",
+          "source_label": "openai_blog",
+          "importance": 2.012,
+          "url": "https://openai.com/index/millennium-expands-openai-access",
+          "published_at": "2026-12-08T05:00:00+00:00",
+          "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams."
+        },
+        {
+          "id": "the_verge:a8279dab81a2",
+          "title": "A data center trade group set new standards for companies",
+          "source": "the_verge",
+          "source_label": "The Verge",
+          "importance": 1.997,
+          "url": "https://www.theverge.com/news/1052007/data-center-coalition-standards",
+          "published_at": "2026-12-08T18:46:52+00:00",
+          "summary": "The Data Center Coalition released a set of six standards it will hold members accountable to, yet another move the industry is taking in response to the fury data centers have sparked in communities across the US. The coalition includes Amazon Web Services, Google, Microsoft, Meta, Anthropic, OpenA"
+        },
+        {
+          "id": "cnbeta:db323f5cd03f",
+          "title": "起诉书称一名代表Megaspeed工作的中国籍CEO将NVIDIA的AI芯片转运至中国",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.898,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1589932.htm",
+          "published_at": "2026-12-08T17:01:10+00:00",
+          "summary": "<p>美司法部指控称，一名受新加坡云计算公司Megaspeed委托行事的中国电子企业高管，与其他商人合谋，将装有英伟达高性能人工智能芯片的计算机服务器转售至中国。这份于周二解封的更新版起诉书，是特朗普政府迄今就Megaspeed涉嫌协助向中国走私英伟达芯片提出的最明确指控。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1589932.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "techcrunch:7a6a23634937",
+          "title": "A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem",
+          "source": "techcrunch",
+          "source_label": "TechCrunch",
+          "importance": 1.88,
+          "url": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/",
+          "published_at": "2026-12-08T16:41:00+00:00",
+          "summary": "Formal, founded by Mokhtar Bacha, has wowed investors by clamping down on what AI agents are allowed to do at the network layer and rapidly signing big-name customers."
+        },
+        {
+          "id": "cnbeta:0b97a10627f6",
+          "title": "DeepSeek新模型传闻再起：价格直降50% 参数量最大8万亿",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.794,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1589920.htm",
+          "published_at": "2026-12-08T15:04:18+00:00",
+          "summary": "<p>DeepSeek什么时候发布新模型不仅是国内用户在关注，海外网友也异常热情，前两天官方刚否认了V5的发布消息，现在新的传闻又起来了，甚至连价格都偷跑了。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1589920.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:0eda5d799324",
+          "title": "AI数据中心吞噬芯片产能 汽车厂商再度为芯片短缺做好应对",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.789,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1589916.htm",
+          "published_at": "2026-12-08T14:58:15+00:00",
+          "summary": "<p>AI 浪潮下数据中心大规模扩张，引发存储芯片短缺。各大车企正争分夺秒，力求避免再度上演半导体供应危机。全球汽车制造商都在全力规避新一轮半导体短缺。 随着人工智能行业蓬勃发展，数据中心建设遍地开花，引发一轮划时代的存储芯片紧缺，依赖半导体的汽车零部件供应商库存正在不断消耗。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1589916.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "the_verge:5cd54d0c6475",
+          "title": "Roblox’s AI game-making tool is rolling out in the US",
+          "source": "the_verge",
+          "source_label": "The Verge",
+          "importance": 1.74,
+          "url": "https://www.theverge.com/games/1051753/roblox-build-ai-game-making-tool-us",
+          "published_at": "2026-12-08T14:00:00+00:00",
+          "summary": "Roblox's Build feature, which lets users create games on their mobile phones with AI prompts, is rolling out in the US starting today. Players age 9 or older who have had their age verified will be eligible to use the tool, according to spokesperson Sophie Jennings. Roblox announced Build earlier th"
+        },
+        {
+          "id": "cnbeta:924118c2a2e9",
+          "title": "Linux内核安全漏洞修复量今年激增 500% AI活动带来巨大压力",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.74,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1589892.htm",
+          "published_at": "2026-12-08T14:00:26+00:00",
+          "summary": "<p>据 Linux 内核稳定分支首席维护者、内核项目二号人物 Greg Kroah-Hartman 在东京开源峰会日本站主题演讲前分享的数据，2026 年 Linux 内核的安全修复数量较去年增长 500%。这一数字被认为与人工智能及大语言模型在内核开发中的大量参与密切相关。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1589892.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "tmtpost:47cff5074208",
+          "title": "大模型2026，谁在领跑谁在陪跑",
+          "source": "tmtpost",
+          "source_label": "钛媒体",
+          "importance": 1.544,
+          "url": "https://www.tmtpost.com/8233037.html",
+          "published_at": "2026-12-08T09:51:58+00:00",
+          "summary": "轮番领先成常态。"
+        },
+        {
+          "id": "tmtpost:8ccfd82a9214",
+          "title": "阿里HappyWan45秒的胜利，和视频模型算不过来的账",
+          "source": "tmtpost",
+          "source_label": "钛媒体",
+          "importance": 1.544,
+          "url": "https://www.tmtpost.com/8232971.html",
+          "published_at": "2026-12-08T09:51:55+00:00",
+          "summary": "Sora没能跨过的那道坎还在。"
+        },
+        {
+          "id": "tmtpost:783e981c6f40",
+          "title": "Claude用户投奔谷歌，反重力再烂都挡不住",
+          "source": "tmtpost",
+          "source_label": "钛媒体",
+          "importance": 1.539,
+          "url": "https://www.tmtpost.com/8232826.html",
+          "published_at": "2026-12-08T09:45:26+00:00",
+          "summary": "模型好才是真的好。"
+        },
+        {
+          "id": "cnbeta:9c0342ddc62b",
+          "title": "美媒披露2.8万条对话：OpenAI枪击案预警未报警细节",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.468,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1589876.htm",
+          "published_at": "2026-12-08T08:07:20+00:00",
+          "summary": "<p>12月8日，据《华尔街日报》报道，在加拿大Tumbler Ridge校园枪击案发生约8个月前，OpenAI内部人员已经审查过涉案人员与ChatGPT的暴力对话，部分员工建议向执法部门报告，但公司最终仅封禁相关账号，未联系警方。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1589876.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:66ad2614e763",
+          "title": "美国加强打击令中国科技业加速补足算力 走私者转向欧洲中转AI芯片",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.424,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1589846.htm",
+          "published_at": "2026-12-08T07:04:41+00:00",
+          "summary": "<p>据多名知情人士透露，随着华盛顿加大对经东南亚非法输华芯片的打击力度，<strong>中国走私者正将先进芯片的采购与转运路线转向欧洲。英国、法国、德国和丹麦近来成为购买英伟达AI芯片的新中转枢纽。</strong></p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1589846.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "qbitai:f92e07cf682e",
+          "title": "OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
+          "source": "qbitai",
+          "source_label": "量子位",
+          "importance": 1.26,
+          "url": "https://www.qbitai.com/2026/12/515914.html",
+          "published_at": "2026-12-08T02:50:12+00:00",
+          "summary": "OmAI联汇正式发布全新端侧原生多模态模型——VLX-Decide"
         }
       ]
     }
