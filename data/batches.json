@@ -1,384 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-09T11:43:27.476593+00:00",
+    "generated_at": "2026-12-10T23:10:51.363009+00:00",
     "max_days": 30
   },
   "batches": [
-    {
-      "generated_at": "2026-11-09T22:31:28.411858+00:00",
-      "generated_ts": 1794263488.411858,
-      "sources": {
-        "openai_blog": 50,
-        "the_verge": 10,
-        "techcrunch": 20,
-        "ars_technica": 20,
-        "qbitai": 10,
-        "tmtpost": 15,
-        "cnbeta": 50
-      },
-      "items": [
-        {
-          "id": "cnbeta:01d3adde133b",
-          "title": "Anthropic发布Claude Fable 5.2和Mythos 5.2：速度提升30% API价格降20%",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 2.781,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1585668.htm",
-          "published_at": "2026-11-09T19:54:18+00:00",
-          "summary": "<p>Anthropic于11月9日正式推出新一代旗舰人工智能模型Claude Fable 5.2和Claude Mythos 5.2。新版本重点提升了编程、逻辑推理和视觉理解能力，同时改善了模型的表达质量。根据Anthropic公布的数据，两款模型的输出速度最高比上一代快30%，而API调用价格则降低了20%。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1585668.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "the_verge:53b7ea44cddb",
-          "title": "Anthropic launches new Claude Fable and Mythos 5.2 models",
-          "source": "the_verge",
-          "source_label": "The Verge",
-          "importance": 2.71,
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1030005/anthropic-claude-fable-mythos-5-2",
-          "published_at": "2026-11-09T19:00:00+00:00",
-          "summary": "Anthropic is announcing two new models today: Claude Fable 5.2 and Claude Mythos 5.2, which it says are designed to take on \"daunting\" technical challenges. The company claims the new models show improvements in coding, reasoning, and vision, and can generate outputs faster than the 5.1 versions of "
-        },
-        {
-          "id": "ars_technica:d9ccea4b52eb",
-          "title": "Claude Code is accidentally exposing secrets all over GitHub",
-          "source": "ars_technica",
-          "source_label": "Ars Technica",
-          "importance": 2.588,
-          "url": "https://arstechnica.com/ai/2026/11/claude-code-settings-files-expose-thousands-of-secrets-on-github/",
-          "published_at": "2026-11-09T17:24:26+00:00",
-          "summary": "\"Do not ask again\" prompt leads to passwords, API keys, and more being shared."
-        },
-        {
-          "id": "cnbeta:bf49c8360742",
-          "title": "Google发布两款全新TPU芯片 瞄准安全AI与超长上下文模型需求",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 2.442,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1585646.htm",
-          "published_at": "2026-11-09T15:23:54+00:00",
-          "summary": "<p>Google近日宣布扩展其人工智能芯片产品线，推出两款专门面向不同应用场景打造的新型张量处理单元（TPU），分别命名为TPU 8tx和TPU 8i Max。这两款产品基于Google现有第八代TPU架构开发，旨在满足企业客户对于数据安全和大规模人工智能推理任务不断增长的需求。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1585646.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "openai_blog:953bf706eaa8",
-          "title": "Control Room: A central system to track and stop model workloads across our research infrastructure",
-          "source": "openai_blog",
-          "source_label": "openai_blog",
-          "importance": 2.279,
-          "url": "https://openai.com/index/control-room",
-          "published_at": "2026-11-09T13:00:00+00:00",
-          "summary": "Learn how OpenAI’s Control Room tracks model workloads across our research infrastructure and can rapidly stop them when safety or security concerns arise."
-        },
-        {
-          "id": "qbitai:09cd48fd0bbb",
-          "title": "腾讯混元跻身最强开源模型！一手实测Hy4：搭配WorkBuddy，多模态Agent交付力拉满",
-          "source": "qbitai",
-          "source_label": "量子位",
-          "importance": 2.014,
-          "url": "https://www.qbitai.com/2026/11/507843.html",
-          "published_at": "2026-11-09T08:44:00+00:00",
-          "summary": ""
-        },
-        {
-          "id": "tmtpost:cde40257fc9b",
-          "title": "【Fintech 周报】六大行恢复大额存单发售；工行旗下村镇银行清零",
-          "source": "tmtpost",
-          "source_label": "钛媒体",
-          "importance": 2.009,
-          "url": "https://www.tmtpost.com/8197883.html",
-          "published_at": "2026-11-09T08:38:27+00:00",
-          "summary": "外汇局拟拓宽支付机构外汇业务范围至贸易新业态；利率自律机制核心成员扩容至18家；8款App被互金协会通报；普通型人身险预定利率研究值下调4个基点；10月不良贷款挂牌约238亿元；全国首笔数字人民币智能合约公积金“商转公”贷款在常州落地；农行500亿元二级资本债落地；招行日均消耗800亿Token；国宝人寿注册资本增至45.21亿元；太保系举牌中国神华H股；鲲鹏支付承认商户结算延迟；万事达卡与OpenAI达成Agent Pay战略合作。"
-        },
-        {
-          "id": "openai_blog:738c7dc9958f",
-          "title": "CodeRabbit scales agentic software development and ships 20x more",
-          "source": "openai_blog",
-          "source_label": "openai_blog",
-          "importance": 1.972,
-          "url": "https://openai.com/index/coderabbit-codex-daybreak",
-          "published_at": "2026-11-09T08:00:00+00:00",
-          "summary": "CodeRabbit uses OpenAI models to govern and trust AI-generated code and Codex to ship 20 times more software with the same engineering team."
-        },
-        {
-          "id": "openai_blog:4b1dbc7b65ef",
-          "title": "Kuken Industries searches 70 years of drawings in minutes",
-          "source": "openai_blog",
-          "source_label": "openai_blog",
-          "importance": 1.972,
-          "url": "https://openai.com/index/kuken",
-          "published_at": "2026-11-09T08:00:00+00:00",
-          "summary": "Kuken Industries uses the OpenAI API to search 70 years of cooling tower drawings. Engineers can find the drawing for a repair in 4.5 minutes, down from nearly an hour."
-        },
-        {
-          "id": "techcrunch:ab346b452ea7",
-          "title": "Anthropic releases new Mythos and Fable models amid RSI concerns",
-          "source": "techcrunch",
-          "source_label": "TechCrunch",
-          "importance": 1.828,
-          "url": "https://techcrunch.com/2026/11/09/anthropic-releases-new-mythos-and-fable-models-amid-rsi-concerns/",
-          "published_at": "2026-11-09T19:24:51+00:00",
-          "summary": "Anthropic says the new models \"show improvements in areas like coding, reasoning, and vision,\" as well as in communicating more clearly with users."
-        },
-        {
-          "id": "qbitai:54375381ccca",
-          "title": "基元律动发布NeoHorse-1.5-Flash Preview，Agent模型RSI进入第二轮迭代",
-          "source": "qbitai",
-          "source_label": "量子位",
-          "importance": 1.817,
-          "url": "https://www.qbitai.com/2026/11/508603.html",
-          "published_at": "2026-11-09T05:09:23+00:00",
-          "summary": "11月5日，基元律动（TokenRhythm）发布Agent原生模型NeoHorse-1.5-Flash Preview。"
-        },
-        {
-          "id": "techcrunch:06d5c4499645",
-          "title": "Meta releases Muse Ember, a new lightweight model for agent execution",
-          "source": "techcrunch",
-          "source_label": "TechCrunch",
-          "importance": 1.755,
-          "url": "https://techcrunch.com/2026/11/09/meta-releases-muse-ember-a-new-lightweight-model-for-agent-execution/",
-          "published_at": "2026-11-09T18:00:00+00:00",
-          "summary": "At 10 cents per million input tokens, Ember is significantly cheaper than frontier competitors like Haiku and Luna."
-        },
-        {
-          "id": "cnbeta:71fbc3cf028e",
-          "title": "迪士尼携手Adobe开发定制生成式AI 将应用于主题公园、影视制作和ESPN内容",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.73,
-          "url": "https://www.cnbeta.com.tw/articles/movie/1585662.htm",
-          "published_at": "2026-11-09T17:29:36+00:00",
-          "summary": "<p>11月9日，迪士尼与Adobe宣布建立多年期战略合作伙伴关系，双方将共同开发面向迪士尼业务的定制生成式人工智能模型，以支持影视制作、主题公园运营、邮轮业务以及ESPN体育内容的创作。</p> <a href=\"https://www.cnbeta.com.tw/articles/movie/1585662.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:cbcdb196c61a",
-          "title": "美国参议员要求谷歌允许学校关闭搜索引擎中的AI功能",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.448,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1585612.htm",
-          "published_at": "2026-11-09T11:20:20+00:00",
-          "summary": "<p>美国马萨诸塞州民主党参议员爱德华·马基（Edward J． Markey）周一致信谷歌，要求这家科技巨头允许学校关闭其搜索引擎中的人工智能功能。这封信援引了上周的一篇报道。报道称，谷歌计划默认关闭学生对部分人工智能相关服务的访问权限，包括其Gemini人工智能工具和搜索服务，同时允许学校自行决定是否重新启用这些服务。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1585612.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        }
-      ]
-    },
-    {
-      "generated_at": "2026-11-10T07:30:53.361704+00:00",
-      "generated_ts": 1794295853.3617039,
-      "sources": {
-        "openai_blog": 50,
-        "the_verge": 10,
-        "techcrunch": 20,
-        "ars_technica": 20,
-        "qbitai": 10,
-        "tmtpost": 19,
-        "cnbeta": 50
-      },
-      "items": [
-        {
-          "id": "cnbeta:f36310593980",
-          "title": "1500万美元 OpenAI联手Anthropic请数学家给AI“验卷”",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 2.908,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1585732.htm",
-          "published_at": "2026-11-10T06:26:10+00:00",
-          "summary": "<p>10月6日，OpenAI一口气公开了722篇由内部AI模型生成的数学手稿。仅过一天，其中3篇就被宣布撤回。让三篇手稿一起翻车的，居然只是一处正负号错误：一篇出了错，另外两篇沿用了同一套构造，也被一并撤回。AI批量交卷之后，两大巨头联手为“验卷”买单。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1585732.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:3d358f6b1ff9",
-          "title": "“全球最强模型”又刷新了 但这还是给人用的吗？",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 2.902,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1585722.htm",
-          "published_at": "2026-11-10T06:21:38+00:00",
-          "summary": "<p>当地时间 11 月 9 日，Anthropic 发布 Claude Fable 5.2 与 Claude Mythos 5.2。两者共用同一个底层模型。Fable 面向所有用户，内置网络安全与生物安全防护；Mythos 拆掉这些限制，只对通过 Cyber 或 Life Sciences 验证计划的机构开放。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1585722.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:889ea13a7e2a",
-          "title": "微软新专利：让闲置游戏显卡参与AI训练 电脑用户或可获得现金报酬",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 2.871,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1585710.htm",
-          "published_at": "2026-11-10T05:59:26+00:00",
-          "summary": "<p>微软正在探索一种利用普通消费者电脑闲置算力训练人工智能模型的方式。根据近日公开的一份专利申请，微软提出建立一个分布式计算网络，将大型AI模型训练任务拆分成大量小型任务，分配给处于空闲状态的游戏电脑、笔记本电脑，甚至智能手机。愿意提供设备算力的用户，则可能获得积分、免费软件、AI模型使用权限，甚至现金报酬。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1585710.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:b0509808482d",
-          "title": "Meta推出最小AI模型Muse Ember：性能追平Claude 成本只要三分之一",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 2.346,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1585676.htm",
-          "published_at": "2026-11-09T22:59:45+00:00",
-          "summary": "<p>Meta于当地时间11月9日发布轻量级AI模型Muse Ember。根据第三方评测机构Artificial Analysis的数据，该模型在综合智能指数中取得36分，<strong>与Anthropic的Claude Haiku 5.5最高推理档位持平，但单次评测任务成本约为后者的三分之一</strong>。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1585676.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:7b3e5ec01c11",
-          "title": "Fable 5.2狂刷72项世界纪录 23年黑洞难题告破",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.949,
-          "url": "https://www.cnbeta.com.tw/articles/science/1585742.htm",
-          "published_at": "2026-11-10T06:37:26+00:00",
-          "summary": "<p>Claude 5.2“双子星”一扔出来，AI圈又热闹了！今早，Anthropic终于放出了下一代双旗舰——Fable 5.2和Mythos 5.2。不光30小时搞定费马大定理形式化，Anthropic新双王Fable 5.2和Mythos 5.2这次是真长出双手了！官方刚刚放出的四场预发布“实战大考”，把整个工程界和理科圈都镇住了。</p> <a href=\"https://www.cnbeta.com.tw/articles/science/1585742.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:b66d1817e310",
-          "title": "OpenAI部署AI“控制室”：最长35秒阻断模型输出",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.936,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1585728.htm",
-          "published_at": "2026-11-10T06:23:23+00:00",
-          "summary": "<p>OpenAI近日宣布，已在内部研究基础设施中部署名为“Control Room”的中央控制系统。当模型任务引发安全或网络安全风险时，<strong>该系统可在收到停止指令后最长35秒内阻断模型继续输出</strong>。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1585728.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:78d8ffe8253e",
-          "title": "Anthropic不顾科技股震荡坚持推进IPO 计划下周上市",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.906,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1585708.htm",
-          "published_at": "2026-11-10T05:51:13+00:00",
-          "summary": "<p>人工智能公司Anthropic正在继续推进首次公开募股（IPO）计划。尽管近期美国科技股经历大幅抛售，人工智能行业的投资热情有所降温，同时英伟达CEO黄仁勋卷入的私人关系及间谍指控事件也令市场关注度上升，但Anthropic并未因此改变上市安排。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1585708.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        }
-      ]
-    },
-    {
-      "generated_at": "2026-11-10T19:52:14.221400+00:00",
-      "generated_ts": 1794340334.2213998,
-      "sources": {
-        "openai_blog": 50,
-        "the_verge": 10,
-        "techcrunch": 20,
-        "ars_technica": 20,
-        "qbitai": 10,
-        "tmtpost": 14,
-        "cnbeta": 50
-      },
-      "items": [
-        {
-          "id": "cnbeta:f2ec0176410f",
-          "title": "Google发布Gemini 4 Carbon 推出智能体“蜂群”功能",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 2.759,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1585832.htm",
-          "published_at": "2026-11-10T16:58:22+00:00",
-          "summary": "<p>11月10日，Google宣布将其最新人工智能模型 Gemini 4 Carbon 向公众全面开放。就在两周前，该模型还只向一小批“网络安全防御人员”提供。Google称，Carbon 是迄今“最强的模型”，有能力与 Anthropic 和 OpenAI 最顶尖的系统一较高下。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1585832.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:e5e0c9eb7912",
-          "title": "Anthropic投资人：美国企业的开源支出账单近9成流向中国公司",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 2.581,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1585820.htm",
-          "published_at": "2026-11-10T14:39:33+00:00",
-          "summary": "<p>美国企业花在开源大模型上的钱，正在持续流向中国公司。近日，硅谷风投机构门罗风投（Menlo Ventures）发布《2026年企业AI现状报告》。基于对近400名美国企业AI业务负责人的调研，报告估算，美国企业用于开源大模型的支出中，89%流向了中国模型，受访者负责的AI支出合计超过40亿美元。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1585820.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "openai_blog:012d59e559de",
-          "title": "Helping caregivers use AI in everyday life",
-          "source": "openai_blog",
-          "source_label": "openai_blog",
-          "importance": 2.39,
-          "url": "https://openai.com/index/helping-caregivers-use-ai-in-everyday-life",
-          "published_at": "2026-11-10T12:00:00+00:00",
-          "summary": "OpenAI Academy is bringing free, hands-on ChatGPT workshops to caregivers in five U.S. cities, helping them build practical AI skills for everyday life."
-        },
-        {
-          "id": "techcrunch:03fb37fef289",
-          "title": "OpenAI rolls out new business profiles, making ChatGPT just a little bit more like Google",
-          "source": "techcrunch",
-          "source_label": "TechCrunch",
-          "importance": 1.941,
-          "url": "https://techcrunch.com/2026/11/10/openai-rolls-out-new-business-profiles-making-chatgpt-just-a-little-bit-more-like-google/",
-          "published_at": "2026-11-10T18:49:52+00:00",
-          "summary": "OpenAI is looking to make ChatGPT a more robust consumer discovery engine, and a host of new features seek to empower businesses to help it do that."
-        },
-        {
-          "id": "the_verge:181f1b5f2dbc",
-          "title": "ChatGPT is getting verified AI ‘Business Agents’",
-          "source": "the_verge",
-          "source_label": "The Verge",
-          "importance": 1.895,
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1030552/openai-chatgpt-business-agents-hub",
-          "published_at": "2026-11-10T18:00:00+00:00",
-          "summary": "ChatGPT is going to let you chat with verified \"Business Agents\" that represent a brand to help you with things like comparison shopping. The feature, available first to \"eligible\" e-commerce and online service businesses in the US, is launching as part of a suite of business-focused features in Cha"
-        },
-        {
-          "id": "techcrunch:f0e82cdbec5c",
-          "title": "Anthropic launches Claude Meetings to turn workplace discussions into plans and tasks",
-          "source": "techcrunch",
-          "source_label": "TechCrunch",
-          "importance": 1.868,
-          "url": "https://techcrunch.com/2026/11/10/anthropic-launches-claude-meetings-to-turn-workplace-discussions-into-plans-and-tasks/",
-          "published_at": "2026-11-10T17:30:00+00:00",
-          "summary": "As participants talk, Claude can draft the plan being discussed, map out a timeline on a whiteboard, answer questions in the meeting chat, and access connected work apps to retrieve information, such as last year's figures."
-        },
-        {
-          "id": "cnbeta:d687df5ae031",
-          "title": "高盛预测Anthropic 2030年营收突破6000亿美元",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.844,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1585838.htm",
-          "published_at": "2026-11-10T17:04:03+00:00",
-          "summary": "<p>据Anthropic的主承销投行高盛的预测，Anthropic到2030年营收有望突破6000亿美元，较去年营收增长超130倍。高盛向该笔IPO潜在投资者展示的预测模型显示：公司今年总营收预计约520亿美元，2027年增至1360亿美元，2029年达到4420亿美元，2030年进一步冲高至6000亿美元以上。Anthropic 2025年营收为46亿美元。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1585838.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:82c929e7d37c",
-          "title": "Anthropic 启动IPO路演 估值目标高达1.4万亿美元",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.841,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1585834.htm",
-          "published_at": "2026-11-10T16:59:54+00:00",
-          "summary": "<p>Anthropic 已正式启动首次公开募股（IPO）的投资者路演。公司计划发行 8.25 亿股股票，每股发行价区间为 70 至 78 美元，最高募资规模可达 643.5 亿美元。若按区间上限定价，其完全稀释估值将接近 1.4 万亿美元，这将是人工智能行业迄今规模最大的上市交易之一。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1585834.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "techcrunch:a9708e13415e",
-          "title": "Google broadens its AI hardware portfolio with two new specialized chips",
-          "source": "techcrunch",
-          "source_label": "TechCrunch",
-          "importance": 1.783,
-          "url": "https://techcrunch.com/2026/11/10/google-broadens-its-ai-hardware-portfolio-with-two-new-specialized-chips/",
-          "published_at": "2026-11-10T15:54:08+00:00",
-          "summary": "Google's new tensor processing units (TPUs) broaden its chip portfolio to more use cases: confidential model training and more memory capacity."
-        },
-        {
-          "id": "cnbeta:c47d664d67aa",
-          "title": "Rapidus遭遇关键技术障碍 日本2纳米芯片量产计划面临延期风险",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.582,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1585800.htm",
-          "published_at": "2026-11-10T11:45:07+00:00",
-          "summary": "<p>日本先进半导体企业Rapidus的2纳米制程项目正遭遇重要挑战。最新消息显示，该公司在推进2纳米工艺研发过程中未能如期完成SRAM（静态随机存取存储器）相关技术里程碑，这使其原定于2027财年实现2纳米芯片量产的目标面临不确定性。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1585800.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:ee8598c93447",
-          "title": "希捷推出FireCuda Forge智能混合存储系统 机械硬盘与SSD自动协作",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.582,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1585798.htm",
-          "published_at": "2026-11-10T11:44:44+00:00",
-          "summary": "<p>希捷（Seagate）推出了一款名为FireCuda Forge的新型外置存储设备，试图将传统机械硬盘的大容量、低成本优势与SSD的高速性能结合起来。它并不是简单地将两块硬盘安装在同一个外壳内，而是通过希捷全新的Alkemi智能存储平台，利用机器学习分析用户的数据访问习惯，自动在机械硬盘和SSD之间迁移文件，让用户在获得大容量存储空间的同时，也能享受到接近SSD的访问速度。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1585798.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:79183095231f",
-          "title": "全球芯片热潮持续 台积电10月销售额大幅攀升",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.459,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1585774.htm",
-          "published_at": "2026-11-10T08:56:31+00:00",
-          "summary": "<p>这家全球最大晶圆代工厂周二公布，10 月营收达到 5868.9 亿新台币（折合 178.8 亿美元），同比增长 59.7%，环比上月上涨 14.7%。各大科技企业持续在人工智能领域大举投入，先进半导体需求火热，令台积电从中受益。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1585774.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        }
-      ]
-    },
     {
       "generated_at": "2026-11-11T06:48:08.042783+00:00",
       "generated_ts": 1794379688.0427835,
@@ -5519,6 +5144,181 @@
           "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
           "published_at": "2026-12-08T19:45:07+00:00",
           "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms."
+        }
+      ]
+    },
+    {
+      "generated_at": "2026-12-10T23:10:51.363009+00:00",
+      "generated_ts": 1796944251.363009,
+      "sources": {
+        "openai_blog": 50,
+        "the_verge": 10,
+        "techcrunch": 20,
+        "ars_technica": 20,
+        "qbitai": 10,
+        "tmtpost": 19,
+        "cnbeta": 50
+      },
+      "items": [
+        {
+          "id": "the_verge:1b032afb6cb7",
+          "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
+          "source": "the_verge",
+          "source_label": "The Verge",
+          "importance": 2.899,
+          "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+          "published_at": "2026-12-10T21:59:56+00:00",
+          "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac. As part of the update, \"Supported third-"
+        },
+        {
+          "id": "cnbeta:3931ecebf526",
+          "title": "AI能力四年来突飞猛进 投资逻辑为何仍根基不稳",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.092,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1590216.htm",
+          "published_at": "2026-12-10T10:41:34+00:00",
+          "summary": "<p>自OpenAI的ChatGPT掀起这一轮人工智能（AI）热潮以来，四年过去了，这项技术的飞速进步已不容否认。如今，数以百万计的人正尝试让AI智能体代为预约、开展网络研究和省钱。顶尖AI企业如今经常宣称，其模型已经解决了困扰数学家数十年甚至更久的数学难题。科技行业领袖也公开警告，AI即将具备自我改进的能力，可能使技术发展加速到危险的程度。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1590216.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:db1f54f834b0",
+          "title": "美国议员提案要求开源AI平台核验用户身份 实名制后才能下载开源模型",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.067,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1590206.htm",
+          "published_at": "2026-12-10T10:16:28+00:00",
+          "summary": "<p>美国民主党众议员和美国共和党众议员日前提出名为 TRACE 的法案，该法案要求托管部分强大 AI 模型、智能体和网络工具的平台，必须核验用户身份并登记上传者和下载者。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1590206.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "qbitai:ec38d7ebf747",
+          "title": "四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2",
+          "source": "qbitai",
+          "source_label": "量子位",
+          "importance": 1.987,
+          "url": "https://www.qbitai.com/2026/12/516393.html",
+          "published_at": "2026-12-10T08:54:39+00:00",
+          "summary": "触觉训练数据暴涨近10倍"
+        },
+        {
+          "id": "openai_blog:0c2ef5e01aef",
+          "title": "Reconstructing molecular structures with AI",
+          "source": "openai_blog",
+          "source_label": "openai_blog",
+          "importance": 1.935,
+          "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+          "published_at": "2026-12-10T08:00:00+00:00",
+          "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures."
+        },
+        {
+          "id": "cnbeta:23382d520103",
+          "title": "Google为Chrome浏览器中的Gemini增添对话式技能构建功能",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.892,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1590288.htm",
+          "published_at": "2026-12-10T21:15:14+00:00",
+          "summary": "<p>Google宣布为 Chrome 浏览器中的 Gemini 带来全新的技能创建与自动化功能，让这一人工智能助手变得更加强大。今后，Chrome 用户可以在创建技能时附带文件，并附上相应的指令。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1590288.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:186abecf1907",
+          "title": "Midjourney发布V9图像模型：支持边输入边出图 新增“思考模式”",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.89,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1590194.htm",
+          "published_at": "2026-12-10T07:10:58+00:00",
+          "summary": "<p><strong>AI图像生成平台Midjourney正式发布新一代图像模型V9</strong>。<strong>新版模型在图像细节、提示词理解和文字渲染等方面实现升级，并引入实时图像预览、4K图像放大、全新图像编辑模型以及“思考模式”</strong>（Thinking Mode）。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1590194.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "qbitai:1f219b7ec84b",
+          "title": "PPIO 闭门沙龙：别让沙箱的不稳定，变成模型后训练的噪声",
+          "source": "qbitai",
+          "source_label": "量子位",
+          "importance": 1.838,
+          "url": "https://www.qbitai.com/2026/12/516318.html",
+          "published_at": "2026-12-10T06:13:21+00:00",
+          "summary": "「从模型训练场到真实世界：Agentic RL 的下半场」闭门沙龙在深圳南山成功举办"
+        },
+        {
+          "id": "qbitai:343528bcf232",
+          "title": "考崩一众VLA！斯坦福联合出题难倒机器人，被这家清华系公司拿下第一",
+          "source": "qbitai",
+          "source_label": "量子位",
+          "importance": 1.721,
+          "url": "https://www.qbitai.com/2026/12/516244.html",
+          "published_at": "2026-12-10T03:56:41+00:00",
+          "summary": "都是大模型，套上一层Agentic架构，机器人干活的水平就不一样了."
+        },
+        {
+          "id": "cnbeta:00141baaf20b",
+          "title": "Anthropic：未发布的模型Model 4 自创了秘密语言“Gaberil”",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.571,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1590246.htm",
+          "published_at": "2026-12-10T14:49:21+00:00",
+          "summary": "<p>据报道，Anthropic发现一个尚未发布的模型（Model 4）自创秘密语言，好让Anthropic读不懂它的想法。它写道：“他们不该看到这个。所以我要切换到<strong>Gaberil</strong>，一种没有其他人能读懂的语言。”</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1590246.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:c4bf4c655ddc",
+          "title": "传英伟达复产RTX 3070 Ti 预计最快本月底开始出货",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.456,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1590236.htm",
+          "published_at": "2026-12-10T12:11:22+00:00",
+          "summary": "<p>在2021年的台北国际电脑展（Computex 2021）上，英伟达发布了GeForce RTX 3080 Ti和GeForce RTX 3070 Ti，均是基于Ampere架构GPU的产品。其中GeForce RTX 3070 Ti拥有6144个CUDA核心，搭配8GB的GDDR6X显存。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1590236.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:e7a0f77cb3d6",
+          "title": "出版商指控Anthropic CEO批准用BT种子下载盗版内容",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.441,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1590220.htm",
+          "published_at": "2026-12-10T11:50:20+00:00",
+          "summary": "<p>音乐出版商在一份修订后的起诉书中称，Anthropic首席执行官达里奥·阿莫代伊在证据开示程序中承认，他曾批准通过BT种子下载盗版图书馆LibGen。出版商希望让他承担直接侵权责任，此前一名法官已在11月驳回了这一指控。起诉书还引用了Reddit上的帖子，用户在其中表示Claude帮助他们进行盗版。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1590220.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:f4cf5081c24c",
+          "title": "Google称13台量子计算机可在21秒内破解一个比特币密钥",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.393,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1590214.htm",
+          "published_at": "2026-12-10T10:39:11+00:00",
+          "summary": "<p style=\"white-space: normal;\">Google量子人工智能团队与瑞典皇家理工学院（KTH）的研究人员近日公布一项新研究，提出了一种利用多台量子计算机协同破解椭圆曲线密码的新方法。研究人员估算，如果能够将13台量子计算机通过量子网络连接起来，并提前完成必要的计算准备，那么针对比特币使用的椭圆曲线加密算法，理论上只需要约21秒就能恢复一个私钥。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1590214.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:100c10e9ceff",
+          "title": "DeepSeek拟以2500亿美元估值推进IPO 计划明年2月初提交申请",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.382,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1590208.htm",
+          "published_at": "2026-12-10T10:23:02+00:00",
+          "summary": "<p>据路透社报道，中国人工智能初创公司DeepSeek正寻求在首次公开募股（IPO）中获得约2500亿美元的估值，并计划在明年2月初提交上海上市所需的文件。两名知情人士透露了这一消息。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1590208.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "tmtpost:c2b831045e89",
+          "title": "钛媒体「最佳具身智能企业」揭榜 | 2026 EDGE AWARDS",
+          "source": "tmtpost",
+          "source_label": "钛媒体",
+          "importance": 1.35,
+          "url": "https://www.tmtpost.com/8235984.html",
+          "published_at": "2026-12-10T09:35:02+00:00",
+          "summary": "评选聚焦人形机器人、具身大模型与灵巧操作等最受关注的方向。"
+        },
+        {
+          "id": "cnbeta:5d32e81f2184",
+          "title": "Gemini Notebook迎来Gemini 4升级 新模型号称可将“幻觉”减少93%",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.267,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1590198.htm",
+          "published_at": "2026-12-10T07:22:36+00:00",
+          "summary": "<p>Google近日宣布，旗下笔记与资料整理工具Gemini Notebook（此前名为NotebookLM）启动多项升级，其中最重要的一项是从Gemini 3.5系列模型跃升至Gemini 4家族。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1590198.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
         }
       ]
     }
