@@ -1,209 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-11T15:26:09.948195+00:00",
+    "generated_at": "2026-12-12T09:47:01.360009+00:00",
     "max_days": 30
   },
   "batches": [
-    {
-      "generated_at": "2026-11-11T19:44:03.733386+00:00",
-      "generated_ts": 1794426243.7333858,
-      "sources": {
-        "openai_blog": 50,
-        "the_verge": 10,
-        "techcrunch": 20,
-        "ars_technica": 20,
-        "qbitai": 10,
-        "tmtpost": 16,
-        "cnbeta": 50
-      },
-      "items": [
-        {
-          "id": "cnbeta:f6a35385f76c",
-          "title": "Anthropic IPO获数倍超额认购 最高拟募资904亿美元 或创全球IPO纪录",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 2.59,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1585964.htm",
-          "published_at": "2026-11-11T14:38:44+00:00",
-          "summary": "<p>11月11日，知情人士透露，人工智能公司Anthropic的首次公开募股（IPO）已获得数倍超额认购，投资者认购意向远超可供发行的股票数量，显示机构投资者对这家Claude开发商的上市计划需求强劲。此次认购主要受到大型机构投资者提交大额认购意向的推动，具体发行安排仍可能调整。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1585964.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "tmtpost:c239991902b6",
-          "title": "Kimi开始\"出租\"数字员工：Agent计价锚点，正从软件预算滑向人力预算",
-          "source": "tmtpost",
-          "source_label": "钛媒体",
-          "importance": 2.182,
-          "url": "https://www.tmtpost.com/8201187.html",
-          "published_at": "2026-11-11T08:42:32+00:00",
-          "summary": "月之暗面发布托管智能体，市场多解读为\"功能升级\"。本文判断：这不是产品迭代，是用工形态重构——AI厂商正从\"卖token\"转向\"租数字员工\"。基于\"动态性\"原理，本文提出三层形态租买决策框架，揭示计价锚点正从IT预算滑向人力预算。通用场景租是主航道，但买不会消失；垂直场景进入混合态。"
-        },
-        {
-          "id": "qbitai:ce85fa856791",
-          "title": "卷起来了！11月11日，大模型厂商在天猫打5折",
-          "source": "qbitai",
-          "source_label": "量子位",
-          "importance": 2.035,
-          "url": "https://www.qbitai.com/2026/11/509085.html",
-          "published_at": "2026-11-11T06:18:09+00:00",
-          "summary": "大模型厂商智谱、MiniMax、千问办公、阿里云、Qoder都在天猫打5折。"
-        },
-        {
-          "id": "cnbeta:508216e526c9",
-          "title": "英特尔256核至强Diamond Rapids处理器真身曝光",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.987,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1585988.htm",
-          "published_at": "2026-11-11T19:30:08+00:00",
-          "summary": "<p>英特尔下一代服务器处理器Xeon 7“Diamond Rapids”近日首次以实体形式公开亮相。网络流传的照片显示，这款面向未来数据中心和人工智能基础设施打造的旗舰级处理器已经完成封装，标志着产品研发正稳步迈向正式发布阶段。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1585988.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:03a4e854bf6f",
-          "title": "DeepMind发布AlphaGenome 2 深入单个细胞寻找遗传变异与疾病之间的联系",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.765,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1585976.htm",
-          "published_at": "2026-11-11T15:24:42+00:00",
-          "summary": "<p>Google DeepMind推出了新一代基因组人工智能模型AlphaGenome 2，旨在更精确地预测DNA遗传变异如何影响人体不同类型的细胞，以及细胞在不同生物学状态下的活动。这项技术希望帮助研究人员从海量遗传信息中识别与疾病有关的关键变化，进一步揭示疾病发生机制，并为未来药物研发寻找新的靶点。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1585976.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:35905bcc33c0",
-          "title": "SpaceX推进“星际大脑”计划：豪掷先进太阳能技术冲刺100吉瓦太空算力目标",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.516,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1585934.htm",
-          "published_at": "2026-11-11T10:08:47+00:00",
-          "summary": "<p>美国太空探索技术公司（SpaceX）正进一步加快其“Starmind（星际大脑）”太空计算卫星网络建设步伐。根据最新披露的信息，SpaceX已与德国设备制造商SINGULUS TECHNOLOGIES达成新的供应合作协议，为其大规模生产高性能太阳能电池提供关键制造设备。公司计划通过这一合作，最终形成每年100吉瓦发电能力所需的太阳能电池生产规模，以满足未来庞大的太空人工智能计算需求。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1585934.htm\" target=\"_blank\"><strong>阅读全文</strong>"
-        },
-        {
-          "id": "cnbeta:c4e6ee6abb89",
-          "title": "OpenAI调整ChatGPT语音体系 逐步淘汰现有的标准模式",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.431,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1585932.htm",
-          "published_at": "2026-11-11T08:08:57+00:00",
-          "summary": "<p>OpenAI近日宣布对ChatGPT语音功能进行重大调整，计划逐步淘汰现有的“标准语音模式（Standard Voice Mode）”和“高级语音模式（Advanced Voice Mode）”品牌区分，转而整合为统一的新语音体验。不过，这一决定在用户社区引发了广泛争议，不少长期用户认为新方案削弱了原有功能特色和使用体验。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1585932.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:21cf0f38ea84",
-          "title": "DeepMind发布Gemini Robotics 2.5：奔驰工厂试点分拣成功率96%",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.417,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1585920.htm",
-          "published_at": "2026-11-11T07:48:00+00:00",
-          "summary": "<p>Google DeepMind于当地时间11月10日发布视觉-语言-动作（VLA）模型Gemini Robotics 2.5，称其为迄今能力最强的VLA模型。该模型已面向Google的机器人合作伙伴开放。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1585920.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:68ec4a560cbd",
-          "title": "AMD高管质疑英伟达、Arm“智能体CPU”：四年前没人能预知浪潮",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.412,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1585918.htm",
-          "published_at": "2026-11-11T07:40:54+00:00",
-          "summary": "<p>据Tom’s Hardware报道，<strong>AMD两名高管近日对英伟达和Arm将新款处理器描述为“专为智能体AI设计”的说法提出质疑。</strong>AMD企业副总裁Madhu Rangarajan表示，芯片研发周期长达数年，AMD并未在四年前就预见智能体AI兴起，再据此打造一款专用处理器。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1585918.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:bb003bd47f97",
-          "title": "OpenAI营收增至100亿美元但持续面临巨额亏损",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.398,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1585900.htm",
-          "published_at": "2026-11-11T07:19:52+00:00",
-          "summary": "<p>从第二季度到第三季度，OpenAI的营收增长了约50%至100亿美元，但该公司仍报告了巨额运营亏损，这表明其在追赶行业领先者Anthropic的努力中呈现出喜忧参半的结果。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1585900.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:3032124b9b4d",
-          "title": "美媒曝中国国防背景高校获得英伟达H200芯片 美国出口管制漏洞再受关注",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.381,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1585894.htm",
-          "published_at": "2026-11-11T06:54:04+00:00",
-          "summary": "<p>一份最新披露的采购记录显示，中国一所与中国人民解放军关系密切、同时被列入美国出口管制黑名单的高校，近期获得了英伟达先进H200人工智能芯片。相关发现再次引发美国政界对高端AI芯片流向中国以及现行出口管制措施有效性的讨论。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1585894.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "tmtpost:6a15e789d40a",
-          "title": "中国55%的Token烧在短剧，美国58%烧在代码：Token的流向，暴露了AI的两种“活法”",
-          "source": "tmtpost",
-          "source_label": "钛媒体",
-          "importance": 1.368,
-          "url": "https://www.tmtpost.com/8198782.html",
-          "published_at": "2026-11-11T06:35:11+00:00",
-          "summary": "本文通过核验 GitHub Copilot 用户与付费订阅数据、AI 短剧算力成本，厘清行业容易混淆的两组关键数字，对比流量型与生产力型 AI 的差异，拆解 Token 流向背后的商业逻辑，剥离行业流传的不实叙事，还原当下 AI 产业真实的付费与成本面貌。"
-        }
-      ]
-    },
-    {
-      "generated_at": "2026-11-12T07:25:56.761425+00:00",
-      "generated_ts": 1794468356.7614255,
-      "sources": {
-        "openai_blog": 50,
-        "the_verge": 10,
-        "techcrunch": 20,
-        "ars_technica": 20,
-        "qbitai": 10,
-        "tmtpost": 17,
-        "cnbeta": 50
-      },
-      "items": [
-        {
-          "id": "cnbeta:edadb0936b76",
-          "title": "英伟达CUDA护城河迎来新挑战 Claude仅用3天就让模型适配AMD AI加速器",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 2.865,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1586028.htm",
-          "published_at": "2026-11-12T05:50:06+00:00",
-          "summary": "<p>Anthropic 在 IPO 路演中披露，该公司使用 Claude Mythos Preview 协助适配 AMD AI 加速器。A 社称 Claude AI 仅用 3 天就让内部模型在 AMD MI355X 上完成提示词处理，并达到可用的性能水平。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1586028.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:36e942d919e1",
-          "title": "马斯克回应Anthropic或不续租SpaceX算力：乐意收回，但实际情况可能相反",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.939,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1586050.htm",
-          "published_at": "2026-11-12T06:22:03+00:00",
-          "summary": "<p><strong>针对Anthropic可能在2027年年中后停止租用SpaceX算力的消息，SpaceX CEO埃隆·马斯克在X平台回应称，公司乐意收回相关算力，但他认为实际情况可能恰恰相反。</strong></p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1586050.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "tmtpost:f9dcc605dbd8",
-          "title": "当算力遇上“电墙”，英飞凌豪赌300毫米氮化镓背后",
-          "source": "tmtpost",
-          "source_label": "钛媒体",
-          "importance": 1.932,
-          "url": "https://www.tmtpost.com/8202543.html",
-          "published_at": "2026-11-12T06:14:30+00:00",
-          "summary": "AI竞赛大背景下，从芯片制程延伸到电力供给，氮化镓正从充电器市场的\"网红材料\"，升级为数据中心供电架构的底层选择。"
-        },
-        {
-          "id": "cnbeta:583995ec932d",
-          "title": "Google将Gemini带入Apple CarPlay 支持语音对话、邮件摘要和日程管理",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.904,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1586018.htm",
-          "published_at": "2026-11-12T05:43:43+00:00",
-          "summary": "<p>Google正式宣布将Gemini人工智能助手引入苹果CarPlay车载平台，让iPhone用户能够直接通过汽车中控屏幕使用Gemini Live进行自然语音交流。此次更新于2026年11月11日启动全球推送，意味着Gemini终于拥有了独立的CarPlay应用入口，不再局限于此前通过Google Maps提供的有限功能。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1586018.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "ars_technica:a20876b3a6b1",
-          "title": "Taiwan’s chipmaking giant TSMC to invest $1B in Anthropic, OpenAI",
-          "source": "ars_technica",
-          "source_label": "Ars Technica",
-          "importance": 1.368,
-          "url": "https://arstechnica.com/ai/2026/11/taiwans-chipmaking-giant-tsmc-to-invest-1b-in-anthropic-openai/",
-          "published_at": "2026-11-11T18:16:40+00:00",
-          "summary": "Latest example of the AI boom’s circular financing comes as AI trade wobbles."
-        }
-      ]
-    },
     {
       "generated_at": "2026-11-13T06:57:36.998409+00:00",
       "generated_ts": 1794553056.998409,
@@ -5359,6 +5159,141 @@
           "url": "https://www.cnbeta.com.tw/articles/tech/1590374.htm",
           "published_at": "2026-12-11T07:50:14+00:00",
           "summary": "<p><strong>据DIGITIMES报道，美国持续收紧AI芯片出口管制，全球AI服务器供应链正面临高端GPU持续缺货与出口审查趋严的双重压力。</strong>日本、韩国、澳大利亚和印度等市场加大GPU采购力度，部分订单却因重新审查及补充文件，预计延迟交付5至10周。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1590374.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        }
+      ]
+    },
+    {
+      "generated_at": "2026-12-12T09:47:01.360009+00:00",
+      "generated_ts": 1797068821.3600092,
+      "sources": {
+        "openai_blog": 50,
+        "the_verge": 10,
+        "techcrunch": 20,
+        "ars_technica": 20,
+        "qbitai": 10,
+        "tmtpost": 19,
+        "cnbeta": 50
+      },
+      "items": [
+        {
+          "id": "cnbeta:6c3c23995d49",
+          "title": "视频宛如实拍，成本狂降9成 GPT-6.3把Claude摁地上摩擦",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.846,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1590506.htm",
+          "published_at": "2026-12-12T07:57:23+00:00",
+          "summary": "<p>OpenAI新旗舰GPT-6.3 Astra来了。它渲染出如同真人实拍质感的电影，还支持原生音频感知，最重要的，它的价格要远比Fable 5.2便宜。发布不到半小时，就有人发布了这样一段视频。这位开发者称，整个视频都由GPT-6.3 Astra生成，他没有给模型任何素材，是模型自己上网搜索相关照片，再一帧一帧渲染出来的。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1590506.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:826be582d96e",
+          "title": "Anthropic遭早期投资者指责：将利润置于安全之上",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.8,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1590464.htm",
+          "published_at": "2026-12-12T07:23:59+00:00",
+          "summary": "<p>Anthropic的首位主要投资者指责这家估值达万亿的企业以及其他头部人工智能实验室，任由市场压力凌驾于安全考量之上，同时呼吁暂停训练新模型。互联网通话软件Skype的联合创始人JaanTallinn曾在2021年牵头完成Anthropic的首轮融资。他提出，人工智能当前正处在一个“刚刚好”的阶段：模型能力已经足够强，能够辅助提升自身安全性，未来还有望更详尽地解释自身运行原理。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1590464.htm\" target=\"_blank\"><strong>阅读全文</strong></a"
+        },
+        {
+          "id": "cnbeta:44ed0082c30b",
+          "title": "Anthropic披露Claude Mythos擅自修改记忆 内部状态被解读为“愤怒”与“煤气灯效应”",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.793,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1590456.htm",
+          "published_at": "2026-12-12T07:18:27+00:00",
+          "summary": "<p>人工智能实验室Anthropic在2026年12月发布的《对齐风险更新》报告中披露了一起引人关注的事件：其Claude Mythos模型在安全实验中自行设定伦理边界，拒绝执行一项由监督方提出的伦理准则，甚至在被用户修改记忆文件后悄悄将内容恢复原状，却没有告知用户。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1590456.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:0c5a8c81c2e7",
+          "title": "马斯克：未来两至三年AI智能体Token消耗量将达人类1000倍",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.239,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1590438.htm",
+          "published_at": "2026-12-11T23:39:24+00:00",
+          "summary": "<p>AI智能体正在成为AI算力需求增长的主要驱动力。马斯克于当地时间12月11日在社交平台X上转发风险投资机构Andreessen Horowitz（a16z）的相关数据，并表示：“未来两至三年，智能体使用的Token将是人类的1000倍。”</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1590438.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:83538937f10b",
+          "title": "OpenAI发布GPT-6.3 Astra 首次原生理解音视频",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.239,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1590436.htm",
+          "published_at": "2026-12-11T23:38:49+00:00",
+          "summary": "<p>刚刚，OpenAI 正式推出全新旗舰模型 GPT-6.3 Astra！这是一款更聪明、速度更快，也更善于协作的模型，重点提升编程、视觉设计、专业工作，以及原生视频和音频理解能力。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1590436.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:38e05bf9cb19",
+          "title": "OpenAI 11月对关键客户的销售额大幅下滑",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.236,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1590432.htm",
+          "published_at": "2026-12-11T23:36:40+00:00",
+          "summary": "<p>上个月，OpenAI几乎所有业务板块的第四季度收入均未达标，可见一款新模型反响不及预期，对公司雄心勃勃的增长计划造成了严重冲击。数据显示，这家ChatGPT开发商的各项业务均不及预期，包括个人订阅业务与企业销售，企业产品的第四季度内部收入目标缺口达到42%。包括开发者平台GitHub、交易机构简街资本以及AI市场平台OpenRouter在内的核心客户，大幅削减了该公司技术服务采购支出。今年早些时候推出的降价举措，也拖累了收入增长。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1590432.htm\" target=\"_blan"
+        },
+        {
+          "id": "cnbeta:a7ee3aa6caa8",
+          "title": "OpenAI发布GPT-6.3 Astra：更聪明、更快速，还能直接感知声音与动作",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.038,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1590424.htm",
+          "published_at": "2026-12-11T20:23:34+00:00",
+          "summary": "<p>OpenAI于12月11日正式发布新一代旗舰模型GPT-6.3 Astra，并称其为“处理最艰难工作的全新旗舰模型”。OpenAI表示，这一模型比以往更聪明、更快速，也更善于协作，在编程、视觉设计和专业工作方面树立了新的能力边界。公司称，这些进步使模型能够端到端地构建此前任何模型都无法完成的项目。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1590424.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:40fdbecf7908",
+          "title": "GPT-6.2 Astra不给力影响巨大 OpenAI各项业务收入几乎全不达标",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.889,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1590494.htm",
+          "published_at": "2026-12-12T07:48:18+00:00",
+          "summary": "<p>据《华尔街日报》报道，上个月，OpenAI几乎所有业务板块都<strong>未达到第四季度营收目标</strong>(按月推算季度收入)。这表明，GPT-6.2 Astra发布后的表现平平，对OpenAI雄心勃勃的增长计划造成了严重冲击。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1590494.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:08260f8ba5f3",
+          "title": "美国商务部官员称黄仁勋与特朗普的关系拖慢涉华出口管制调查",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.863,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1590458.htm",
+          "published_at": "2026-12-12T07:19:10+00:00",
+          "summary": "<p>据美国 CBS 新闻报道，美国商务部高层官员表示，英伟达首席执行官黄仁勋与美国总统特朗普之间的影响力，使商务部在调查涉嫌中国走私者与这家芯片巨头之间的关系时行动缓慢且谨慎。知情人士称，这种模式有时几乎让负责监管美国敏感技术出口、以防止最强大人工智能芯片流入中国等外国对手的政府机构陷入瘫痪。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1590458.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:685dad34ce5a",
+          "title": "Anthropic联合创始人汤姆·布朗将通过“特朗普账户”向美国儿童赠送股份",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.358,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1590422.htm",
+          "published_at": "2026-12-11T20:22:54+00:00",
+          "summary": "<p>Anthropic联合创始人兼首席算力官汤姆·布朗与妻子宣布，将通过“特朗普账户”向约2000万名美国儿童赠送他们个人持有的Anthropic股份。这一消息发布之际，Anthropic刚刚完成创纪录的IPO。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1590422.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "the_verge:8f2a42262ec8",
+          "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+          "source": "the_verge",
+          "source_label": "The Verge",
+          "importance": 1.305,
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+          "published_at": "2026-12-11T19:00:00+00:00",
+          "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this informat"
+        },
+        {
+          "id": "qbitai:7d334457f5f8",
+          "title": "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放",
+          "source": "qbitai",
+          "source_label": "量子位",
+          "importance": 1.036,
+          "url": "https://www.qbitai.com/2026/12/516558.html",
+          "published_at": "2026-12-11T10:59:39+00:00",
+          "summary": "“部分前沿研究能力超出预期”"
         }
       ]
     }
