@@ -1,74 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-13T21:58:15.322006+00:00",
+    "generated_at": "2026-12-14T14:33:40.722518+00:00",
     "max_days": 30
   },
   "batches": [
-    {
-      "generated_at": "2026-11-14T06:45:42.828985+00:00",
-      "generated_ts": 1794638742.8289855,
-      "sources": {
-        "openai_blog": 50,
-        "the_verge": 10,
-        "techcrunch": 20,
-        "ars_technica": 20,
-        "qbitai": 10,
-        "tmtpost": 17,
-        "cnbeta": 50
-      },
-      "items": [
-        {
-          "id": "the_verge:ad1f2d7c7199",
-          "title": "ChatGPT Wallet lets OpenAI’s Dots agents make purchases for you",
-          "source": "the_verge",
-          "source_label": "The Verge",
-          "importance": 2.247,
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1033425/openai-chatgpt-wallet",
-          "published_at": "2026-11-13T20:45:10+00:00",
-          "summary": "After launching its Dots AI agents platform earlier this year, OpenAI is launching a wallet for the agents. ChatGPT Wallet is rolling out starting today for ChatGPT Pro subscribers in the US aged 18 and older using a US billing address and \"eligible US-issued American Express, Chase, Mastercard and "
-        },
-        {
-          "id": "cnbeta:8a8fc0b8cc9b",
-          "title": "OpenAI撤销独立机器人研究团队 人员并入核心研究与应用部门",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 2.196,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1586318.htm",
-          "published_at": "2026-11-13T19:58:01+00:00",
-          "summary": "<p>11月14日，OpenAI确认，已撤销独立机器人研究团队，并将相关人员重新分配至核心研究和应用业务部门。公司表示，此次调整并不意味着退出机器人领域，而是希望将机器人研发与通用人工智能模型研究进一步整合。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1586318.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:6168ee601b27",
-          "title": "Google高管借助Gemini让Windows 11运行在折叠屏iPhone上",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.993,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1586348.htm",
-          "published_at": "2026-11-14T06:38:19+00:00",
-          "summary": "<p>在微软多年前放弃Windows Phone业务之后，一项新的实验项目再次让“Windows手机”概念进入人们视野。不过这一次，实现这一目标的并非微软，而是一位来自Google的人工智能负责人。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1586348.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "openai_blog:4be73fc5e925",
-          "title": "Shield helps technicians hand off legacy portal work with OpenAI",
-          "source": "openai_blog",
-          "source_label": "openai_blog",
-          "importance": 1.555,
-          "url": "https://openai.com/business/customer-stories/shield",
-          "published_at": "2026-11-13T08:00:00+00:00",
-          "summary": "Shield uses OpenAI to help IT technicians hand off work in legacy portals. Its Forge agents navigate systems so technicians can focus on issues needing their judgment."
-        },
-        {
-          "id": "cnbeta:36387b83713b",
-          "title": "英伟达澄清CEO接班传闻：尚未接触任何正式候选人 继任者遴选仍在初期阶段",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.509,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1586320.htm",
-          "published_at": "2026-11-13T21:00:54+00:00",
-          "summary": "<p>当地时间11月13日，人工智能芯片巨头英伟达董事会表示，公司尚未选定负责CEO招聘工作的猎头机构，也尚未正式接触任何潜在候选人。此番表态旨在回应近期围绕前首席执行官黄仁勋继任人选的大量市场猜测。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1586320.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        }
-      ]
-    },
     {
       "generated_at": "2026-11-14T18:18:44.416321+00:00",
       "generated_ts": 1794680324.4163213,
@@ -5304,6 +5239,131 @@
           "url": "https://www.qbitai.com/2026/12/516739.html",
           "published_at": "2026-12-13T03:52:06+00:00",
           "summary": "奥特曼：OpenAI彻底回来了"
+        }
+      ]
+    },
+    {
+      "generated_at": "2026-12-14T14:33:40.722518+00:00",
+      "generated_ts": 1797258820.722518,
+      "sources": {
+        "openai_blog": 50,
+        "the_verge": 10,
+        "techcrunch": 20,
+        "ars_technica": 20,
+        "qbitai": 10,
+        "tmtpost": 17,
+        "cnbeta": 50
+      },
+      "items": [
+        {
+          "id": "cnbeta:69adfda65719",
+          "title": "DeepSeek更新V4.1-Flash-1214模型 英伟达与昇腾950DT联合训练",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.798,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1590742.htm",
+          "published_at": "2026-12-14T12:08:34+00:00",
+          "summary": "<p>12月14日，DeepSeek宣布DeepSeek V4.1 Flash已迭代至最新版本DeepSeek-V4.1-Flash-1214，官网网页端、APP与API模型已同步变更为新模型。官方表示，该版本通过英伟达与昇腾950DT联合训练，API调用方式与价格保持不变，仍使用deepseek-flash即可访问最新模型。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1590742.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:545cf0ff2bc5",
+          "title": "韩国推出全民AI免费服务“AI for All” 力图降低对外国技术依赖",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.62,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1590714.htm",
+          "published_at": "2026-12-14T09:52:27+00:00",
+          "summary": "<p>韩国科学技术信息通信部将于12月15日（周二）上午正式推出一项由政府支持的免费人工智能服务，目的是减少韩国对OpenAI旗下ChatGPT等外国人工智能平台的依赖。据Neowin报道，这项服务名为“AI for All”，将与电信运营商SK电讯、KT以及IT企业Kakao共同推出。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1590714.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:1978e85009fc",
+          "title": "11年前刷机翻车 如今被国产AI救活 网友用千问修好HTC经典旗舰",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.496,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1590694.htm",
+          "published_at": "2026-12-14T08:11:35+00:00",
+          "summary": "<p><strong>一位海外网友近日借助阿里通义千问大模型Qwen4-35B-A3B，成功修复了自己12年前购买的HTC One M8，解决了困扰他多年的系统及Wi-Fi故障。</strong>这款手机发布于2014年3月，搭载高通骁龙801处理器，配备2GB内存和5英寸1080P屏幕，凭借一体式金属机身、正面双扬声器和后置双摄等设计，成为当年的经典Android旗舰。<br /></p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1590694.htm\" target=\"_blank\"><strong>阅读全文</strong></a"
+        },
+        {
+          "id": "cnbeta:eb963f08a31b",
+          "title": "烧掉30亿Token 网友用GPT-6.3 Astra花24小时复原圆明园",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.491,
+          "url": "https://www.cnbeta.com.tw/articles/movie/1590692.htm",
+          "published_at": "2026-12-14T08:07:04+00:00",
+          "summary": "<p>近日，中国科技博主“数字生命卡兹克”利用OpenAI旗舰模型GPT-6.3 Astra复原了被毁前的北京圆明园，让昔日的“万园之园”以数字化形式重现。据博主介绍，<strong>整个项目耗时24小时，参考了超过300份历史资料，累计消耗高达30亿Token，最终呈现出一段时长92.5秒、共2220帧的原生4K视频。</strong></p> <a href=\"https://www.cnbeta.com.tw/articles/movie/1590692.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:ecdd4d23d84c",
+          "title": "AI巨头集体进军生命科学 Google、OpenAI、Anthropic接连取得突破",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.486,
+          "url": "https://www.cnbeta.com.tw/articles/science/1590686.htm",
+          "published_at": "2026-12-14T08:03:05+00:00",
+          "summary": "<p>据美国哥伦比亚广播公司（CBS）报道，Anthropic CEO达里奥·阿莫代伊（Dario Amodei）在当地时间周日播出的《60分钟》节目中透露，<strong>该公司正在探索利用旗下AI模型Claude研究罕见遗传病，以更低的成本和更短的时间寻找治疗方案。</strong></p> <a href=\"https://www.cnbeta.com.tw/articles/science/1590686.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:0ec3bc1ef4f7",
+          "title": "OpenAI发布GPT-6.3 Astra：跑分第二，价格比肩DeepSeek",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.478,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1590680.htm",
+          "published_at": "2026-12-14T07:56:45+00:00",
+          "summary": "<p>12月14日，据彭博社报道，OpenAI最新推出的Astra模型在跑分测试中取得了出色成绩，并赢得了早期用户的好评，有望让从几周前一次令人失望的产品发布中恢复过来。那次发布促使OpenAI CEO萨姆·奥特曼(Sam Altman)致歉。<br /></p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1590680.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "qbitai:be65d1b6899c",
+          "title": "RSI不止在模型层：算力底座也要从“人优化系统”走向“系统优化系统”丨无问芯穹@MEET2027",
+          "source": "qbitai",
+          "source_label": "量子位",
+          "importance": 2.423,
+          "url": "https://www.qbitai.com/2026/12/517135.html",
+          "published_at": "2026-12-14T07:10:12+00:00",
+          "summary": "Infra要从GPU Maxxing转向Token Maxxing"
+        },
+        {
+          "id": "cnbeta:4667ebba9b13",
+          "title": "Anthropic CEO专访要点：AI能写出更强的新加密算法 把决策权交给AI并不合理",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.38,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1590670.htm",
+          "published_at": "2026-12-14T06:32:35+00:00",
+          "summary": "<p>Anthropic首席执行官达里奥·阿莫代伊是全球最具影响力的AI风险议题发声者之一。但他所在的公司，同样在引领能力越来越强的AI系统研发；上个月，Anthropic成为美国规模最大的上市公司之一。这家以Claude大模型闻名的企业负责人接受专访，探讨AI的风险与价值，以及为何他认为整个行业需要树立“深度重视安全的理念”。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1590670.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:6ee03c160476",
+          "title": "盲猜书写内容、读唇语、3D还原NBA绝杀 GPT-6.3 Astra能力有点离谱",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.857,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1590732.htm",
+          "published_at": "2026-12-14T11:59:09+00:00",
+          "summary": "<p>一段只有10.4秒的视频，画面里只有写字人的手和半截笔杆，笔尖和纸上的字迹全程没有出现。把这段视频交给AI，它能猜出写的是什么吗？12月13日，抖音博主Yuumi做了一次测试，把视频上传到Codex桌面端，交给最新发布的GPT-6.3 Astra分析。据其发布的演示，12分19秒后，模型给出了答案：南昌大学。四个汉字全部猜中。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1590732.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:74113f00441d",
+          "title": "OpenAI新版模型Astra 6.3表现亮眼 前代产品曾遭用户诟病",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.851,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1590730.htm",
+          "published_at": "2026-12-14T11:52:41+00:00",
+          "summary": "<p>OpenAI最新推出的Astra模型在基准测试中表现强劲，并获得早期用户好评。前几周上一版本的模型发布时表现令人失望，首席执行官Sam Altman 还为此道歉。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1590730.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "tmtpost:81fae09c6f91",
+          "title": "AI如此强大，但大众并没有真正拥有它",
+          "source": "tmtpost",
+          "source_label": "钛媒体",
+          "importance": 1.692,
+          "url": "https://www.tmtpost.com/8239426.html",
+          "published_at": "2026-12-14T08:46:08+00:00",
+          "summary": "陈大年认为，云端大模型实现不了AI普惠，本地模型才是AI真正普惠人类的唯一出路。"
         }
       ]
     }
