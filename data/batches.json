@@ -1,108 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-15T14:12:06.444062+00:00",
+    "generated_at": "2026-12-16T08:43:28.759495+00:00",
     "max_days": 30
   },
   "batches": [
-    {
-      "generated_at": "2026-11-15T18:58:34.972044+00:00",
-      "generated_ts": 1794769114.9720442,
-      "sources": {
-        "openai_blog": 50,
-        "the_verge": 10,
-        "techcrunch": 20,
-        "ars_technica": 20,
-        "qbitai": 10,
-        "tmtpost": 17,
-        "cnbeta": 50
-      },
-      "items": []
-    },
-    {
-      "generated_at": "2026-11-16T06:50:01.152211+00:00",
-      "generated_ts": 1794811801.1522107,
-      "sources": {
-        "openai_blog": 50,
-        "the_verge": 10,
-        "techcrunch": 20,
-        "ars_technica": 20,
-        "qbitai": 10,
-        "tmtpost": 18,
-        "cnbeta": 50
-      },
-      "items": [
-        {
-          "id": "cnbeta:9bf672ee4331",
-          "title": "郭明錤：英伟达换帅，GoogleTPU借OpenAI、Anthropic订单扩大业务",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 2.994,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1586604.htm",
-          "published_at": "2026-11-16T06:45:37+00:00",
-          "summary": "<p>天风国际证券知名分析师郭明錤周一发文称，在英伟达CEO接班人选存在不确定性的情况下，Google的TPU芯片正借助OpenAI、Anthropic的订单开拓业务。郭明錤在X上发文称，根据他的最新产业调查，受益于OpenAI和Anthropic的强劲新订单，GoogleTPU的出货能见度已延伸至2029年，优于英伟达GPU及其他AI芯片供应商(多数订单能见度为2027年第四季度至2028年第二季度)。出货能见度指的是企业能够明确看到或掌握未来多长时间的客户订单和出货计划。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/158660"
-        },
-        {
-          "id": "cnbeta:2a121f78fd34",
-          "title": "Anthropic即将登陆纳斯达克：寻求1.4万亿美元估值 被寄望接替英伟达成为AI新标杆",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 2.992,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1586600.htm",
-          "published_at": "2026-11-16T06:44:39+00:00",
-          "summary": "<p>据彭博社报道，就在黄仁勋(Jensen Huang)上周经历声誉急剧崩塌之际，他的一家芯片大客户则有望跻身顶级上市公司行列。Anthropic即将进行史上规模最大的首次公开招股(IPO)，将AI投资者的希望、梦想与恐惧，全部押注在一家前沿AI模型开发商身上。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1586600.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:e46fcfab3f55",
-          "title": "腾讯混元发布 Hy4 flash：单任务成本为 Hy4 二十分之一",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 2.955,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1586564.htm",
-          "published_at": "2026-11-16T06:18:18+00:00",
-          "summary": "<p>今日，腾讯混元最新语言模型 Hy4 flash 发布，模型总参数量为 224B （其中 64B Engram 参数），激活参数仅为 12B，支持多模态和 1M 上下文长度。Hy4 flash 是迄今为止最高性价比的 Hy 模型：每百万 Token 输入 0.5 元、输出 2 元，命中缓存时仅需 0.02 元，价格相比 Hy4 大幅降低。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1586564.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:f2a2242ce1f2",
-          "title": "阿里Qwen4发布：性能升级，性价比更优，单任务平均费用直降6成",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 2.954,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1586562.htm",
-          "published_at": "2026-11-16T06:18:02+00:00",
-          "summary": "<p>阿里巴巴发布新一代基座大模型Qwen4-Max，总参数2.4T，具备原生视觉能力，支持百万上下文。基于创新的模型架构和训练优化，Qwen4-Max以更少的Token消耗实现了更高的性能，在智能体和编程等关键能力项上持续进化。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1586562.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:49155f25a38e",
-          "title": "DeepSeek被曝收紧App及网页端额度 长对话与每日使用受限",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.981,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1586584.htm",
-          "published_at": "2026-11-16T06:30:07+00:00",
-          "summary": "<p>11月16日，DeepSeek被曝对App及网页端部分使用场景实施限制，涉及长期未活跃的长对话、单次输入文字数量和每日对话额度。多名用户近日收到DeepSeek平台提示，称受算力不足影响，不再支持超过7天未活跃的长对话。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1586584.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:5cd3415ac331",
-          "title": "SK海力士宣布未来五年投入10.5亿美元扶持本土芯片供应商",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.966,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1586560.htm",
-          "published_at": "2026-11-16T06:14:52+00:00",
-          "summary": "<p>韩国存储芯片巨头SK海力士宣布，计划在未来五年投入1.4万亿韩元，约合10.5亿美元，用于扶持韩国本土半导体材料、零部件及设备供应商。随着人工智能芯片市场竞争持续升温，SK海力士希望通过强化本土供应链，降低对关键技术和设备外部供应的依赖，同时帮助中小型企业提升技术能力和商业化水平。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1586560.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:31a208ae8ff8",
-          "title": "英伟达风波引发两党施压 美国国会酝酿收紧AI芯片对华出口限制",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.466,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1586514.htm",
-          "published_at": "2026-11-15T20:05:09+00:00",
-          "summary": "<p>美国国会正在酝酿进一步收紧先进人工智能芯片对华出口的限制。随着围绕英伟达前首席执行官黄仁勋及其与新加坡商界人士艾丽丝·黄（Alice Huang）关系的争议持续发酵，美国两党议员开始重新审视现有芯片出口管制政策，并推动将更多限制措施写入法律。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1586514.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        }
-      ]
-    },
     {
       "generated_at": "2026-11-16T22:21:16.756374+00:00",
       "generated_ts": 1794867676.7563741,
@@ -5409,6 +5310,161 @@
           "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
           "published_at": "2026-12-14T17:00:04+00:00",
           "summary": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows."
+        }
+      ]
+    },
+    {
+      "generated_at": "2026-12-16T08:43:28.759495+00:00",
+      "generated_ts": 1797410608.7594945,
+      "sources": {
+        "openai_blog": 50,
+        "the_verge": 10,
+        "techcrunch": 20,
+        "ars_technica": 20,
+        "qbitai": 10,
+        "tmtpost": 15,
+        "cnbeta": 50
+      },
+      "items": [
+        {
+          "id": "tmtpost:ebf814c8e9c6",
+          "title": "“大上下文”时代要来了？",
+          "source": "tmtpost",
+          "source_label": "钛媒体",
+          "importance": 2.834,
+          "url": "https://www.tmtpost.com/8242785.html",
+          "published_at": "2026-12-16T06:45:02+00:00",
+          "summary": "同一个模型，为什么你的Agent就是干不过别人？"
+        },
+        {
+          "id": "cnbeta:e5a47c712e8d",
+          "title": "仅11.5MB Gradium推出可在微型开发板上运行的本地语音合成模型",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.532,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1591012.htm",
+          "published_at": "2026-12-16T02:50:53+00:00",
+          "summary": "<p>人工智能公司Gradium近日发布了三款轻量级文本转语音模型，其中最小的一款仅有11.5MB，能够在没有独立显卡的情况下本地生成自然流畅的语音。这批模型专为算力有限的设备设计，让普通电脑甚至微型开发板也能运行语音合成功能。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591012.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:5a67cbcf845b",
+          "title": "谷歌发布新一代AI决策模型Gemini Decision 2 单次最多可处理1000个问题",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.487,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1590972.htm",
+          "published_at": "2026-12-16T02:13:43+00:00",
+          "summary": "<p>当地时间12月15日，<strong>谷歌宣布发布新一代AI决策模型Gemini Decision 2，原生支持文本、图像、音频、视频及PDF文件。</strong>在推理速度和决策能力提升的同时，新模型维持上一代定价，提供免费和付费两种使用方式，付费版每百万输入Token收费0.1美元。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1590972.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:4fb6f3f592e0",
+          "title": "国产高端GPU上新 单芯片功耗达3000W 引入金刚石散热",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.44,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1590966.htm",
+          "published_at": "2026-12-16T01:34:17+00:00",
+          "summary": "<p>12月15日，海光信息（688041）在北京举行的光合组织2026人工智能创新大会（HAIC 2026）上正式发布新一代AI加速芯片“深算四号”（DCU-4G），同步推出高速互连交换芯片HySwitch 2.0及新一代CPU C86-4G/H。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1590966.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:a7bfe3ab567f",
+          "title": "OpenAI自研AI芯片首次参加智能体推理测试 能效最高达英伟达最新旗舰17倍",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.258,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1590958.htm",
+          "published_at": "2026-12-15T22:53:03+00:00",
+          "summary": "<p>12月16日，半导体研究机构SemiAnalysis当地时间12月15日在X上披露，OpenAI首次提交了自研AI推理芯片Jalapeño在智能体推理基准测试AgentX中的成绩。<strong>在运行Meta旗下8160亿参数的Muse Spark Open模型时，其在特定低延迟条件下的单位功耗吞吐量达到英伟达最新旗舰系统Vera Rubin NVL72的17.1倍。</strong></p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1590958.htm\" target=\"_blank\"><strong>阅读全文</stron"
+        },
+        {
+          "id": "cnbeta:778b151005d9",
+          "title": "Google Gemini for Mac向所有用户免费开放电脑操作功能",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.047,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1590946.htm",
+          "published_at": "2026-12-15T19:29:02+00:00",
+          "summary": "<p>Google近日更新了Mac版Gemini应用，将原本需要付费订阅的“电脑操作”功能向免费用户开放，并新增多项Mac应用集成。此举被视为对OpenAI前一天推出ChatGPT语音控制Mac工具“Skydive”的回应。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1590946.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:4b17a6645662",
+          "title": "与浪潮有关联的企业在美国制裁后向字节跳动运送了价值40亿美元的计算设备",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.977,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1591038.htm",
+          "published_at": "2026-12-16T08:19:49+00:00",
+          "summary": "<p>货运记录显示，与中国服务器制造商浪潮集团有关联的企业在美国将浪潮列入黑名单并收紧先进芯片出口限制之后，仍向中国人工智能开发商字节跳动运送了至少40亿美元的计算技术设备。这些企业供应的服务器约占字节跳动自2022年以来从东南亚进口的110亿美元服务器中的40%，其中大部分货物发生在2024年和2025年。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591038.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:560b709e989d",
+          "title": "美国对东南亚电脑出口激增 新一轮芯片管制前夜的供应链博弈",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.975,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1591036.htm",
+          "published_at": "2026-12-16T08:17:04+00:00",
+          "summary": "<p>美国对东南亚地区的电脑设备出口今年大幅增长，其中包括搭载英伟达人工智能芯片的服务器。这一趋势凸显出，华盛顿在努力阻止先进美国技术流向中国之际，相关贸易背后涉及巨大的经济利益。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591036.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "openai_blog:e28a81bd0c73",
+          "title": "Dynamic Weird Machine Programming",
+          "source": "openai_blog",
+          "source_label": "openai_blog",
+          "importance": 1.961,
+          "url": "https://openai.com/index/dynamic-weird-machine-programming",
+          "published_at": "2026-12-15T18:00:00+00:00",
+          "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought."
+        },
+        {
+          "id": "cnbeta:f2f803438519",
+          "title": "联发科或借GoogleTPU v10试水混合封装 英特尔EMIB与台积电CoWoS有望同台",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.957,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1591032.htm",
+          "published_at": "2026-12-16T07:58:21+00:00",
+          "summary": "<p>联发科正探索面向下一代芯片的混合先进封装技术，Google的TPU v10很可能成为首个试验对象。Digitimes于2026年12月15日报道称，联发科计划在单颗AI芯片中同时采用台积电和英特尔的封装技术，GoogleTPU v10可能是最早的试点项目，而联发科的TPU v9预计将于2028年第一季度进入量产。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591032.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:a89174d97214",
+          "title": "用户使用ChatGPT Skydive操作电脑时 微信会强制退出账号",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.946,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1591026.htm",
+          "published_at": "2026-12-16T07:46:20+00:00",
+          "summary": "<p>昨天 OpenAI 推出实时电脑操作功能 ChatGPT Skydive，该功能可以实现非常丝滑的电脑操作。与传统电脑操作不同的是，这个新功能通过接收屏幕视频流进行理解，而非先截图再理解图片。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591026.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:a303c35ae452",
+          "title": "动口就能改代码 Claude Code桌面及网页端上线双向语音对话",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.505,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1590960.htm",
+          "published_at": "2026-12-15T22:53:19+00:00",
+          "summary": "<p>当地时间12月15日，Anthropic通过旗下开发者官方账号ClaudeDevs宣布，<strong>AI编程助手Claude Code在桌面端及网页端上线双向语音对话功能，目前已面向Pro、Max、Ultra及Team套餐用户开放公开测试。</strong></p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1590960.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:33138958e3e6",
+          "title": "Meta旗下Muse人工智能助手推出Windows桌面版",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.365,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1590948.htm",
+          "published_at": "2026-12-15T19:30:35+00:00",
+          "summary": "<p>Meta旗下备受关注的AI智能体Muse现已正式登陆Windows平台。用户可以直接从微软应用商店下载这款桌面应用，与Meta的Muse助手进行对话。Meta最早在10月就预告了Windows版Muse的到来，而此次正式上线距离该公司9月推出Mac版应用已过去数月。值得一提的是，Mac版是在Muse本体发布仅一周多后问世的。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1590948.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "qbitai:b9940ecb830c",
+          "title": "物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车",
+          "source": "qbitai",
+          "source_label": "量子位",
+          "importance": 1.071,
+          "url": "https://www.qbitai.com/2026/12/517395.html",
+          "published_at": "2026-12-15T11:05:05+00:00",
+          "summary": "世界模型不必二选一，群核开始批量生产机器人训练教材。"
         }
       ]
     }
