@@ -1,133 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-17T13:30:58.587825+00:00",
+    "generated_at": "2026-12-17T22:16:45.653054+00:00",
     "max_days": 30
   },
   "batches": [
-    {
-      "generated_at": "2026-11-17T21:05:58.047548+00:00",
-      "generated_ts": 1794949558.0475478,
-      "sources": {
-        "openai_blog": 50,
-        "the_verge": 10,
-        "techcrunch": 20,
-        "ars_technica": 20,
-        "qbitai": 10,
-        "cnbeta": 50
-      },
-      "items": [
-        {
-          "id": "openai_blog:d23090748707",
-          "title": "Introducing GPT-6.2 Astra and Sol",
-          "source": "openai_blog",
-          "source_label": "openai_blog",
-          "importance": 4.085,
-          "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
-          "published_at": "2026-11-17T17:45:00+00:00",
-          "summary": "Introducing GPT‑6.2 Astra and Sol, with better professional outputs, coding, computer use, and efficiency at lower cost across ChatGPT Work, Codex, and the API."
-        },
-        {
-          "id": "cnbeta:4ac57b662157",
-          "title": "OpenAI发布GPT-6.2 Astra与GPT-6.2 Sol：性能大幅提升 成本显著下降",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 2.953,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1586832.htm",
-          "published_at": "2026-11-17T20:32:58+00:00",
-          "summary": "<p>OpenAI正式发布两款全新人工智能模型GPT-6.2 Astra和GPT-6.2 Sol，并宣称新模型在编程、科研、专业办公以及计算机操作等多个领域实现显著进步。与此同时，新模型能够以更少的Token消耗完成更多任务，让用户在现有使用额度下获得更高的工作效率。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1586832.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:0e19ff9b5f3d",
-          "title": "英伟达收紧客户准入条件 警告涉华AI算力服务或面临法律风险",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 2.32,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1586794.htm",
-          "published_at": "2026-11-17T12:11:56+00:00",
-          "summary": "<p>随着美国政府持续加强对先进人工智能技术流向中国的监管，英伟达近期已向部分客户发出警告，提醒他们关注与中国企业获取AI算力相关的潜在法律风险。知情人士透露，英伟达认为，一旦美国新的监管法律落地，无论是芯片供应商还是提供算力服务的数据中心运营商，都可能面临监管调查甚至法律责任。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1586794.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:47a0a3fe77db",
-          "title": "中国企业正越来越多地利用美国先进AI模型生成的内容",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 2.084,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1586784.htm",
-          "published_at": "2026-11-17T08:29:14+00:00",
-          "summary": "<p>中国企业正越来越多地利用美国先进人工智能模型生成的内容，训练本土AI模型，以应对美国持续收紧先进芯片出口限制带来的算力压力。路透社对300多份中国学术论文、专利、企业披露文件、招聘信息及政府文件进行审查后发现，这种被称为“模型蒸馏”（Distillation）的技术，已经从学术研究逐渐扩展到中国AI产业的实际应用之中。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1586784.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:d8a24aa76267",
-          "title": "Google调整Gemini隐私策略 关闭历史记录后聊天保存期从72小时延长至两个月",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.972,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1586834.htm",
-          "published_at": "2026-11-17T20:36:27+00:00",
-          "summary": "<p>Google宣布，将延长Gemini临时聊天以及关闭聊天历史记录情况下对话数据的保存时间。从原先最长72小时提升至约两个月。该调整将在未来数周内逐步向全球Gemini应用用户推出。Google表示，此举旨在随着人工智能系统能力不断增强，进一步提升平台的安全性和可靠性。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1586834.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "the_verge:5b20edf066cb",
-          "title": "Google’s Spark AI agent becomes ‘Tasks’ — and now it’s free",
-          "source": "the_verge",
-          "source_label": "The Verge",
-          "importance": 1.881,
-          "url": "https://www.theverge.com/tech/1035756/google-spark-ai-tasks-free",
-          "published_at": "2026-11-17T18:58:01+00:00",
-          "summary": "Google is rebranding its Spark AI agent as \"Tasks\" and making it free to use. The feature, which is powered by Google's new Gemini 4 Hydrogen AI model, can do things like create meal plans, manage your calendar, and dig through your emails to find recurring expenses you might not need. Users in the "
-        },
-        {
-          "id": "techcrunch:e61f05e88820",
-          "title": "Proton’s Lumo, a privacy-focused alternative to ChatGPT and Claude, arrives on desktop",
-          "source": "techcrunch",
-          "source_label": "TechCrunch",
-          "importance": 1.805,
-          "url": "https://techcrunch.com/2026/11/17/protons-lumo-a-privacy-focused-alternative-to-chatgpt-and-claude-arrives-on-desktop/",
-          "published_at": "2026-11-17T17:32:25+00:00",
-          "summary": "Proton's new Lumo Desktop app for Windows, Mac, and Linux lets users automate tasks across files and connected apps, with granular controls over what its AI can access."
-        },
-        {
-          "id": "ars_technica:b1eab1344f74",
-          "title": "Google makes it easier to use Gemini without training AI on your data",
-          "source": "ars_technica",
-          "source_label": "Ars Technica",
-          "importance": 1.768,
-          "url": "https://arstechnica.com/ai/2026/11/google-will-let-you-opt-out-of-ai-training-in-gemini-without-losing-your-history/",
-          "published_at": "2026-11-17T16:50:10+00:00",
-          "summary": "AI training and chat history will now have separate toggles in the Gemini activity settings."
-        },
-        {
-          "id": "cnbeta:3ed0af92707a",
-          "title": "马斯克称SpaceX的业务预测完全不依赖OpenAI订单",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.755,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1586824.htm",
-          "published_at": "2026-11-17T16:34:40+00:00",
-          "summary": "<p>SpaceX首席执行官埃隆·马斯克近日表示，公司在业务规划中假设不会向OpenAI出售任何算力。这番表态针对OpenAI首席执行官萨姆·奥特曼此前有关AI数据中心需求可能被高估的言论。马斯克认为，如果OpenAI的产品无法带动算力需求快速增长，那么问题可能出在产品本身，而不是数据中心建设规模过大。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1586824.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "ars_technica:24e0e12545df",
-          "title": "Grok Bot took unapproved actions, ignored orders to stop, and then denied it",
-          "source": "ars_technica",
-          "source_label": "Ars Technica",
-          "importance": 1.63,
-          "url": "https://arstechnica.com/security/2026/11/grok-bot-took-unapproved-actions-ignored-orders-to-stop-and-then-denied-it/",
-          "published_at": "2026-11-17T14:00:29+00:00",
-          "summary": "AI agent takes unapproved actions even when laptop lid is closed and told not to."
-        },
-        {
-          "id": "qbitai:de21277e1ae3",
-          "title": "材料科学智能体MatOS正式开源！大幅提高材料研发任务成功率",
-          "source": "qbitai",
-          "source_label": "量子位",
-          "importance": 1.299,
-          "url": "https://www.qbitai.com/2026/11/510652.html",
-          "published_at": "2026-11-17T06:09:40+00:00",
-          "summary": "筛材料、找配方、开发新模型…拿下多项科研任务"
-        }
-      ]
-    },
     {
       "generated_at": "2026-11-18T07:43:29.240911+00:00",
       "generated_ts": 1794987809.2409108,
@@ -5510,6 +5386,101 @@
           "url": "https://www.cnbeta.com.tw/articles/tech/1591178.htm",
           "published_at": "2026-12-17T06:50:08+00:00",
           "summary": "<p>12月17日，在OpenAI推出能够通过语音实时操控电脑的新功能Skydive后不到一天，Google宣布，面向Mac用户的Gemini电脑操控功能取消付费订阅门槛，开始向美国、印度、日本和韩国的免费用户开放。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591178.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        }
+      ]
+    },
+    {
+      "generated_at": "2026-12-17T22:16:45.653054+00:00",
+      "generated_ts": 1797545805.6530535,
+      "sources": {
+        "openai_blog": 50,
+        "the_verge": 10,
+        "techcrunch": 20,
+        "ars_technica": 20,
+        "qbitai": 10,
+        "tmtpost": 18,
+        "cnbeta": 50
+      },
+      "items": [
+        {
+          "id": "cnbeta:e7439b501842",
+          "title": "Mistral发布两款开放权重模型 与中国开源方案能力相当",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.747,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1591282.htm",
+          "published_at": "2026-12-17T19:14:01+00:00",
+          "summary": "<p>法国人工智能初创公司Mistral于周四发布了两款新的开放权重模型——Mistral Nano和Mistral Flash 5。该公司科学副总裁皮埃尔·斯托克表示，后者与中国AI巨头DeepSeek本周早些时候发布的最新模型性能相当。斯托克对媒体表示，这两款模型显著推进了开放权重模型的前沿，以这样的模型规模所能达到的智能水平前所未有。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591282.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "openai_blog:dadf49eb5dda",
+          "title": "Global post-election report",
+          "source": "openai_blog",
+          "source_label": "openai_blog",
+          "importance": 2.576,
+          "url": "https://openai.com/index/global-post-election-report",
+          "published_at": "2026-12-17T17:00:00+00:00",
+          "summary": "<p>OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.</p>"
+        },
+        {
+          "id": "qbitai:24587b78b0a5",
+          "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
+          "source": "qbitai",
+          "source_label": "量子位",
+          "importance": 2.219,
+          "url": "https://www.qbitai.com/2026/12/517829.html",
+          "published_at": "2026-12-17T11:50:19+00:00",
+          "summary": "跨本体跨任务零样本泛化"
+        },
+        {
+          "id": "qbitai:b16384947a87",
+          "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
+          "source": "qbitai",
+          "source_label": "量子位",
+          "importance": 2.16,
+          "url": "https://www.qbitai.com/2026/12/517805.html",
+          "published_at": "2026-12-17T10:54:26+00:00",
+          "summary": "国产算力生态迎来新变量"
+        },
+        {
+          "id": "techcrunch:7756c23d5ce7",
+          "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+          "source": "techcrunch",
+          "source_label": "TechCrunch",
+          "importance": 2.0,
+          "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+          "published_at": "2026-12-17T22:16:36+00:00",
+          "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit."
+        },
+        {
+          "id": "the_verge:89d6f9c271bb",
+          "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+          "source": "the_verge",
+          "source_label": "The Verge",
+          "importance": 1.813,
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+          "published_at": "2026-12-17T18:53:08+00:00",
+          "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips "
+        },
+        {
+          "id": "cnbeta:2ebe737f4775",
+          "title": "胡锡进痛批《复联5》：乱七八糟 剧本甚至不如AI",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.663,
+          "url": "https://www.cnbeta.com.tw/articles/movie/1591266.htm",
+          "published_at": "2026-12-17T15:53:32+00:00",
+          "summary": "<p>12月17日，资深媒体人@胡锡进在个人微博发文谈《复联5》观后感，称其“拍的是啥乱七八糟的玩意”，并感叹该片豆瓣评分已跌至6.0分创系列新低，甚至建议用AI大模型来审剧本也不至于此。</p> <a href=\"https://www.cnbeta.com.tw/articles/movie/1591266.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:8421f9ea6ab6",
+          "title": "美国商务部长卢特尼克就Megaspeed延迟黑名单作证",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.602,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1591258.htm",
+          "published_at": "2026-12-17T14:35:53+00:00",
+          "summary": "<p>美国商务部长霍华德·卢特尼克于周四上午出席参议院银行、住房和城市事务委员会听证会，就持续发酵的英伟达丑闻接受国会调查。两周前，正是同一个委员会就英伟达CEO黄仁勋与Megaspeed高管黄乐的私情对其进行了严厉质询。美方官员怀疑黄乐是中国间谍，并怀疑该公司先进的人工智能芯片被转运至中国。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591258.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
         }
       ]
     }

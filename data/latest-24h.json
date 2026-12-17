@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-17T13:30:58.587825+00:00",
-    "generated_ts": 1797514258.587825,
+    "generated_at": "2026-12-17T22:16:45.653054+00:00",
+    "generated_ts": 1797545805.6530535,
     "window_hours": 24.0,
-    "total": 16
+    "total": 22
   },
   "items": [
     {
@@ -22,19 +22,19 @@
       "importance": 3.046
     },
     {
-      "id": "cnbeta:2d176775fa71",
+      "id": "cnbeta:e7439b501842",
       "source": "cnbeta",
       "source_label": "cnBeta",
-      "title": "Google发布Gemini Titanium 迄今最强AI网络安全模型",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1591108.htm",
-      "summary": "<p>在经历数月落后于OpenAI和Anthropic之后，Google近段时间保持着每隔几周就推出新AI模型的节奏。这一轮发布始于今年10月的Gemini 4 Argon，它在多项关键AI基准测试中超越了OpenAI的GPT-6 Astra和Anthropic的Claude Opus 5.5。Argon全面开放仅两周后，Google又发布了Gemini 4 Carbon，在Artificial Analysis Intelligence Index v5.0排行榜上同时超越上述两款竞品。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591108.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
-      "published_at": "2026-12-16T17:07:37+00:00",
-      "published_ts": 1797440857.0,
+      "title": "Mistral发布两款开放权重模型 与中国开源方案能力相当",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1591282.htm",
+      "summary": "<p>法国人工智能初创公司Mistral于周四发布了两款新的开放权重模型——Mistral Nano和Mistral Flash 5。该公司科学副总裁皮埃尔·斯托克表示，后者与中国AI巨头DeepSeek本周早些时候发布的最新模型性能相当。斯托克对媒体表示，这两款模型显著推进了开放权重模型的前沿，以这样的模型规模所能达到的智能水平前所未有。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591282.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "published_at": "2026-12-17T19:14:01+00:00",
+      "published_ts": 1797534841.0,
       "category": "domestic",
       "lang": "zh",
       "tier": 1,
       "ai_score": 3.0,
-      "importance": 2.663
+      "importance": 2.747
     },
     {
       "id": "cnbeta:c473be61dae7",
@@ -50,6 +50,21 @@
       "tier": 1,
       "ai_score": 3.0,
       "importance": 2.607
+    },
+    {
+      "id": "openai_blog:dadf49eb5dda",
+      "source": "openai_blog",
+      "source_label": "openai_blog",
+      "title": "Global post-election report",
+      "url": "https://openai.com/index/global-post-election-report",
+      "summary": "<p>OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.</p>",
+      "published_at": "2026-12-17T17:00:00+00:00",
+      "published_ts": 1797526800.0,
+      "category": "international",
+      "lang": "en",
+      "tier": 0,
+      "ai_score": 2.0,
+      "importance": 2.576
     },
     {
       "id": "cnbeta:e4fb59421225",
@@ -97,6 +112,51 @@
       "importance": 2.473
     },
     {
+      "id": "qbitai:24587b78b0a5",
+      "source": "qbitai",
+      "source_label": "量子位",
+      "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
+      "url": "https://www.qbitai.com/2026/12/517829.html",
+      "summary": "跨本体跨任务零样本泛化",
+      "published_at": "2026-12-17T11:50:19+00:00",
+      "published_ts": 1797508219.0,
+      "category": "domestic",
+      "lang": "zh",
+      "tier": 1,
+      "ai_score": 3.0,
+      "importance": 2.219
+    },
+    {
+      "id": "qbitai:b16384947a87",
+      "source": "qbitai",
+      "source_label": "量子位",
+      "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
+      "url": "https://www.qbitai.com/2026/12/517805.html",
+      "summary": "国产算力生态迎来新变量",
+      "published_at": "2026-12-17T10:54:26+00:00",
+      "published_ts": 1797504866.0,
+      "category": "domestic",
+      "lang": "zh",
+      "tier": 1,
+      "ai_score": 3.0,
+      "importance": 2.16
+    },
+    {
+      "id": "techcrunch:7756c23d5ce7",
+      "source": "techcrunch",
+      "source_label": "TechCrunch",
+      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+      "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+      "published_at": "2026-12-17T22:16:36+00:00",
+      "published_ts": 1797545796.0,
+      "category": "international",
+      "lang": "en",
+      "tier": 1,
+      "ai_score": 2.0,
+      "importance": 2.0
+    },
+    {
       "id": "cnbeta:48d4ca5be7d8",
       "source": "cnbeta",
       "source_label": "cnBeta",
@@ -127,6 +187,21 @@
       "importance": 1.889
     },
     {
+      "id": "the_verge:89d6f9c271bb",
+      "source": "the_verge",
+      "source_label": "The Verge",
+      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips would have you believe. Just days after the release [&#8230;]",
+      "published_at": "2026-12-17T18:53:08+00:00",
+      "published_ts": 1797533588.0,
+      "category": "international",
+      "lang": "en",
+      "tier": 1,
+      "ai_score": 2.0,
+      "importance": 1.813
+    },
+    {
       "id": "cnbeta:75dd1cb5fef4",
       "source": "cnbeta",
       "source_label": "cnBeta",
@@ -140,21 +215,6 @@
       "tier": 1,
       "ai_score": 2.0,
       "importance": 1.747
-    },
-    {
-      "id": "the_verge:f17e7f167766",
-      "source": "the_verge",
-      "source_label": "The Verge",
-      "title": "OpenAI thinks AI agents need to get simpler",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-      "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibault Sottiaux, OpenAI's head of [&#8230;]",
-      "published_at": "2026-12-16T16:33:19+00:00",
-      "published_ts": 1797438799.0,
-      "category": "international",
-      "lang": "en",
-      "tier": 1,
-      "ai_score": 2.0,
-      "importance": 1.746
     },
     {
       "id": "techcrunch:802a043c82e6",
@@ -185,6 +245,21 @@
       "tier": 1,
       "ai_score": 2.0,
       "importance": 1.666
+    },
+    {
+      "id": "cnbeta:2ebe737f4775",
+      "source": "cnbeta",
+      "source_label": "cnBeta",
+      "title": "胡锡进痛批《复联5》：乱七八糟 剧本甚至不如AI",
+      "url": "https://www.cnbeta.com.tw/articles/movie/1591266.htm",
+      "summary": "<p>12月17日，资深媒体人@胡锡进在个人微博发文谈《复联5》观后感，称其“拍的是啥乱七八糟的玩意”，并感叹该片豆瓣评分已跌至6.0分创系列新低，甚至建议用AI大模型来审剧本也不至于此。</p> <a href=\"https://www.cnbeta.com.tw/articles/movie/1591266.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "published_at": "2026-12-17T15:53:32+00:00",
+      "published_ts": 1797522812.0,
+      "category": "domestic",
+      "lang": "zh",
+      "tier": 1,
+      "ai_score": 2.0,
+      "importance": 1.663
     },
     {
       "id": "tmtpost:a94d6d00d842",
@@ -245,6 +320,21 @@
       "tier": 1,
       "ai_score": 2.0,
       "importance": 1.605
+    },
+    {
+      "id": "cnbeta:8421f9ea6ab6",
+      "source": "cnbeta",
+      "source_label": "cnBeta",
+      "title": "美国商务部长卢特尼克就Megaspeed延迟黑名单作证",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1591258.htm",
+      "summary": "<p>美国商务部长霍华德·卢特尼克于周四上午出席参议院银行、住房和城市事务委员会听证会，就持续发酵的英伟达丑闻接受国会调查。两周前，正是同一个委员会就英伟达CEO黄仁勋与Megaspeed高管黄乐的私情对其进行了严厉质询。美方官员怀疑黄乐是中国间谍，并怀疑该公司先进的人工智能芯片被转运至中国。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591258.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "published_at": "2026-12-17T14:35:53+00:00",
+      "published_ts": 1797518153.0,
+      "category": "domestic",
+      "lang": "zh",
+      "tier": 1,
+      "ai_score": 2.0,
+      "importance": 1.602
     }
   ]
 }
