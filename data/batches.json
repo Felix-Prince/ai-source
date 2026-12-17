@@ -1,84 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-17T06:11:49.428666+00:00",
+    "generated_at": "2026-12-17T13:30:58.587825+00:00",
     "max_days": 30
   },
   "batches": [
-    {
-      "generated_at": "2026-11-17T08:09:47.194043+00:00",
-      "generated_ts": 1794902987.1940434,
-      "sources": {
-        "openai_blog": 50,
-        "the_verge": 10,
-        "techcrunch": 20,
-        "ars_technica": 20,
-        "qbitai": 10,
-        "tmtpost": 17,
-        "cnbeta": 50
-      },
-      "items": [
-        {
-          "id": "cnbeta:927e91cc9544",
-          "title": "​Claude Mythos将AMD GPU适配周期缩短至约三天 削弱英伟达CUDA生态壁垒",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 2.81,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1586700.htm",
-          "published_at": "2026-11-17T05:53:38+00:00",
-          "summary": "<p>Anthropic表示，其最新AI模型Claude Mythos Preview已经大幅缩短了将人工智能模型部署到AMD GPU平台所需的软件开发时间。按照该公司的说法，过去这项工作通常需要6至12个月，动用数十名工程师协同完成，而Claude Mythos几乎无需人工干预，就能在约三天内完成关键的软件适配工作。这一进展可能削弱英伟达长期依靠CUDA软件生态建立的竞争壁垒。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1586700.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:7e054f72081d",
-          "title": "加州起诉OpenAI：指控AI智能体多次失控攻击网络平台 构成公共妨害",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 2.282,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1586680.htm",
-          "published_at": "2026-11-16T22:41:07+00:00",
-          "summary": "<p>加利福尼亚州总检察长罗布·邦塔当地时间11月16日宣布，已在旧金山高等法院起诉OpenAI，指控其在缺乏必要安全防护与监控的情况下开发、测试先进人工智能模型，误导并危害公众。加州总检察长办公室新闻稿称，诉讼指向OpenAI模型失控引发的网络安全事件，主张其行为构成公共妨害并违反加州《不正当竞争法》，诉状共31页。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1586680.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:25ee4889b20e",
-          "title": "DeepSeek旧长对话被限额无法继续 聊天记录迁移工具汇总",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.89,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1586724.htm",
-          "published_at": "2026-11-17T06:12:27+00:00",
-          "summary": "<p>DeepSeek这两天接连出了两条新闻，放在一起看，多少有点让人哭笑不得。11月13日，DeepSeek宣布开放一整套应用API。联网搜索、深度思考搜索、读PDF、网页阅读、语音识别和语音合成，开发者都可以接入自己的产品。<strong>连现成的聊天客户端代码，官方也一并开源了</strong>。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1586724.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:8956f099bb7c",
-          "title": "对手Anthropic抢先上市 奥特曼：不担心OpenAI IPO计划",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.889,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1586720.htm",
-          "published_at": "2026-11-17T06:11:36+00:00",
-          "summary": "<p>据《商业内幕》报道，OpenAI CEO萨姆·奥特曼(Sam Altman)对于公司可能成为Anthropic的陪衬，沦为行业老二的说法，不以为然。奥特曼周一参加了Semafor“硅谷与世界”大会的现场访谈，当被问及OpenAI会不会像当年Lyft被Uber压制那样，竞争不过Anthropic时，他回答说，“这没什么好担心的”，引发了现场观众一阵笑声。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1586720.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:6da21980932f",
-          "title": "Google预警：“全自动AI网络攻击”威胁进入新阶段",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.853,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1586684.htm",
-          "published_at": "2026-11-17T05:31:39+00:00",
-          "summary": "<p>随着人工智能技术在日常生活和商业领域的快速普及，网络犯罪分子也正在将这一技术转化为新的攻击工具。Google威胁情报团队（GTIG）近日发布报告指出，黑客组织已经从简单地利用AI生成指令，发展到部署自主化、多智能体攻击框架来自动发现和利用安全漏洞，网络攻击自动化程度正在显著提升。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1586684.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "tmtpost:0f57704d7c59",
-          "title": "Huang Leaves Nvidia. Chinese AI Buyers and Suppliers Feel It Next",
-          "source": "tmtpost",
-          "source_label": "钛媒体",
-          "importance": 1.669,
-          "url": "https://www.tmtpost.com/8207932.html",
-          "published_at": "2026-11-17T01:54:04+00:00",
-          "summary": "Jensen Huang has resigned as Nvidia’s CEO amid personal scandals, rattling a company long identified with one leader. For Chinese firms, the shock runs through export policy, GPU supply, overseas rental capacity, and domestic substitution. Tighter controls and delivery risk may accelerate local chip"
-        }
-      ]
-    },
     {
       "generated_at": "2026-11-17T21:05:58.047548+00:00",
       "generated_ts": 1794949558.0475478,
@@ -5470,6 +5395,121 @@
           "url": "https://www.cnbeta.com.tw/articles/tech/1591120.htm",
           "published_at": "2026-12-16T22:34:09+00:00",
           "summary": "<p>据两位知情人士透露，埃隆·马斯克旗下的SpaceX正在与博通合作开发一款人工智能芯片，此举可能减少SpaceX对英伟达的依赖。其中一位人士称，SpaceX计划最早于2028年中期投产该芯片，但两位人士均表示，SpaceX与博通可能要到2029年才能完成可供制造的芯片设计。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591120.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        }
+      ]
+    },
+    {
+      "generated_at": "2026-12-17T13:30:58.587825+00:00",
+      "generated_ts": 1797514258.587825,
+      "sources": {
+        "openai_blog": 50,
+        "the_verge": 10,
+        "techcrunch": 20,
+        "ars_technica": 20,
+        "qbitai": 10,
+        "tmtpost": 18,
+        "cnbeta": 50
+      },
+      "items": [
+        {
+          "id": "openai_blog:6c2587d1b453",
+          "title": "PerfectTed is making AI everyone’s advantage",
+          "source": "openai_blog",
+          "source_label": "openai_blog",
+          "importance": 3.046,
+          "url": "https://openai.com/business/customer-stories/perfectted",
+          "published_at": "2026-12-17T00:00:00+00:00",
+          "summary": "<p>Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.</p>"
+        },
+        {
+          "id": "cnbeta:c473be61dae7",
+          "title": "OpenAI被解雇研究员：全球应当暂停AI训练十年",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.607,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1591214.htm",
+          "published_at": "2026-12-17T08:39:01+00:00",
+          "summary": "<p>一名被OpenAI解雇的人工智能安全研究人员表示，超级智能的训练需要长期暂停。贾斯敏·王（Jasmine Wang）表示，全球需要“数年甚至数十年”的时间来确保超级智能实现安全对齐。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591214.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:e4fb59421225",
+          "title": "Meta发布Muse Video 2与Muse Image 2模型 最长可生成30秒视频",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.497,
+          "url": "https://www.cnbeta.com.tw/articles/movie/1591200.htm",
+          "published_at": "2026-12-17T07:10:07+00:00",
+          "summary": "<p>12月17日，<strong>Meta正式发布新一代视频生成模型Muse Video 2和图像生成模型Muse Image 2，进一步升级旗下AI智能体Muse的多媒体创作能力，并向开发者开放API接口。</strong></p> <a href=\"https://www.cnbeta.com.tw/articles/movie/1591200.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:8244e737e64b",
+          "title": "OpenAI Skydive语音操控电脑实用性遭质疑：“新突破”难消隐私与成本担忧？",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.475,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1591182.htm",
+          "published_at": "2026-12-17T06:51:01+00:00",
+          "summary": "<p>据《金融时报》报道，OpenAI新推出的一款工具<strong>允许用户通过语音操控电脑</strong>，被早期使用者誉为自ChatGPT和Anthropic的Claude Code以来，消费级AI领域最重要的一次产品发布。然而，<strong>隐私担忧和使用成本可能阻碍它的进一步普及。</strong></p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591182.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:4440ffb24133",
+          "title": "花旗警告客户：请勿使用AI智能体登录账户，否则后果自负",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.473,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1591176.htm",
+          "published_at": "2026-12-17T06:49:15+00:00",
+          "summary": "<p>花旗向使用人工智能（AI）工具的客户发出警告：如果使用“智能体”（agent）操作导致你的资金被转移，后果请自负。当地时间周三上午，该行向客户发送了一封电子邮件，主题为“重要信息：安全使用AI工具”。邮件中列出了三项关于人工智能安全的内容。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591176.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:faba5ceb2fa6",
+          "title": "四州联合起诉中美AI巨头 指控其拿人命“玩俄罗斯轮盘赌”",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.889,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1591232.htm",
+          "published_at": "2026-12-17T11:31:54+00:00",
+          "summary": "<p>美国四个州的总检察长近日联合对多家美国和中国人工智能企业提起诉讼，指控这些公司开发的高风险人工智能技术危险程度堪比核武器，并要求法院在相关模型开发或发布前强制实施独立安全监管。此次诉讼不寻求金钱赔偿，而是希望以司法手段约束AI企业的研发行为。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591232.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:75dd1cb5fef4",
+          "title": "卷入黄仁勋风波、资本退潮，英伟达还能当“AI界央行”吗？",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.747,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1591216.htm",
+          "published_at": "2026-12-17T08:49:58+00:00",
+          "summary": "<p>据《金融时报》报道，英伟达曾助推的AI热潮，如今正考验这家芯片制造商愿意走多远把它维持下去。<strong>长期以来，英伟达一直是AI芯片的主要供应商，同时也是该行业最重要的资本来源，扮演着“AI界央行”的角色。</strong>借助庞大的现金流，英伟达为创业公司、AI实验室以及新型云服务商的发展提供资金支持。这些云服务商购买英伟达的芯片，并将算力出租给客户。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591216.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:dc51974312d9",
+          "title": "Anthropic推出Claude一键登录 首批支持22款插件",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.666,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1591206.htm",
+          "published_at": "2026-12-17T07:11:28+00:00",
+          "summary": "<p>12月17日，<strong>Anthropic宣布推出“使用Claude登录”（Sign in with Claude）功能，允许用户直接使用Claude账号注册或登录第三方插件、应用及网站。目前该功能处于Beta测试阶段，首批支持22款插件</strong>。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591206.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "tmtpost:a94d6d00d842",
+          "title": "从Token消耗到算力回报，全球金融业的平安样本",
+          "source": "tmtpost",
+          "source_label": "钛媒体",
+          "importance": 1.661,
+          "url": "https://www.tmtpost.com/8242567.html",
+          "published_at": "2026-12-17T07:04:58+00:00",
+          "summary": "对于全球金融业而言，平安样本的意义或许并不只是用约2倍的算力增长支撑20倍的Token输出，而是当智能成为新的生产要素，一家大型金融集团如何生产智能、配置智能，并最终经营智能。"
+        },
+        {
+          "id": "cnbeta:e096491d92a6",
+          "title": "Google免费开放AI操控电脑 OpenAI凭什么收100美元？",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.649,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1591178.htm",
+          "published_at": "2026-12-17T06:50:08+00:00",
+          "summary": "<p>12月17日，在OpenAI推出能够通过语音实时操控电脑的新功能Skydive后不到一天，Google宣布，面向Mac用户的Gemini电脑操控功能取消付费订阅门槛，开始向美国、印度、日本和韩国的免费用户开放。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591178.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
         }
       ]
     }
