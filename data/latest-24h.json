@@ -1,26 +1,11 @@
 {
   "meta": {
-    "generated_at": "2026-12-17T22:16:45.653054+00:00",
-    "generated_ts": 1797545805.6530535,
+    "generated_at": "2026-12-18T05:39:22.011025+00:00",
+    "generated_ts": 1797572362.011025,
     "window_hours": 24.0,
-    "total": 22
+    "total": 21
   },
   "items": [
-    {
-      "id": "openai_blog:6c2587d1b453",
-      "source": "openai_blog",
-      "source_label": "openai_blog",
-      "title": "PerfectTed is making AI everyone’s advantage",
-      "url": "https://openai.com/business/customer-stories/perfectted",
-      "summary": "<p>Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.</p>",
-      "published_at": "2026-12-17T00:00:00+00:00",
-      "published_ts": 1797465600.0,
-      "category": "international",
-      "lang": "en",
-      "tier": 0,
-      "ai_score": 3.0,
-      "importance": 3.046
-    },
     {
       "id": "cnbeta:e7439b501842",
       "source": "cnbeta",
@@ -67,6 +52,21 @@
       "importance": 2.576
     },
     {
+      "id": "tmtpost:da709f9ea9bd",
+      "source": "tmtpost",
+      "source_label": "钛媒体",
+      "title": "【钛晨报】十三部门印发指导意见，推动核技术多点赋能实体经济与民生领域；马斯克否认SpaceX与博通合作研发AI芯片；国家移民管理局：6项政策措施支持海南自贸港建设，新增20国公民免签入境海南",
+      "url": "https://www.tmtpost.com/8245032.html",
+      "summary": "幸运咖中国大区CEO潘国飞被免职；腾讯混元发布新一代图像模型Hy Image3.5；大韩航空与韩亚航空完成整合，韩国诞生超大型航空公司；亚马逊云服务：加快后量子密码技术迁移，90%服务已提供支持；Anthropic据报因网络攻击暂停与AI数据公司Mercor合作；两部门：《通知》制定支撑外向型企业产品绿色声明，应对国际碳关税等贸易壁垒；市场监管总局公开征集2027年国家计量技术规范制修订项目；国家太空领域“两个中心”挂牌运行；机器人将有数字身份，《机器人产品标识码》国标正式发布；香港证监会：过去三年在香港注册成立的零售基金数目上升25%至1147只；SpaceX：豁免向特朗普账户提供股票的锁定期限制；国务院食安办对黑龙江哈尔滨屠宰销售濒死猪肉事件查处挂牌督办；中汽协：11月新能源汽车销量205万辆，同比增长12.5%；英国央行意外维持基准利率在4%不变，市场预期为加息25个基点",
+      "published_at": "2026-12-17T23:20:00+00:00",
+      "published_ts": 1797549600.0,
+      "category": "domestic",
+      "lang": "zh",
+      "tier": 1,
+      "ai_score": 3.0,
+      "importance": 2.499
+    },
+    {
       "id": "cnbeta:e4fb59421225",
       "source": "cnbeta",
       "source_label": "cnBeta",
@@ -110,6 +110,21 @@
       "tier": 1,
       "ai_score": 3.0,
       "importance": 2.473
+    },
+    {
+      "id": "cnbeta:ab4b914560c3",
+      "source": "cnbeta",
+      "source_label": "cnBeta",
+      "title": "Anthropic拟出资1亿美元 请科学家验证AI提出的数百项生物学猜想",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1591298.htm",
+      "summary": "<p>12月18日，AI公司Anthropic周四宣布推出<strong>“Claude猜想”（Claude Conjectures）计划</strong>，<strong>公开由旗下AI模型Claude与人类科学家共同提出的数百项生物学猜想，并将提供最高1亿美元的科研资助，邀请全球科学家开展实验验证。</strong></p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591298.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "published_at": "2026-12-17T22:32:15+00:00",
+      "published_ts": 1797546735.0,
+      "category": "domestic",
+      "lang": "zh",
+      "tier": 1,
+      "ai_score": 3.0,
+      "importance": 2.442
     },
     {
       "id": "qbitai:24587b78b0a5",
@@ -217,21 +232,6 @@
       "importance": 1.747
     },
     {
-      "id": "techcrunch:802a043c82e6",
-      "source": "techcrunch",
-      "source_label": "TechCrunch",
-      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-      "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
-      "published_at": "2026-12-17T00:21:58+00:00",
-      "published_ts": 1797466918.0,
-      "category": "international",
-      "lang": "en",
-      "tier": 1,
-      "ai_score": 2.0,
-      "importance": 1.69
-    },
-    {
       "id": "cnbeta:dc51974312d9",
       "source": "cnbeta",
       "source_label": "cnBeta",
@@ -292,34 +292,19 @@
       "importance": 1.649
     },
     {
-      "id": "cnbeta:48c63327c8e1",
+      "id": "cnbeta:3230e50a09b2",
       "source": "cnbeta",
       "source_label": "cnBeta",
-      "title": "谷歌发布首款全双工AI模型Gemini Live Duplex 1 可边看边听边说",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1591124.htm",
-      "summary": "<p>当地时间12月16日，谷歌宣布推出两款新一代实时语音模型Gemini Live Duplex 1和Gemini Live 1。其中，Gemini Live Duplex 1是谷歌首款全双工AI模型，能够同时观看视频、聆听用户讲话并进行语音回复。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591124.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
-      "published_at": "2026-12-16T22:38:21+00:00",
-      "published_ts": 1797460701.0,
+      "title": "英伟达新商业模式细节浮出水面 拟与云服务商实行GPU租赁收入分成",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1591292.htm",
+      "summary": "<p>英伟达开始就一种新商业模式提出定价条款及其他细节。根据这一模式，英伟达将保留美国境外数据中心服务器的所有权，并与云服务商进行收入分成。据熟悉相关讨论的知情人士透露，英伟达寻求云计算公司承诺在这一新模式下使用其最新款Vera Rubin 200芯片数年。营收分成将取决于云服务商向客户收取的价格，通常按GPU的每小时租赁费计算。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591292.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "published_at": "2026-12-17T22:16:27+00:00",
+      "published_ts": 1797545787.0,
       "category": "domestic",
       "lang": "zh",
       "tier": 1,
       "ai_score": 2.0,
-      "importance": 1.608
-    },
-    {
-      "id": "cnbeta:91e4e968e20d",
-      "source": "cnbeta",
-      "source_label": "cnBeta",
-      "title": "SpaceX携手博通研发自研AI芯片 力图降低对英伟达依赖",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1591120.htm",
-      "summary": "<p>据两位知情人士透露，埃隆·马斯克旗下的SpaceX正在与博通合作开发一款人工智能芯片，此举可能减少SpaceX对英伟达的依赖。其中一位人士称，SpaceX计划最早于2028年中期投产该芯片，但两位人士均表示，SpaceX与博通可能要到2029年才能完成可供制造的芯片设计。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591120.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
-      "published_at": "2026-12-16T22:34:09+00:00",
-      "published_ts": 1797460449.0,
-      "category": "domestic",
-      "lang": "zh",
-      "tier": 1,
-      "ai_score": 2.0,
-      "importance": 1.605
+      "importance": 1.616
     },
     {
       "id": "cnbeta:8421f9ea6ab6",
