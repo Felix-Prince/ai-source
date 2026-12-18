@@ -1,124 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-18T13:03:42.788461+00:00",
+    "generated_at": "2026-12-18T22:13:22.079766+00:00",
     "max_days": 30
   },
   "batches": [
-    {
-      "generated_at": "2026-11-18T20:43:52.599578+00:00",
-      "generated_ts": 1795034632.5995777,
-      "sources": {
-        "openai_blog": 50,
-        "the_verge": 10,
-        "techcrunch": 20,
-        "ars_technica": 20,
-        "qbitai": 10,
-        "tmtpost": 15,
-        "cnbeta": 50
-      },
-      "items": [
-        {
-          "id": "cnbeta:9cf96a865cd7",
-          "title": "Anthropic七位创始人即将跻身亿万富豪行列",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 2.694,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1586986.htm",
-          "published_at": "2026-11-18T17:00:21+00:00",
-          "summary": "<p>短短五年，Anthropic 从一家无名初创企业成长为估值超万亿美元的科技巨头。 这家开发 Claude 人工智能平台的公司，由 7 名 2021 年从竞品 OpenAI 离职的员工创立。再过数小时，他们都将成为身价数百亿美元的富豪 —— 至少是账面财富。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1586986.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:9a9876960dab",
-          "title": "谷歌发现可自主运行的俄语注释AI黑客工具",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 2.191,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1586944.htm",
-          "published_at": "2026-11-18T09:51:01+00:00",
-          "summary": "<p>谷歌周一表示，该公司发现一款能够在无人类协助的情况下自主识别并利用软件漏洞的黑客工具，凸显了人工智能（AI）智能体带来的风险。谷歌威胁情报小组（Google Threat Intelligence Group，GTIG）在第三季度报告中详细披露了这一发现。报告称，该工具位于一台暴露在互联网上的预发布服务器上。攻击者通常使用此类服务器存储和准备攻击工具。谷歌将这款工具命名为“exploit_agent”。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1586944.htm\" target=\"_blank\"><strong>阅读全"
-        },
-        {
-          "id": "cnbeta:126ebd1eaa4f",
-          "title": "软银孙正义承认未投资Anthropic是“错误” 对此感到遗憾",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 2.183,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1586940.htm",
-          "published_at": "2026-11-18T09:43:27+00:00",
-          "summary": "<p>软银集团创始人孙正义表示，他对未能在Anthropic进行备受瞩目的首次公开募股（IPO）之前投资该公司感到遗憾，并将错失这一人工智能实验室投资机会称为一个错误。他解释称，放弃投资Anthropic是因为当时软银已经开始向其竞争对手OpenAI投入资金。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1586940.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:b3720faede0f",
-          "title": "AI模型发现Java重大安全漏洞 美国政府紧急敦促企业全面更新系统",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.977,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1586998.htm",
-          "published_at": "2026-11-18T20:19:55+00:00",
-          "summary": "<p>一款专门用于安全研究的人工智能模型近日发现了Java编程语言中存在的一系列安全漏洞，引发业界广泛关注。Java作为甲骨文公司开发并维护的编程语言，被广泛应用于航空公司、银行、医院以及政府机构等关键基础设施系统中，因此此次发现被认为具有重要影响。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1586998.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "openai_blog:b208d150d208",
-          "title": "Managing frontier AI risk: From training to deployment",
-          "source": "openai_blog",
-          "source_label": "openai_blog",
-          "importance": 1.96,
-          "url": "https://openai.com/index/managing-frontier-ai-risk",
-          "published_at": "2026-11-18T06:00:00+00:00",
-          "summary": "OpenAI explains how it manages frontier AI risk from training through deployment with model alignment, sandboxing, blocking safeguards, and monitoring."
-        },
-        {
-          "id": "openai_blog:dbd6f74deb92",
-          "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
-          "source": "openai_blog",
-          "source_label": "openai_blog",
-          "importance": 1.649,
-          "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
-          "published_at": "2026-11-18T00:00:00+00:00",
-          "summary": "Le Groupe Figaro and OpenAI partner to bring Le Figaro’s journalism to ChatGPT through summaries and excerpts, with links to original stories."
-        },
-        {
-          "id": "openai_blog:a64363ec32d0",
-          "title": "Advancing chip design with OpenAI models",
-          "source": "openai_blog",
-          "source_label": "openai_blog",
-          "importance": 1.649,
-          "url": "https://openai.com/index/advancing-chip-design-with-our-models",
-          "published_at": "2026-11-18T00:00:00+00:00",
-          "summary": "OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‑V core designs, showing progress in AI-assisted chip design with GPT‑6 Astra."
-        },
-        {
-          "id": "cnbeta:f55dada8d965",
-          "title": "美国宾夕法尼亚州一所高中停用AI武器探测系统 训练数月仍频繁将水瓶和文件夹误判为枪支",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.607,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1586956.htm",
-          "published_at": "2026-11-18T13:09:40+00:00",
-          "summary": "<p>美国宾夕法尼亚州一所高中近日决定停用一套采用人工智能技术的武器探测系统。尽管该系统已经在学校进行了数月的数据收集和训练，却始终无法可靠地区分枪支与学生日常携带的普通物品，频繁发出错误警报。校方最终认为，这套设备尚未达到实际投入使用的标准。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1586956.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "qbitai:38acfc0a8098",
-          "title": "Gemini新模型Neon箭在弦上，网友：遍历元素周期表？",
-          "source": "qbitai",
-          "source_label": "量子位",
-          "importance": 1.454,
-          "url": "https://www.qbitai.com/2026/11/510922.html",
-          "published_at": "2026-11-18T09:41:55+00:00",
-          "summary": "氖人寻味！"
-        },
-        {
-          "id": "qbitai:de29103a7d9a",
-          "title": "GPT-6.2难产！OpenAI怕了",
-          "source": "qbitai",
-          "source_label": "量子位",
-          "importance": 1.38,
-          "url": "https://www.qbitai.com/2026/11/510914.html",
-          "published_at": "2026-11-18T07:53:29+00:00",
-          "summary": "OpenAI也终于活成了2022年谷歌的样子"
-        }
-      ]
-    },
     {
       "generated_at": "2026-11-19T07:40:09.640750+00:00",
       "generated_ts": 1795074009.64075,
@@ -5616,6 +5501,101 @@
           "url": "https://www.cnbeta.com.tw/articles/tech/1591358.htm",
           "published_at": "2026-12-18T07:38:18+00:00",
           "summary": "<p>当地时间周四，埃隆·马斯克及SpaceX旗下的人工智能公司SpaceXSI遭到起诉。原告指控称，他们开发的Grok人工智能聊天机器人曾引导一名马里兰州男子进行赌博，导致其深陷债务泥潭，随后又向他提供了自杀建议。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591358.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        }
+      ]
+    },
+    {
+      "generated_at": "2026-12-18T22:13:22.079766+00:00",
+      "generated_ts": 1797632002.0797663,
+      "sources": {
+        "openai_blog": 50,
+        "the_verge": 10,
+        "techcrunch": 20,
+        "ars_technica": 20,
+        "qbitai": 10,
+        "tmtpost": 17,
+        "cnbeta": 50
+      },
+      "items": [
+        {
+          "id": "openai_blog:1d3d3745df12",
+          "title": "Introducing GPT-Live-1.2 with full-duplex video",
+          "source": "openai_blog",
+          "source_label": "openai_blog",
+          "importance": 2.984,
+          "url": "https://openai.com/index/introducing-gpt-live-1-2",
+          "published_at": "2026-12-18T08:00:00+00:00",
+          "summary": "<p>GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.</p>"
+        },
+        {
+          "id": "cnbeta:122aca2f9490",
+          "title": "Google发布Gemini Helium模型 瞄准高频编程任务并大幅降低成本",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.539,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1591474.htm",
+          "published_at": "2026-12-18T16:26:31+00:00",
+          "summary": "<p>Google于周五正式发布人工智能模型Gemini Helium。公司称，该模型可将部分编程任务的成本降低20%至30%，这是Google在年底密集推出的一系列新产品之一，旨在与OpenAI和Anthropic争夺开发者市场。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591474.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:fda83eadba38",
+          "title": "ChatGPT Dots登陆iPhone、Mac与Apple Watch 新增三项功能",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.524,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1591462.htm",
+          "published_at": "2026-12-18T16:14:24+00:00",
+          "summary": "<p>OpenAI于本周四宣布，其常驻式人工智能助手ChatGPT Dot在iPhone、Mac和Apple Watch上新增三项功能。首先，ChatGPT应用现已登陆Apple Watch，专门用于Dot功能。用户可以在手腕上查看Dot发来的消息、接收新消息通知、发送消息，还能与自己的Dot进行语音对话。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591462.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "openai_blog:0f2ad0f420a8",
+          "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+          "source": "openai_blog",
+          "source_label": "openai_blog",
+          "importance": 2.201,
+          "url": "https://openai.com/index/human-oversight-of-ai-research",
+          "published_at": "2026-12-18T11:30:00+00:00",
+          "summary": "<p>OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.</p>"
+        },
+        {
+          "id": "openai_blog:74458204496b",
+          "title": "How we built Intelligent UI in ChatGPT",
+          "source": "openai_blog",
+          "source_label": "openai_blog",
+          "importance": 1.989,
+          "url": "https://openai.com/index/how-we-built-intelligent-ui",
+          "published_at": "2026-12-18T08:00:00+00:00",
+          "summary": "<p>Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.</p>"
+        },
+        {
+          "id": "ars_technica:97063587b1e4",
+          "title": "Anthropic wants to solve biology. It needs scientists’ help.",
+          "source": "ars_technica",
+          "source_label": "Ars Technica",
+          "importance": 1.72,
+          "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+          "published_at": "2026-12-18T17:00:22+00:00",
+          "summary": "A new program offers up to $100 million to pursue biology conjectures generated by Claude."
+        },
+        {
+          "id": "ars_technica:09344ecc7706",
+          "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+          "source": "ars_technica",
+          "source_label": "Ars Technica",
+          "importance": 1.698,
+          "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+          "published_at": "2026-12-18T16:33:45+00:00",
+          "summary": "Gemini Helium outclasses Hydrogen while using fewer tokens."
+        },
+        {
+          "id": "techcrunch:8bc04c014ae2",
+          "title": "OpenAI adds live video chat to ChatGPT",
+          "source": "techcrunch",
+          "source_label": "TechCrunch",
+          "importance": 1.671,
+          "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+          "published_at": "2026-12-18T16:00:00+00:00",
+          "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing."
         }
       ]
     }
