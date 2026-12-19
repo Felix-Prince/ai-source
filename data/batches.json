@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-18T22:13:22.079766+00:00",
+    "generated_at": "2026-12-19T05:29:35.423049+00:00",
     "max_days": 30
   },
   "batches": [
@@ -5596,6 +5596,61 @@
           "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
           "published_at": "2026-12-18T16:00:00+00:00",
           "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing."
+        }
+      ]
+    },
+    {
+      "generated_at": "2026-12-19T05:29:35.423049+00:00",
+      "generated_ts": 1797658175.4230494,
+      "sources": {
+        "openai_blog": 50,
+        "the_verge": 10,
+        "techcrunch": 20,
+        "ars_technica": 20,
+        "qbitai": 10,
+        "tmtpost": 17,
+        "cnbeta": 50
+      },
+      "items": [
+        {
+          "id": "cnbeta:a0b2f77853ef",
+          "title": "OpenAI发布GPT-Live-1.2：支持全双工实时视频 新增普通话音色",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.521,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1591492.htm",
+          "published_at": "2026-12-18T23:28:08+00:00",
+          "summary": "<p>12月19日，OpenAI当地时间12月18日正式发布新一代语音模型<strong>GPT-Live-1.2</strong>，原<strong>生支持全双工实时视频（即像真人视频通话一样，能够同时听、说、看），并为ChatGPT新增包括普通话在内的15种音色。</strong></p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591492.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:45c3bbd7d29e",
+          "title": "Anthropic股价大涨13%连续六日走高 即将纳入纳斯达克100指数",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.68,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1591490.htm",
+          "published_at": "2026-12-18T23:27:42+00:00",
+          "summary": "<p>周五，人工智能巨头Anthropic股价强势收涨12%，连续第六个交易日走高，推动公司总市值历史上首次站上2万亿美元大关。这一里程碑式的突破，标志着华尔街对AI赛道的投资信心正全面重燃。今年11月，Anthropic以创纪录的IPO规模登陆纳斯达克，上市首日市值达1.8万亿美元。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591490.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:4608dc238609",
+          "title": "微软将后量子加密防御目标提前至2027年底",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.68,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1591488.htm",
+          "published_at": "2026-12-18T23:27:33+00:00",
+          "summary": "<p>在美国国家安全局（NSA）发出警示、且人工智能（AI）模型演进日益威胁互联网安全根基的背景下，微软正大幅加快其安全升级步伐，计划将旗下产品和服务具备“抗量子加密攻击”能力的目标期限提前至2027年底，较此前原定的2029年足足提前了两年。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591488.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "the_verge:a5ce80b95754",
+          "title": "ChatGPT’s Skydive voice control is now on Windows",
+          "source": "the_verge",
+          "source_label": "The Verge",
+          "importance": 1.661,
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+          "published_at": "2026-12-18T23:04:08+00:00",
+          "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initi"
         }
       ]
     }

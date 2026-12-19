@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generated_at": "2026-12-18T22:13:22.079766+00:00",
-    "generated_ts": 1797632002.0797663,
+    "generated_at": "2026-12-19T05:29:35.423049+00:00",
+    "generated_ts": 1797658175.4230494,
     "window_hours": 24.0,
     "total": 28
   },
@@ -172,34 +172,19 @@
       "importance": 2.524
     },
     {
-      "id": "tmtpost:da709f9ea9bd",
-      "source": "tmtpost",
-      "source_label": "钛媒体",
-      "title": "【钛晨报】十三部门印发指导意见，推动核技术多点赋能实体经济与民生领域；马斯克否认SpaceX与博通合作研发AI芯片；国家移民管理局：6项政策措施支持海南自贸港建设，新增20国公民免签入境海南",
-      "url": "https://www.tmtpost.com/8245032.html",
-      "summary": "幸运咖中国大区CEO潘国飞被免职；腾讯混元发布新一代图像模型Hy Image3.5；大韩航空与韩亚航空完成整合，韩国诞生超大型航空公司；亚马逊云服务：加快后量子密码技术迁移，90%服务已提供支持；Anthropic据报因网络攻击暂停与AI数据公司Mercor合作；两部门：《通知》制定支撑外向型企业产品绿色声明，应对国际碳关税等贸易壁垒；市场监管总局公开征集2027年国家计量技术规范制修订项目；国家太空领域“两个中心”挂牌运行；机器人将有数字身份，《机器人产品标识码》国标正式发布；香港证监会：过去三年在香港注册成立的零售基金数目上升25%至1147只；SpaceX：豁免向特朗普账户提供股票的锁定期限制；国务院食安办对黑龙江哈尔滨屠宰销售濒死猪肉事件查处挂牌督办；中汽协：11月新能源汽车销量205万辆，同比增长12.5%；英国央行意外维持基准利率在4%不变，市场预期为加息25个基点",
-      "published_at": "2026-12-17T23:20:00+00:00",
-      "published_ts": 1797549600.0,
-      "category": "domestic",
-      "lang": "zh",
-      "tier": 1,
-      "ai_score": 3.0,
-      "importance": 2.499
-    },
-    {
-      "id": "cnbeta:ab4b914560c3",
+      "id": "cnbeta:a0b2f77853ef",
       "source": "cnbeta",
       "source_label": "cnBeta",
-      "title": "Anthropic拟出资1亿美元 请科学家验证AI提出的数百项生物学猜想",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1591298.htm",
-      "summary": "<p>12月18日，AI公司Anthropic周四宣布推出<strong>“Claude猜想”（Claude Conjectures）计划</strong>，<strong>公开由旗下AI模型Claude与人类科学家共同提出的数百项生物学猜想，并将提供最高1亿美元的科研资助，邀请全球科学家开展实验验证。</strong></p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591298.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
-      "published_at": "2026-12-17T22:32:15+00:00",
-      "published_ts": 1797546735.0,
+      "title": "OpenAI发布GPT-Live-1.2：支持全双工实时视频 新增普通话音色",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1591492.htm",
+      "summary": "<p>12月19日，OpenAI当地时间12月18日正式发布新一代语音模型<strong>GPT-Live-1.2</strong>，原<strong>生支持全双工实时视频（即像真人视频通话一样，能够同时听、说、看），并为ChatGPT新增包括普通话在内的15种音色。</strong></p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591492.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "published_at": "2026-12-18T23:28:08+00:00",
+      "published_ts": 1797636488.0,
       "category": "domestic",
       "lang": "zh",
       "tier": 1,
       "ai_score": 3.0,
-      "importance": 2.442
+      "importance": 2.521
     },
     {
       "id": "openai_blog:0f2ad0f420a8",
@@ -215,21 +200,6 @@
       "tier": 0,
       "ai_score": 2.0,
       "importance": 2.201
-    },
-    {
-      "id": "techcrunch:7756c23d5ce7",
-      "source": "techcrunch",
-      "source_label": "TechCrunch",
-      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-      "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
-      "published_at": "2026-12-17T22:16:36+00:00",
-      "published_ts": 1797545796.0,
-      "category": "international",
-      "lang": "en",
-      "tier": 1,
-      "ai_score": 2.0,
-      "importance": 2.0
     },
     {
       "id": "openai_blog:74458204496b",
@@ -397,6 +367,36 @@
       "importance": 1.698
     },
     {
+      "id": "cnbeta:45c3bbd7d29e",
+      "source": "cnbeta",
+      "source_label": "cnBeta",
+      "title": "Anthropic股价大涨13%连续六日走高 即将纳入纳斯达克100指数",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1591490.htm",
+      "summary": "<p>周五，人工智能巨头Anthropic股价强势收涨12%，连续第六个交易日走高，推动公司总市值历史上首次站上2万亿美元大关。这一里程碑式的突破，标志着华尔街对AI赛道的投资信心正全面重燃。今年11月，Anthropic以创纪录的IPO规模登陆纳斯达克，上市首日市值达1.8万亿美元。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591490.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "published_at": "2026-12-18T23:27:42+00:00",
+      "published_ts": 1797636462.0,
+      "category": "domestic",
+      "lang": "zh",
+      "tier": 1,
+      "ai_score": 2.0,
+      "importance": 1.68
+    },
+    {
+      "id": "cnbeta:4608dc238609",
+      "source": "cnbeta",
+      "source_label": "cnBeta",
+      "title": "微软将后量子加密防御目标提前至2027年底",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1591488.htm",
+      "summary": "<p>在美国国家安全局（NSA）发出警示、且人工智能（AI）模型演进日益威胁互联网安全根基的背景下，微软正大幅加快其安全升级步伐，计划将旗下产品和服务具备“抗量子加密攻击”能力的目标期限提前至2027年底，较此前原定的2029年足足提前了两年。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591488.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "published_at": "2026-12-18T23:27:33+00:00",
+      "published_ts": 1797636453.0,
+      "category": "domestic",
+      "lang": "zh",
+      "tier": 1,
+      "ai_score": 2.0,
+      "importance": 1.68
+    },
+    {
       "id": "techcrunch:8bc04c014ae2",
       "source": "techcrunch",
       "source_label": "TechCrunch",
@@ -412,19 +412,19 @@
       "importance": 1.671
     },
     {
-      "id": "cnbeta:3230e50a09b2",
-      "source": "cnbeta",
-      "source_label": "cnBeta",
-      "title": "英伟达新商业模式细节浮出水面 拟与云服务商实行GPU租赁收入分成",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1591292.htm",
-      "summary": "<p>英伟达开始就一种新商业模式提出定价条款及其他细节。根据这一模式，英伟达将保留美国境外数据中心服务器的所有权，并与云服务商进行收入分成。据熟悉相关讨论的知情人士透露，英伟达寻求云计算公司承诺在这一新模式下使用其最新款Vera Rubin 200芯片数年。营收分成将取决于云服务商向客户收取的价格，通常按GPU的每小时租赁费计算。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591292.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
-      "published_at": "2026-12-17T22:16:27+00:00",
-      "published_ts": 1797545787.0,
-      "category": "domestic",
-      "lang": "zh",
+      "id": "the_verge:a5ce80b95754",
+      "source": "the_verge",
+      "source_label": "The Verge",
+      "title": "ChatGPT’s Skydive voice control is now on Windows",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at [&#8230;]",
+      "published_at": "2026-12-18T23:04:08+00:00",
+      "published_ts": 1797635048.0,
+      "category": "international",
+      "lang": "en",
       "tier": 1,
       "ai_score": 2.0,
-      "importance": 1.616
+      "importance": 1.661
     }
   ]
 }
