@@ -1,144 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-20T05:21:55.196242+00:00",
+    "generated_at": "2026-12-20T12:40:17.552459+00:00",
     "max_days": 30
   },
   "batches": [
-    {
-      "generated_at": "2026-11-20T07:30:52.516594+00:00",
-      "generated_ts": 1795159852.5165942,
-      "sources": {
-        "openai_blog": 50,
-        "the_verge": 10,
-        "techcrunch": 20,
-        "ars_technica": 20,
-        "qbitai": 10,
-        "tmtpost": 19,
-        "cnbeta": 50
-      },
-      "items": [
-        {
-          "id": "cnbeta:3e43cbf80562",
-          "title": "Google向开发者开放世界模型Genie 4：键盘操控延迟低至0.2秒 视频生成约6.05美元/分钟",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 2.839,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1587186.htm",
-          "published_at": "2026-11-20T05:36:34+00:00",
-          "summary": "<p>据Google官方博客及科技媒体The Defiant、Unite.AI报道，当地时间11月19日，Google正式向开发者开放世界模型Genie 4，开发者可通过Gemini API（Interactions API多轮交互接口）及Google AI Studio接入调用。此前一日（11月18日），Google已在消费端应用Project Genie中向AI Ultra订阅用户开放Genie 4（AI Pro用户可加入候补名单），并同步升级了Genie 3（单次探索时长延至3分钟、支持多世界串联与360度全景图生成）。</p> <a href=\"https://www.cnbeta.c"
-        },
-        {
-          "id": "cnbeta:3b53dc1fa525",
-          "title": "苹果公司研发自己的AI智能体 拟与OpenAI和Anthropic竞争",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 2.828,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1587166.htm",
-          "published_at": "2026-11-20T05:28:15+00:00",
-          "summary": "<p>苹果公司正在开发可以代表用户完成任务的自主AI智能体，并希望进入这个已被OpenAI、Anthropic PBC、Meta Platforms Inc．及其他公司占据的快速增长的市场。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1587166.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "techcrunch:82a94f87c75f",
-          "title": "Apple may be developing its own AI agent that runs your Mac",
-          "source": "techcrunch",
-          "source_label": "TechCrunch",
-          "importance": 2.481,
-          "url": "https://techcrunch.com/2026/11/19/apple-may-be-developing-its-own-ai-agent-that-runs-your-mac/",
-          "published_at": "2026-11-20T00:56:01+00:00",
-          "summary": "The iPhone maker appears to be building agents that can compete with the likes of Meta Muse, Instinct, Claude, and OpenAI Dots."
-        },
-        {
-          "id": "cnbeta:27598d7d25df",
-          "title": "OpenAI对ChatGPT移动应用进行重大改版 Dots功能扩大测试范围",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.953,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1587240.htm",
-          "published_at": "2026-11-20T06:40:59+00:00",
-          "summary": "<p>OpenAI于11月20日开始向部分用户推送ChatGPT移动应用的新版界面，旨在让用户更快捷地访问常用功能，并更容易发现ChatGPT中的各项能力。此次改版首先面向拥有Dots或符合创建Dots条件的ChatGPT Pro用户开放，同时也有少量符合条件的Plus用户将参与体验。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1587240.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:e25c8af81e4d",
-          "title": "美众议院公布文件称美国商务部已批准向中国企业出售超过87.9万枚AI芯片",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.933,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1587228.htm",
-          "published_at": "2026-11-20T06:19:47+00:00",
-          "summary": "<p>美国国会众议院外交事务委员会周四公布文件称，截至2026年5月，美国商务部下属负责出口管制与执法的工业与安全局，已批准向阿里巴巴、腾讯等中国企业出售超过87.9万枚人工智能芯片。该消息在美国对华芯片出口管制持续受到审视的背景下公布，引发国会两党对相关政策执行情况的强烈质疑。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1587228.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:535cce4ea1bf",
-          "title": "Meta新款AI设备售价或为300美元：可直接与AI对话 赠一年5G流量",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.894,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1587190.htm",
-          "published_at": "2026-11-20T05:38:01+00:00",
-          "summary": "<p>据The Information报道，Meta计划将旗下新款人工智能设备Muse Charm的售价定为300美元（约合人民币2100元）。这款配备屏幕的小型设备允许用户直接与AI智能体对话，并可能附赠Verizon提供的12个月免费5G数据套餐。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1587190.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:056693cff88a",
-          "title": "Anthropic上市当天遭抗议 离职研究员呼吁必须关闭这项AI技术",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.891,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1587182.htm",
-          "published_at": "2026-11-20T05:34:20+00:00",
-          "summary": "<p>11月20日，据美媒《旧金山标准报》（The San Francisco Standard）报道，Anthropic前研究员雅各布·考克森（Jacob Coxon）在该公司IPO当天现身旧金山总部外，向现场抗议者公开呼吁，禁止人工智能系统进行递归自我改进（Recursive Self-Improvement，简称RSI）。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1587182.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:7b375d1c7c8a",
-          "title": "马斯克太空算力计划受阻：债权人禁止将400多亿美元芯片发射上天",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.889,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1587174.htm",
-          "published_at": "2026-11-20T05:32:24+00:00",
-          "summary": "<p>11月20日，据《金融时报》报道，<strong>为SpaceX最新一笔430亿美元债务融资提供支持的债权人，曾试图阻止埃隆·马斯克(Elon Musk)将作为抵押品的先进AI芯片发射到太空。</strong>这些芯片恰恰是他建设轨道数据中心计划的一部分。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1587174.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:edbd666a5601",
-          "title": "Anthropic上市造富神话：约600名员工持股超1亿美元 2800人跻身千万富翁",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.888,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1587168.htm",
-          "published_at": "2026-11-20T05:30:43+00:00",
-          "summary": "<p>11月20日，据《华尔街日报》报道，随着人工智能公司Anthropic完成首次公开募股（IPO），该公司数千名员工有望跻身百万富翁行列。其中，约600名员工持有的股票价值可能超过1亿美元（约合7亿元人民币）。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1587168.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:e949537293ae",
-          "title": "AMD遭做空 股价大跌7.72%",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.859,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1587162.htm",
-          "published_at": "2026-11-20T04:59:13+00:00",
-          "summary": "<p>美股11月19日，AI芯片公司AMD（AMD.O）跌7.72%。消息面上，做空机构Hunterbrook Capital对AMD建立了空头头寸。Hunterbrook Capital旗下Hunterbrook Media发布了一份报告，质疑AMD循环交易与融资担保给该公司带来风险，并提到该公司面临出口管制风险。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1587162.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "tmtpost:da5d5e82bbaf",
-          "title": "北汽押注千TOPS算力芯片，舱驾融合还有多远？",
-          "source": "tmtpost",
-          "source_label": "钛媒体",
-          "importance": 1.799,
-          "url": "https://www.tmtpost.com/8210564.html",
-          "published_at": "2026-11-20T03:50:49+00:00",
-          "summary": "北汽与新紫光布局千TOPS芯片，探索舱驾融合，算力如何转化为量产竞争力？"
-        },
-        {
-          "id": "techcrunch:11b1bf94296e",
-          "title": "Anthropic rival says companies can (mostly) skip the pricey models",
-          "source": "techcrunch",
-          "source_label": "TechCrunch",
-          "importance": 1.63,
-          "url": "https://techcrunch.com/2026/11/19/anthropic-rival-says-companies-can-mostly-skip-the-pricey-models/",
-          "published_at": "2026-11-20T00:26:03+00:00",
-          "summary": "On the day Anthropic went public, Fireworks AI’s co-founder made the case for open source models as a cheaper alternative, and addressed the breaches that have cost the company some customers’ trust."
-        }
-      ]
-    },
     {
       "generated_at": "2026-11-20T20:33:27.399022+00:00",
       "generated_ts": 1795206807.399022,
@@ -5586,6 +5451,141 @@
           "url": "https://www.tmtpost.com/8246814.html",
           "published_at": "2026-12-20T03:15:42+00:00",
           "summary": "地平线宣布调整芯片算力标注口径，在反思行业过度营销的同时，余凯正试图寻找新的评价标准。"
+        }
+      ]
+    },
+    {
+      "generated_at": "2026-12-20T12:40:17.552459+00:00",
+      "generated_ts": 1797770417.5524592,
+      "sources": {
+        "openai_blog": 50,
+        "the_verge": 10,
+        "techcrunch": 20,
+        "ars_technica": 20,
+        "qbitai": 10,
+        "tmtpost": 18,
+        "cnbeta": 50
+      },
+      "items": [
+        {
+          "id": "cnbeta:69b6526f3d81",
+          "title": "DeepSeek为什么缓存保留72小时？梁文锋：打工人也要过周末",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.814,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1591680.htm",
+          "published_at": "2026-12-20T10:27:34+00:00",
+          "summary": "<p>微信有个功能，可以一键清理缓存。假如DeepSeek也有一个同样的按钮，点一下，能腾出多大地方？12月18日，DeepSeek在GitHub上更新了自家的开源文件系统3FS，顺手公布了自家机房里的一组数据。光是给大模型回答问题用的缓存，DeepSeek就存了约100PiB。换成咱们熟悉的单位，差不多能塞满11万多块1TB的硬盘。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591680.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "qbitai:43ee4e1d7687",
+          "title": "多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027",
+          "source": "qbitai",
+          "source_label": "量子位",
+          "importance": 2.729,
+          "url": "https://www.qbitai.com/2026/12/518027.html",
+          "published_at": "2026-12-20T09:23:58+00:00",
+          "summary": ""
+        },
+        {
+          "id": "cnbeta:bd8508c5f77e",
+          "title": "苹果发力端侧AI智能体 正研发新一代Siri服务全球10亿用户",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.654,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1591662.htm",
+          "published_at": "2026-12-20T08:25:30+00:00",
+          "summary": "<p>日前，<strong>苹果发布了一则Siri团队的招聘信息，透露其正在研发新一代AI智能体，目标是服务全球10亿用户。</strong>苹果此次招聘的岗位为Siri智能体建模机器学习研究工程师，主要负责研究如何让AI模型理解用户需求、自主推理并完成任务。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591662.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:29db12ded734",
+          "title": "Anthropic限制Claude研究遭开发者反对 中国开源模型成海外AI研发重要基座",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.634,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1591636.htm",
+          "published_at": "2026-12-20T08:10:07+00:00",
+          "summary": "<p>据美国科技媒体TechCrunch当地时间12月19日报道，<strong>Anthropic宣布限制旗下Claude模型参与大模型预训练研究的决定，在海外开发者社区引发广泛争议。在AI工程师统计的374条相关评论中，291条表示反对，仅有8条表示支持。</strong></p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591636.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "qbitai:89c993c2feff",
+          "title": "A社对外限速对内放行，下一代Opus不许外人用于大模型预训练",
+          "source": "qbitai",
+          "source_label": "量子位",
+          "importance": 2.55,
+          "url": "https://www.qbitai.com/2026/12/518018.html",
+          "published_at": "2026-12-20T07:02:36+00:00",
+          "summary": ""
+        },
+        {
+          "id": "cnbeta:abc602d92858",
+          "title": "OpenAI融资压力加剧 债权人要求缩短贷款期限并加快本金回收",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.969,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1591686.htm",
+          "published_at": "2026-12-20T12:08:03+00:00",
+          "summary": "<p>随着亏损扩大、资本支出持续攀升，OpenAI正面临越来越严格的债务融资条件。知情人士透露，在近期以AI芯片为抵押的融资谈判中，部分贷款机构要求将通常为五年的融资期限缩短至最短三年，并要求OpenAI在设备租赁期结束前偿清全部债务。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591686.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "the_verge:45ed00d9bb07",
+          "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+          "source": "the_verge",
+          "source_label": "The Verge",
+          "importance": 1.961,
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+          "published_at": "2026-12-20T11:59:15+00:00",
+          "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathemati"
+        },
+        {
+          "id": "cnbeta:c75a0f1cba8a",
+          "title": "美国家庭为AI付费占比年内翻倍 ChatGPT覆盖率超三分之二",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.766,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1591654.htm",
+          "published_at": "2026-12-20T08:22:20+00:00",
+          "summary": "<p>美国为人工智能（AI）服务付费的家庭占比自年初以来已翻了一倍多，其中超过三分之二的付费家庭正在使用ChatGPT。美国风险投资机构Andreessen Horowitz（简称a16z）发布的一份最新报告中指出，付费消费级AI的使用正在快速增长，且仍有进一步扩张空间。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591654.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:dc225db5aab0",
+          "title": "22岁青年在Anthropic总部外绝食近26天 要求Claude加风险提示",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.757,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1591640.htm",
+          "published_at": "2026-12-20T08:11:25+00:00",
+          "summary": "<p>据《卫报》报道，<strong>22岁的美国青年埃利奥特·卡伦德（Elliot Callender）因担忧AI安全，在Anthropic旧金山总部外绝食近26天后，于当地时间12月18日结束抗议。</strong>他此前要求Anthropic在AI助手Claude中增加风险提示，并呼吁限制相关AI开发。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591640.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:48f326281295",
+          "title": "Gemini Helium等模型命名被网友吐槽 Google承诺将改进命名提高辨识度",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.736,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1591610.htm",
+          "published_at": "2026-12-20T07:45:57+00:00",
+          "summary": "<p>Google日前发布新模型 Gemini Helium (氦)，该模型定位为响应更快且成本更低的日常任务模型，用于接替Google在 11 月份推出的 Gemini 4 Hydrogen (氢)。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591610.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:1f4ff242440a",
+          "title": "Grok Build云端智能体新增macOS虚拟机 Linux版则支持Android模拟器",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.735,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1591608.htm",
+          "published_at": "2026-12-20T07:45:06+00:00",
+          "summary": "<p>Grok Build 日前为开发者们带来 macOS 云端虚拟机的支持，开发者可以让云端智能体在 macOS 虚拟机里使用 Xcode 构建 iOS 应用、运行模拟器测试、为代码提交生成截图和演示视频等。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591608.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "tmtpost:16852e942cb7",
+          "title": "告别按token算账，AI生意转向按结果成交",
+          "source": "tmtpost",
+          "source_label": "钛媒体",
+          "importance": 1.688,
+          "url": "https://www.tmtpost.com/8246993.html",
+          "published_at": "2026-12-20T06:48:07+00:00",
+          "summary": "争夺的不只是调用量，更是在企业智能体工作流里拿到长期卡位权。"
         }
       ]
     }
