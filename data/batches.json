@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-19T21:30:17.666182+00:00",
+    "generated_at": "2026-12-20T05:21:55.196242+00:00",
     "max_days": 30
   },
   "batches": [
@@ -5551,6 +5551,41 @@
           "url": "https://www.cnbeta.com.tw/articles/game/1591582.htm",
           "published_at": "2026-12-19T14:04:49+00:00",
           "summary": "<p>索尼近期在美国提交了一项专利，描述了一种渲染技术：由云端AI训练另一个AI，使其在游戏运行时为画面降噪。索尼和AMD此前的公开表态显示，这项技术与英伟达的DLSS光线重建（Ray Reconstruction）类似。</p> <a href=\"https://www.cnbeta.com.tw/articles/game/1591582.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        }
+      ]
+    },
+    {
+      "generated_at": "2026-12-20T05:21:55.196242+00:00",
+      "generated_ts": 1797744115.1962416,
+      "sources": {
+        "openai_blog": 50,
+        "the_verge": 10,
+        "techcrunch": 20,
+        "ars_technica": 20,
+        "qbitai": 10,
+        "tmtpost": 14,
+        "cnbeta": 50
+      },
+      "items": [
+        {
+          "id": "cnbeta:c9ac32ce7463",
+          "title": "Anthropic限制Claude参与大模型研究 引发部分科技界人士质疑",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.542,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1591602.htm",
+          "published_at": "2026-12-19T23:37:52+00:00",
+          "summary": "<p>据Business Insider报道，<strong>Anthropic扩大对Claude参与人工智能研究的限制后</strong>，引发科技界部分人士质疑。<strong>Hugging Face首席执行官克莱姆·德朗格（Clem Delangue）称，这是一项“非常糟糕的决定”，担忧此举会让强大的技术能力进一步集中在少数人手中。</strong></p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591602.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "tmtpost:e6d6313972e3",
+          "title": "卖算力的地平线，开始反思算力崇拜了",
+          "source": "tmtpost",
+          "source_label": "钛媒体",
+          "importance": 1.882,
+          "url": "https://www.tmtpost.com/8246814.html",
+          "published_at": "2026-12-20T03:15:42+00:00",
+          "summary": "地平线宣布调整芯片算力标注口径，在反思行业过度营销的同时，余凯正试图寻找新的评价标准。"
         }
       ]
     }
