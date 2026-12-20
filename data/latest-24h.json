@@ -1,11 +1,26 @@
 {
   "meta": {
-    "generated_at": "2026-12-20T12:40:17.552459+00:00",
-    "generated_ts": 1797770417.5524592,
+    "generated_at": "2026-12-20T21:47:41.214914+00:00",
+    "generated_ts": 1797803261.2149143,
     "window_hours": 24.0,
-    "total": 16
+    "total": 19
   },
   "items": [
+    {
+      "id": "cnbeta:1daf0b7f824f",
+      "source": "cnbeta",
+      "source_label": "cnBeta",
+      "title": "Anthropic和OpenAI即将取代英伟达 成为AI投资风向标",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1591712.htm",
+      "summary": "<p>英伟达已不再像过去那样是人工智能（AI）市场人气的风向标。该公司股价需要上涨一倍才能重返历史高点，而新近上市的Anthropic以及即将加入的OpenAI和Nscale正准备主导AI交易。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591712.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "published_at": "2026-12-20T21:14:50+00:00",
+      "published_ts": 1797801290.0,
+      "category": "domestic",
+      "lang": "zh",
+      "tier": 1,
+      "ai_score": 3.0,
+      "importance": 2.953
+    },
     {
       "id": "cnbeta:69b6526f3d81",
       "source": "cnbeta",
@@ -97,6 +112,21 @@
       "importance": 2.542
     },
     {
+      "id": "qbitai:cecf8cd4255b",
+      "source": "qbitai",
+      "source_label": "量子位",
+      "title": "乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车",
+      "url": "https://www.qbitai.com/2026/12/518072.html",
+      "summary": "俄罗斯方块专治顶级AI",
+      "published_at": "2026-12-20T12:53:41+00:00",
+      "published_ts": 1797771221.0,
+      "category": "domestic",
+      "lang": "zh",
+      "tier": 1,
+      "ai_score": 3.0,
+      "importance": 2.32
+    },
+    {
       "id": "cnbeta:abc602d92858",
       "source": "cnbeta",
       "source_label": "cnBeta",
@@ -110,6 +140,21 @@
       "tier": 1,
       "ai_score": 2.0,
       "importance": 1.969
+    },
+    {
+      "id": "cnbeta:e9298f461f43",
+      "source": "cnbeta",
+      "source_label": "cnBeta",
+      "title": "美国参议院一致通过新一轮芯片出口管制法案",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1591710.htm",
+      "summary": "<p>在英伟达首席执行官黄仁勋的丑闻使中国获取先进人工智能芯片的问题再度受到关注之际，美国参议院12月20日一致通过了新增的出口管制措施。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591710.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "published_at": "2026-12-20T21:14:08+00:00",
+      "published_ts": 1797801248.0,
+      "category": "domestic",
+      "lang": "zh",
+      "tier": 1,
+      "ai_score": 2.0,
+      "importance": 1.968
     },
     {
       "id": "the_verge:45ed00d9bb07",
@@ -142,21 +187,6 @@
       "importance": 1.882
     },
     {
-      "id": "cnbeta:f97e40526abd",
-      "source": "cnbeta",
-      "source_label": "cnBeta",
-      "title": "惠普公布2027年笔记本阵容：Nova Lake版EliteBook X三月上市 AMD版ZBook二月先行",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1591596.htm",
-      "summary": "<p>在CES 2027开幕前夕，惠普公布了面向2027年的“智能体PC”产品组合。新品包括搭载英特尔酷睿Ultra 4系列处理器的EliteBook X，以及搭载AMD锐龙AI 500系列芯片的ZBook和EliteBook X。惠普本月早些时候已宣布过这一阵容，此次进一步披露了具体规格。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591596.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
-      "published_at": "2026-12-19T18:23:57+00:00",
-      "published_ts": 1797704637.0,
-      "category": "domestic",
-      "lang": "zh",
-      "tier": 1,
-      "ai_score": 2.0,
-      "importance": 1.828
-    },
-    {
       "id": "cnbeta:c75a0f1cba8a",
       "source": "cnbeta",
       "source_label": "cnBeta",
@@ -185,6 +215,21 @@
       "tier": 1,
       "ai_score": 2.0,
       "importance": 1.757
+    },
+    {
+      "id": "cnbeta:f978b029357d",
+      "source": "cnbeta",
+      "source_label": "cnBeta",
+      "title": "英伟达发布开源演示 《巫师4》森林技术可实时路径追踪6000万株动态植物",
+      "url": "https://www.cnbeta.com.tw/articles/science/1591704.htm",
+      "summary": "<p>英伟达近日发布了一个开源技术演示。该演示以路径追踪方式实时渲染一片面积25平方公里的森林，森林中有超过6000万株植物，每一株都会在风中独立摆动。演示展示的是英伟达的RTX Mega Geometry技术。这是一套光线追踪技术，用来处理密集的动态场景，否则这类场景会耗尽GPU的显存和算力。CD Projekt Red将把同一套植被技术用于《巫师4》，开发者现在可以下载代码，亲自测试。</p> <a href=\"https://www.cnbeta.com.tw/articles/science/1591704.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "published_at": "2026-12-20T17:10:07+00:00",
+      "published_ts": 1797786607.0,
+      "category": "domestic",
+      "lang": "zh",
+      "tier": 1,
+      "ai_score": 2.0,
+      "importance": 1.75
     },
     {
       "id": "cnbeta:48f326281295",
@@ -232,19 +277,19 @@
       "importance": 1.688
     },
     {
-      "id": "cnbeta:dfb3027ae18e",
+      "id": "cnbeta:13b7296c113c",
       "source": "cnbeta",
       "source_label": "cnBeta",
-      "title": "索尼新专利曝光：PS6或借云端AI训练主机端降噪模型 对标英伟达DLSS光线重建",
-      "url": "https://www.cnbeta.com.tw/articles/game/1591582.htm",
-      "summary": "<p>索尼近期在美国提交了一项专利，描述了一种渲染技术：由云端AI训练另一个AI，使其在游戏运行时为画面降噪。索尼和AMD此前的公开表态显示，这项技术与英伟达的DLSS光线重建（Ray Reconstruction）类似。</p> <a href=\"https://www.cnbeta.com.tw/articles/game/1591582.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
-      "published_at": "2026-12-19T14:04:49+00:00",
-      "published_ts": 1797689089.0,
+      "title": "烧几万美元Token就能写出鸿蒙系统？魅族前高管李楠放话后“改口”",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1591688.htm",
+      "summary": "<p>日前，魅族前高管李楠发表了自己对于鸿蒙操作系统及AI编程的一系列言论，引发网友热议。12月18日，李楠声称，鸿蒙系统估计今天烧几万美金的Token就能写出来，模型已经吞噬了软件。在他看来，鸿蒙过去的研发投入更多是前几年技术人员的福利，“鸿蒙的价值在于让华为的手机还能卖。”</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591688.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "published_at": "2026-12-20T13:33:35+00:00",
+      "published_ts": 1797773615.0,
       "category": "domestic",
       "lang": "zh",
       "tier": 1,
       "ai_score": 2.0,
-      "importance": 1.614
+      "importance": 1.577
     }
   ]
 }
