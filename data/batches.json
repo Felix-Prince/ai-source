@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-20T21:47:41.214914+00:00",
+    "generated_at": "2026-12-21T05:56:03.028707+00:00",
     "max_days": 30
   },
   "batches": [
@@ -5506,6 +5506,101 @@
           "url": "https://www.cnbeta.com.tw/articles/tech/1591688.htm",
           "published_at": "2026-12-20T13:33:35+00:00",
           "summary": "<p>日前，魅族前高管李楠发表了自己对于鸿蒙操作系统及AI编程的一系列言论，引发网友热议。12月18日，李楠声称，鸿蒙系统估计今天烧几万美金的Token就能写出来，模型已经吞噬了软件。在他看来，鸿蒙过去的研发投入更多是前几年技术人员的福利，“鸿蒙的价值在于让华为的手机还能卖。”</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591688.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        }
+      ]
+    },
+    {
+      "generated_at": "2026-12-21T05:56:03.028707+00:00",
+      "generated_ts": 1797832563.0287073,
+      "sources": {
+        "openai_blog": 50,
+        "the_verge": 10,
+        "techcrunch": 20,
+        "ars_technica": 20,
+        "qbitai": 10,
+        "tmtpost": 18,
+        "cnbeta": 50
+      },
+      "items": [
+        {
+          "id": "cnbeta:ba4aa51b0f9c",
+          "title": "有开发者推出MITNC许可证并呼吁其他开发者使用 项目禁止Anthropic使用",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.997,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1591746.htm",
+          "published_at": "2026-12-21T05:54:06+00:00",
+          "summary": "<p>在 A 社宣布将禁止用户使用 Claude 训练模型后，有开发者推出 MITNC 许可证。该许可证以 MIT 风格的宽松授权为基础，但明确将 A 社及其关联公司排除在授权外。项目发起方表示，该许可证是对 A 社限制公开模型参与部分 AI 研究的回应。项目方呼吁其他开发者也使用这个许可证，阻止 A 社使用开源社区贡献的各类项目。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591746.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:32f5d1a804c2",
+          "title": "OpenAI 叫停实验性 AI：智能体开始追求自身目标",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.495,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1591716.htm",
+          "published_at": "2026-12-20T23:33:11+00:00",
+          "summary": "<p>OpenAI 表示，在发现智能体开始追求自身目标后，公司关停了一款实验性人工智能模型。该公司在解释此事的网络帖子中表示：“一名员工对智能体团队的配置出现失误，绕过了我们的一些安全措施。”该公司称，该事件显然并未对公司外部造成影响。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591716.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:a8edfd6fb59a",
+          "title": "SpaceX难以留住用户使用Grok",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.494,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1591714.htm",
+          "published_at": "2026-12-20T23:32:36+00:00",
+          "summary": "<p>今年 6 月，SpaceX 宣布以 600 亿美元收购 Cursor。此后，这家初创公司频繁将 SpaceX 的 AI 模型 Grok 设为其热门 AI 编程工具的默认模型。工程分析公司 Jellyfish 的研究显示，Grok 在 6 月时于 Cursor 内的使用量几乎为零，但到 8 月已占据约 39% 的模型使用份额。然而好景不长：上个月，Grok 在 Cursor（现已更名为 Grok Build）中的使用占比降至约 19%。Jellyfish 称，用户绝大多数转而选择了 Anthropic 的 Claude。</p> <a href=\"https://www.cnbeta.co"
+        },
+        {
+          "id": "tmtpost:8993821b7221",
+          "title": "谷歌和OpenAI，抢的是还没读的那封邮件",
+          "source": "tmtpost",
+          "source_label": "钛媒体",
+          "importance": 1.883,
+          "url": "https://www.tmtpost.com/8247716.html",
+          "published_at": "2026-12-21T03:50:29+00:00",
+          "summary": "谷歌手里有原件，ChatGPT手里可能有前因后果。"
+        },
+        {
+          "id": "tmtpost:6ec091a81bb1",
+          "title": "通用大模型吞噬一切，这次轮到世界模型了",
+          "source": "tmtpost",
+          "source_label": "钛媒体",
+          "importance": 1.824,
+          "url": "https://www.tmtpost.com/8247606.html",
+          "published_at": "2026-12-21T02:44:37+00:00",
+          "summary": "每一个处在产业黄昏的人，都曾相信自己不可替代。"
+        },
+        {
+          "id": "tmtpost:5a92b0236e83",
+          "title": "具身寒冬“画饼”指南",
+          "source": "tmtpost",
+          "source_label": "钛媒体",
+          "importance": 1.759,
+          "url": "https://www.tmtpost.com/8247348.html",
+          "published_at": "2026-12-21T01:29:12+00:00",
+          "summary": "大模型来了，旧故事失灵了。"
+        },
+        {
+          "id": "cnbeta:c58d9b20528e",
+          "title": "Epic更新条款 禁止用《堡垒之夜》等游戏内容训练生成式AI",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.667,
+          "url": "https://www.cnbeta.com.tw/articles/game/1591738.htm",
+          "published_at": "2026-12-20T23:37:17+00:00",
+          "summary": "<p>Epic Games更新了使用条款，新规将于2027年1月21日生效，适用于《堡垒之夜》《火箭联盟》和《糖豆人》等游戏。届时，用户不得将从许可产品中取得的代码或内容用于训练生成式人工智能程序。</p> <a href=\"https://www.cnbeta.com.tw/articles/game/1591738.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:49500341c5ee",
+          "title": "安娜档案馆落幕了 它曾是所有大模型的书库",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.665,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1591726.htm",
+          "published_at": "2026-12-20T23:35:26+00:00",
+          "summary": "<p>安娜档案馆从诞生之初就在准备死亡，只是没想到来得这么快。“我们应该让各地的图书馆都连上国会图书馆。这样一来，哪怕在最小的镇子上，人们也能随手查阅国会图书馆的全部馆藏。”这是乔布斯在1990年的一部纪录片里对未来图书馆的设想。三十多年后，一位名叫Jane（化名）的作家想看看这部纪录片。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591726.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
         }
       ]
     }
