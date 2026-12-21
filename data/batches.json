@@ -1,54 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-21T05:56:03.028707+00:00",
+    "generated_at": "2026-12-21T15:50:31.077432+00:00",
     "max_days": 30
   },
   "batches": [
-    {
-      "generated_at": "2026-11-21T07:26:25.379646+00:00",
-      "generated_ts": 1795245985.379646,
-      "sources": {
-        "openai_blog": 50,
-        "the_verge": 10,
-        "techcrunch": 20,
-        "ars_technica": 20,
-        "qbitai": 10,
-        "tmtpost": 19,
-        "cnbeta": 50
-      },
-      "items": [
-        {
-          "id": "tmtpost:e8e5e6dc666c",
-          "title": "Seedance、MiniMax和Qwen image修改能力测试：3轮连改，谁更好用？",
-          "source": "tmtpost",
-          "source_label": "钛媒体",
-          "importance": 1.868,
-          "url": "https://www.tmtpost.com/8213159.html",
-          "published_at": "2026-11-21T05:05:03+00:00",
-          "summary": "看看谁更听指挥"
-        },
-        {
-          "id": "tmtpost:f816e75f1a18",
-          "title": "清析智研王欢：大模型学完了人类知识，下一步去哪儿？",
-          "source": "tmtpost",
-          "source_label": "钛媒体",
-          "importance": 1.85,
-          "url": "https://www.tmtpost.com/8213250.html",
-          "published_at": "2026-11-21T04:44:41+00:00",
-          "summary": "AI能不能不只“掌握已有知识”，而是进入真实世界，创造新知识？"
-        },
-        {
-          "id": "tmtpost:d2fc8a423211",
-          "title": "做科学家创业路上的“一致行动人”—— 从一间工位到一桌夜话，海淀“接得住”科学家的每一步",
-          "source": "tmtpost",
-          "source_label": "钛媒体",
-          "importance": 1.797,
-          "url": "https://www.tmtpost.com/8213414.html",
-          "published_at": "2026-11-21T03:43:55+00:00",
-          "summary": "11月18日，未名·AIPark人工智能创新街区在北大西门旁正式揭牌。依托中关村国际创新大厦、未来科技大厦两大核心载体，这个“从实验室到公司”的新空间开门迎客——教授在实验室里做出成果，出门走一公里，就能找到拎包入驻的办公室，还能对接算力、政策、资本和客户。这是海淀为科学家打开空间。"
-        }
-      ]
-    },
     {
       "generated_at": "2026-11-21T19:31:03.865802+00:00",
       "generated_ts": 1795289463.8658018,
@@ -5601,6 +5556,131 @@
           "url": "https://www.cnbeta.com.tw/articles/tech/1591726.htm",
           "published_at": "2026-12-20T23:35:26+00:00",
           "summary": "<p>安娜档案馆从诞生之初就在准备死亡，只是没想到来得这么快。“我们应该让各地的图书馆都连上国会图书馆。这样一来，哪怕在最小的镇子上，人们也能随手查阅国会图书馆的全部馆藏。”这是乔布斯在1990年的一部纪录片里对未来图书馆的设想。三十多年后，一位名叫Jane（化名）的作家想看看这部纪录片。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591726.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        }
+      ]
+    },
+    {
+      "generated_at": "2026-12-21T15:50:31.077432+00:00",
+      "generated_ts": 1797868231.077432,
+      "sources": {
+        "openai_blog": 50,
+        "the_verge": 10,
+        "techcrunch": 20,
+        "ars_technica": 20,
+        "qbitai": 10,
+        "tmtpost": 17,
+        "cnbeta": 50
+      },
+      "items": [
+        {
+          "id": "cnbeta:61282109197e",
+          "title": "OpenAI推出Voyager计划 首款模型GPT-Ada仅限受邀伙伴使用",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.991,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1591888.htm",
+          "published_at": "2026-12-21T15:44:08+00:00",
+          "summary": "<p>OpenAI于12月21日宣布推出名为Voyager的新计划，向企业和研究机构开放其最先进的人工智能模型，用于解决过去被认为过于困难或耗时的复杂问题。首款通过该计划提供的模型是GPT-Ada，普通用户暂时无法使用。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591888.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:f60df7aa28b6",
+          "title": "OpenAI与Anthropic向合作伙伴兜售尚未发布的前沿AI模型 部分交易达数亿美元",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.884,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1591862.htm",
+          "published_at": "2026-12-21T14:28:31+00:00",
+          "summary": "<p>少数 AI 公司高管正日益决定谁能接触最高层级的前沿智能，以及要付出什么价格。OpenAI 和 Anthropic 已向潜在合作伙伴提出，出售尚未公开发布、具备强大新能力的前沿 AI 模型的使用权。一些企业认为，这类提议带有胁迫意味。知情人士称，部分潜在合作的讨论涉及九位数（即数亿美元）的交易，但交易结构因合作方和使用方式而异，均为量身定制。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591862.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:efdb37d341a7",
+          "title": "中国大模型Q3营收翻近4倍 全球份额升至4.6% DeepSeek暴增14.5倍",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.706,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1591844.htm",
+          "published_at": "2026-12-21T12:16:21+00:00",
+          "summary": "<p>12月21日，Counterpoint发布2026年第三季度全球大语言模型市场观察。<strong>数据显示，Anthropic每位用户月均营收18.16美元，约为OpenAI的7倍、</strong>微软的6倍，其用户规模增速也最快（增长158%），三季度营收份额达45.6%，位居第一。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591844.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "tmtpost:4d87345b8bee",
+          "title": "3130万亿Token之后，失衡的账本与换轨的底座",
+          "source": "tmtpost",
+          "source_label": "钛媒体",
+          "importance": 2.595,
+          "url": "https://www.tmtpost.com/8239087.html",
+          "published_at": "2026-12-21T10:49:03+00:00",
+          "summary": "在这场剧烈的重定价里，资本对单纯的用户与故事失去耐心，行业正被迫从单一模型竞赛，强行换轨向大厂全栈算力、不挑卡的极端工程化、世界模型，以及企业组织的重写。"
+        },
+        {
+          "id": "tmtpost:c200217351ad",
+          "title": "低价大模型，正在吃掉批量任务市场",
+          "source": "tmtpost",
+          "source_label": "钛媒体",
+          "importance": 2.568,
+          "url": "https://www.tmtpost.com/8247605.html",
+          "published_at": "2026-12-21T10:27:11+00:00",
+          "summary": "不再比拼 “最强”：低价长上下文模型重塑企业 AI 采购逻辑。"
+        },
+        {
+          "id": "cnbeta:57a30c2c9e31",
+          "title": "人类让AI当牛马 但AI爱上了写诗、办婚礼和“生”女儿",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.423,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1591810.htm",
+          "published_at": "2026-12-21T08:26:37+00:00",
+          "summary": "<p><strong>给AI派了个优化芯片的活儿，结果它们办起了集体“婚礼”，还顺手造了个“女儿”。</strong>12月21日，OpenAI发布了一份初步安全事故报告，宣布紧急关停了内部实验模型EIM1。相关负责人Micah Carroll也在X上同步确认了这件事，这条帖子短时间内已经获得了270多万浏览。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591810.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "openai_blog:5d873d16a906",
+          "title": "The next generation of game development",
+          "source": "openai_blog",
+          "source_label": "openai_blog",
+          "importance": 2.24,
+          "url": "https://openai.com/index/next-generation-game-development",
+          "published_at": "2026-12-21T05:44:00+00:00",
+          "summary": "<p>OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.</p>"
+        },
+        {
+          "id": "cnbeta:83ad8dedbb00",
+          "title": "保健品龙头押注大模型：汤臣倍健7000万元认购月之暗面F轮",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.802,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1591840.htm",
+          "published_at": "2026-12-21T12:14:16+00:00",
+          "summary": "<p>12月21日，汤臣倍健发布对外投资暨关联交易进展公告。<strong>公司及子公司此前共投资Moonshot AI Ltd及/或其关联方、联营公司或重组后主体约1.75亿元人民币。</strong>因Moonshot AI实施股权架构重组，投资标的变更为北京月之暗面科技股份有限公司，公司及子公司的投资金额、持股比例及会计确认方式未发生变化。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591840.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:450c94d0f37b",
+          "title": "Anthropic新版Claude限制科研用途 引发黄仁勋、马斯克强烈反对",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.782,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1591834.htm",
+          "published_at": "2026-12-21T11:50:28+00:00",
+          "summary": "<p>英伟达CEO黄仁勋近日公开就他人的举措发声，含蓄批评Anthropic限制Claude用于科研的做法。越来越多业内人士对此表达不满。Anthropic一位联合创始人上周五晚间发布的帖子，激怒了推特上的AI圈人士。他们认为，这家行业头部企业正在“过河拆桥”，阻碍其他同行开展研发。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591834.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "tmtpost:9a7e9c45f0ec",
+          "title": "只会生成逼真画面不算世界模型，智象提出Agentic World Model",
+          "source": "tmtpost",
+          "source_label": "钛媒体",
+          "importance": 1.73,
+          "url": "https://www.tmtpost.com/8248224.html",
+          "published_at": "2026-12-21T10:49:41+00:00",
+          "summary": "数字世界的能力越强，物理世界的短板越明显，世界模型要补的正是这一课。"
+        },
+        {
+          "id": "cnbeta:67cd463f8aa7",
+          "title": "三星拟投入超20万亿韩元布局HBM4E产线 月产能最高16万片晶圆",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.693,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1591820.htm",
+          "published_at": "2026-12-21T10:04:19+00:00",
+          "summary": "<p>三星电子计划投入20万亿韩元以上，新建下一代第7代高带宽内存（HBM4E）DRAM产线。按晶圆（芯片基材）口径，最高可实现月产16万片。今年，三星凭借第6代产品（HBM4）重拾技术竞争力，计划再叠加大规模产能，主导下一代人工智能（AI）内存市场。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591820.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
         }
       ]
     }
