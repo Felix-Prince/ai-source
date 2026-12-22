@@ -1,8 +1,8 @@
 {
   "openai_blog": {
     "status": "ok",
-    "last_run_at": "2026-12-22T14:23:45.159889+00:00",
-    "last_run_ts": 1797949425.1598895,
+    "last_run_at": "2026-12-22T23:20:56.434454+00:00",
+    "last_run_ts": 1797981656.4344537,
     "url": "https://openai.com/news/rss.xml",
     "error": null,
     "fail_count": 0,
@@ -10,8 +10,8 @@
   },
   "the_verge": {
     "status": "ok",
-    "last_run_at": "2026-12-22T14:23:45.273149+00:00",
-    "last_run_ts": 1797949425.2731495,
+    "last_run_at": "2026-12-22T23:20:56.552582+00:00",
+    "last_run_ts": 1797981656.5525815,
     "url": "https://www.theverge.com/rss/index.xml",
     "error": null,
     "fail_count": 0,
@@ -19,8 +19,8 @@
   },
   "techcrunch": {
     "status": "ok",
-    "last_run_at": "2026-12-22T14:23:45.352894+00:00",
-    "last_run_ts": 1797949425.352894,
+    "last_run_at": "2026-12-22T23:20:56.626761+00:00",
+    "last_run_ts": 1797981656.6267612,
     "url": "https://techcrunch.com/feed/",
     "error": null,
     "fail_count": 0,
@@ -28,8 +28,8 @@
   },
   "ars_technica": {
     "status": "ok",
-    "last_run_at": "2026-12-22T14:23:45.469563+00:00",
-    "last_run_ts": 1797949425.4695635,
+    "last_run_at": "2026-12-22T23:20:56.720807+00:00",
+    "last_run_ts": 1797981656.7208073,
     "url": "https://feeds.arstechnica.com/arstechnica/index",
     "error": null,
     "fail_count": 0,
@@ -37,16 +37,16 @@
   },
   "kr36": {
     "status": "failed",
-    "last_run_at": "2026-12-22T14:23:47.440915+00:00",
-    "last_run_ts": 1797949427.4409146,
+    "last_run_at": "2026-12-22T23:20:57.763918+00:00",
+    "last_run_ts": 1797981657.763918,
     "url": "https://36kr.com/feed",
     "error": "parse https://36kr.com/feed: <unknown>:11:168: not well-formed (invalid token)",
     "fail_count": 1
   },
   "qbitai": {
     "status": "ok",
-    "last_run_at": "2026-12-22T14:23:49.308995+00:00",
-    "last_run_ts": 1797949429.3089945,
+    "last_run_at": "2026-12-22T23:20:59.278539+00:00",
+    "last_run_ts": 1797981659.2785387,
     "url": "https://www.qbitai.com/feed",
     "error": null,
     "fail_count": 0,
@@ -54,8 +54,8 @@
   },
   "tmtpost": {
     "status": "ok",
-    "last_run_at": "2026-12-22T14:23:51.729512+00:00",
-    "last_run_ts": 1797949431.729512,
+    "last_run_at": "2026-12-22T23:21:02.058732+00:00",
+    "last_run_ts": 1797981662.0587316,
     "url": "https://www.tmtpost.com/feed",
     "error": null,
     "fail_count": 0,
@@ -63,8 +63,8 @@
   },
   "cnbeta": {
     "status": "ok",
-    "last_run_at": "2026-12-22T14:23:54.031096+00:00",
-    "last_run_ts": 1797949434.0310957,
+    "last_run_at": "2026-12-22T23:21:04.655977+00:00",
+    "last_run_ts": 1797981664.6559768,
     "url": "https://rss.cnbeta.com.tw/",
     "error": null,
     "fail_count": 0,
@@ -72,8 +72,8 @@
   },
   "venturebeat": {
     "status": "failed",
-    "last_run_at": "2026-12-22T14:24:00.452663+00:00",
-    "last_run_ts": 1797949440.452663,
+    "last_run_at": "2026-12-22T23:21:10.938469+00:00",
+    "last_run_ts": 1797981670.9384687,
     "url": "https://venturebeat.com/feed/",
     "error": "GET https://venturebeat.com/feed/ failed after 3 tries: HTTP 429",
     "fail_count": 1

@@ -1,104 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-22T14:23:44.631453+00:00",
+    "generated_at": "2026-12-22T23:20:55.938727+00:00",
     "max_days": 30
   },
   "batches": [
-    {
-      "generated_at": "2026-11-22T19:51:27.914803+00:00",
-      "generated_ts": 1795377087.9148033,
-      "sources": {
-        "openai_blog": 50,
-        "the_verge": 10,
-        "techcrunch": 20,
-        "ars_technica": 20,
-        "qbitai": 10,
-        "tmtpost": 18,
-        "cnbeta": 50
-      },
-      "items": [
-        {
-          "id": "cnbeta:615e95433c1d",
-          "title": "微软实现多台Windows PC通过USB4或Thunderbolt连接协同工作",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 2.772,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1587498.htm",
-          "published_at": "2026-11-22T17:07:11+00:00",
-          "summary": "<p>微软推出面向 Windows 11 的 RDMA over USB4 技术，让多台普通 PC 通过 USB4 或 Thunderbolt 连接协同工作，共享内存与 GPU 算力，从而运行原本超出单机内存容量的超大规模 AI 模型。该技术有望降低本地 AI 推理的硬件门槛，让开发者利用现有电脑组建分布式计算系统。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1587498.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:7dc85bb0414f",
-          "title": "Claude宣称攻克黎曼猜想数小时后 斯坦福数学家公布纯人类证明",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 2.116,
-          "url": "https://www.cnbeta.com.tw/articles/science/1587454.htm",
-          "published_at": "2026-11-22T07:46:23+00:00",
-          "summary": "<p>据科技媒体The Decoder报道，围绕数学界最著名的未解难题之一——黎曼猜想，一场人工智能与人类数学家的“证明竞赛”正在上演。Anthropic数学家莱文特·阿尔佩格（Levent Alpöge）宣布，<strong>他与Claude合作找到了广义黎曼猜想的证明</strong>。仅数小时后，<strong>斯坦福大学研究人员也公开了一份完全由人类独立完成的竞争性证明草稿</strong>。 不过，两项成果目前均有待数学界进一步验证。</p> <a href=\"https://www.cnbeta.com.tw/articles/science/1587454.htm\" target"
-        },
-        {
-          "id": "cnbeta:1456bb1b2d0f",
-          "title": "AI辅助证明黎曼猜想震动数学界 丘成桐：一个伟大的贡献",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 2.106,
-          "url": "https://www.cnbeta.com.tw/articles/science/1587450.htm",
-          "published_at": "2026-11-22T07:36:43+00:00",
-          "summary": "<p>近日，数学界迎来一项可能具有历史意义的重大突破，困扰人类167年的世界级数学难题——黎曼猜想，有望在人工智能的辅助下被攻克。11月20日，AI公司Anthropic的数学家莱文特·阿尔珀格在个人网站发布声明，<strong>称自己在AI大模型Claude的协助下，找到了黎曼猜想及其推广形式——广义黎曼猜想的证明方法。</strong></p> <a href=\"https://www.cnbeta.com.tw/articles/science/1587450.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:0c935b001b0a",
-          "title": "英特尔最入门级Arc G3掌机芯片或命名为“Arc G3 Play”",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.925,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1587504.htm",
-          "published_at": "2026-11-22T18:32:35+00:00",
-          "summary": "<p>英特尔正在研发一款面向平价游戏掌机的全新Arc G3系列芯片，其名称可能为“Arc G3 Play”。这款芯片预计将定位在现有Arc G3和Arc G3 Extreme之下，仅配备4个Xe3 GPU核心，目标是为成本更低的掌机产品提供支持。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1587504.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:2f8f4453e619",
-          "title": "Google AI搜索变现受阻 苹果服务业务收入增长也随之放缓",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.864,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1587500.htm",
-          "published_at": "2026-11-22T17:24:45+00:00",
-          "summary": "<p><strong>苹果与Google之间长期存在的Safari默认搜索引擎合作协议，正因人工智能搜索的兴起而面临新的压力。</strong>据《The Information》报道，随着用户越来越多地使用AI方式搜索，而Google尚未找到有效将AI搜索流量转化为广告收入的方法，苹果服务业务的增长也随之降温。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1587500.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "tmtpost:6f68fb6fe3fa",
-          "title": "拆解大厂财报：谁最舍得为AI花钱？",
-          "source": "tmtpost",
-          "source_label": "钛媒体",
-          "importance": 1.553,
-          "url": "https://www.tmtpost.com/8212870.html",
-          "published_at": "2026-11-22T11:05:18+00:00",
-          "summary": "四家大厂的业务线里，算力、模型服务和AI工具已经形成可以辨认的收入模式。"
-        },
-        {
-          "id": "cnbeta:80aa9be3a13f",
-          "title": "黎曼猜想同日迎来两份证明：一份出自AI协作，一份完全由人类完成",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.466,
-          "url": "https://www.cnbeta.com.tw/articles/science/1587468.htm",
-          "published_at": "2026-11-22T09:06:47+00:00",
-          "summary": "<p>11月22日，科技趋势通讯《Exponential View》作者Azeem Azhar在最新一期文章中关注了数学界的一场特殊竞赛：Anthropic数学家与Claude合作提出的黎曼猜想证明，以及另一位数学家独立完成、未使用AI的证明，几乎同时进入公众视野。<strong>两份证明目前均未获得数学界最终确认</strong>。</p> <a href=\"https://www.cnbeta.com.tw/articles/science/1587468.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:2c985b916db1",
-          "title": "AI证明黎曼猜想？2026年菲尔兹奖得主邓煜：在可读版本出现以前不评论",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.401,
-          "url": "https://www.cnbeta.com.tw/articles/science/1587432.htm",
-          "published_at": "2026-11-22T07:31:21+00:00",
-          "summary": "<p>当地时间11月20日，Anthropic数学家莱文特·阿尔珀格在个人网站发布声明，称自己借助Claude找到了广义黎曼猜想的证明。已经困扰人类167年的黎曼猜想，2000年被列入七大千禧年难题。随阿尔珀格声明公开的是一份4页说明和14个压缩包，后者是约1700万行用Lean编写的形式化代码，声明没有附可供数学界通读的论文正文。</p> <a href=\"https://www.cnbeta.com.tw/articles/science/1587432.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        }
-      ]
-    },
     {
       "generated_at": "2026-11-23T07:54:32.966502+00:00",
       "generated_ts": 1795420472.9665022,
@@ -5911,6 +5816,71 @@
           "url": "https://www.cnbeta.com.tw/articles/tech/1591998.htm",
           "published_at": "2026-12-22T06:38:50+00:00",
           "summary": "<p>据内部评估，Anthropic预计<strong>最快明年夏天</strong>就会出现具备实质水平的递归自我改进（RSI）——也就是无需人类干预、能够自主搭建并迭代升级的AI系统。多名知情人士透露，这家总部位于旧金山的公司内部预期，所谓递归自我改进技术，在明年年中就有能力产出可以<strong>完成最高经济价值工作的模型</strong>。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591998.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        }
+      ]
+    },
+    {
+      "generated_at": "2026-12-22T23:20:55.938727+00:00",
+      "generated_ts": 1797981655.938727,
+      "sources": {
+        "openai_blog": 50,
+        "the_verge": 10,
+        "techcrunch": 20,
+        "ars_technica": 20,
+        "qbitai": 10,
+        "tmtpost": 18,
+        "cnbeta": 50
+      },
+      "items": [
+        {
+          "id": "openai_blog:5e32ba9dcf18",
+          "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+          "source": "openai_blog",
+          "source_label": "openai_blog",
+          "importance": 2.646,
+          "url": "https://openai.com/index/chatgpt-financial-services-updates",
+          "published_at": "2026-12-22T19:00:00+00:00",
+          "summary": "<p>Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.</p>"
+        },
+        {
+          "id": "openai_blog:833ea805fb8d",
+          "title": "An update on OpenAI’s approach to safety cases",
+          "source": "openai_blog",
+          "source_label": "openai_blog",
+          "importance": 2.162,
+          "url": "https://openai.com/index/openai-safety-cases-update",
+          "published_at": "2026-12-22T12:00:00+00:00",
+          "summary": "<p>OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.</p>"
+        },
+        {
+          "id": "cnbeta:d77e1c77b971",
+          "title": "5美元树莓派助力改装玩家解锁英伟达GPU隐藏核心 核心数翻倍但性能未翻倍",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.81,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1592118.htm",
+          "published_at": "2026-12-22T19:53:48+00:00",
+          "summary": "<p>芯片厂商常常把同一种硅片以不同价格出售，低价型号会把部分组件屏蔽。这些组件本应保持关闭，但一名GPU维修技师成功重新激活了英伟达A30X数据中心加速卡中的大量被屏蔽单元，使这张卡的核心数量几乎翻了一倍。他用的工具是一块售价仅5美元的树莓派Pico 2，并直接用胶带固定在电路板上。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1592118.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "the_verge:683271f93ed2",
+          "title": "Mathematicians challenge OpenAI to show its receipts",
+          "source": "the_verge",
+          "source_label": "The Verge",
+          "importance": 1.801,
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+          "published_at": "2026-12-22T19:43:10+00:00",
+          "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their d"
+        },
+        {
+          "id": "cnbeta:5c6c2494b0f8",
+          "title": "美国国会芯片出口管制法案过关 黄仁勋丑闻成关键推手 谁是赢家谁是输家",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.608,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1592104.htm",
+          "published_at": "2026-12-22T15:47:36+00:00",
+          "summary": "<p>国会因英伟达首席执行官黄仁勋的丑闻，率先讨回了一笔“代价”。周一，国会通过了一揽子芯片出口管制法案。该法案直接源于黄仁勋与一名涉嫌为中国情报机构效力的女子的婚外情，以及人工智能芯片被走私至中国的一系列事件。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1592104.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
         }
       ]
     }
