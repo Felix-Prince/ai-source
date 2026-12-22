@@ -1,124 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-21T15:50:31.077432+00:00",
+    "generated_at": "2026-12-22T00:50:34.833378+00:00",
     "max_days": 30
   },
   "batches": [
-    {
-      "generated_at": "2026-11-21T19:31:03.865802+00:00",
-      "generated_ts": 1795289463.8658018,
-      "sources": {
-        "openai_blog": 50,
-        "the_verge": 10,
-        "techcrunch": 20,
-        "ars_technica": 20,
-        "qbitai": 10,
-        "tmtpost": 19,
-        "cnbeta": 50
-      },
-      "items": [
-        {
-          "id": "cnbeta:20d0dac52d6b",
-          "title": "英特尔前CEO帕特·基辛格：摩尔定律尚未终结 AI需要1万倍效率跃升",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 2.37,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1587398.htm",
-          "published_at": "2026-11-21T11:21:09+00:00",
-          "summary": "<p>前英特尔首席执行官帕特·基辛格近日表示，半导体行业不能仅依靠渐进式芯片改进来满足人工智能的算力需求。他认为，AI计算效率需要实现约1万倍的跨越式提升，而摩尔定律并未走到尽头，而是需要通过更根本性的技术突破被“唤醒”。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1587398.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "tmtpost:d2041304e7fc",
-          "title": "【数智周报】 Anthropic敲响纳斯达克开市钟，创史上最大规模IPO纪录；美国限制远程获取AI算力，海外数据中心出租算力须许可；DeepSeek第二轮融资落地",
-          "source": "tmtpost",
-          "source_label": "钛媒体",
-          "importance": 2.368,
-          "url": "https://www.tmtpost.com/8213535.html",
-          "published_at": "2026-11-21T11:19:38+00:00",
-          "summary": "（11 月 16 日-21 日）英伟达史上首次单季营收突破1000亿美元，净利润同比翻倍；阿里巴巴：2027财年第二季度营收2715.2亿元，同比增长10%，AI相关产品收入超179亿元，连续13个季度实现三位数增长；腾讯：WorkBuddy近七天年化收入超5亿美元，三季度收入是第二季度的5倍以上；豆包工作日活突破800万，企业客户ARR突破20亿元..."
-        },
-        {
-          "id": "cnbeta:73bfa61a32e6",
-          "title": "AI造芯真能成 一年的活5个月干完：AMD已经拿去送厂流片",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 2.28,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1587388.htm",
-          "published_at": "2026-11-21T10:00:48+00:00",
-          "summary": "<p>OpenAI在11月18日发布了最新的技术报告，里面披露了一个相当有意思的进展：他们的大模型已经深度参与到AMD的芯片设计流程中，在这家芯片厂旗舰GPU的电路设计上拿到了最高14%的PPA提升。<strong>而且部分AI生成的优化，已经进了近期送厂制造的芯片设计。按照OpenAI的说法，这次合作相当于把大约一年的工程优化工作压缩到了不到5个月。</strong></p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1587388.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:c77d88f58005",
-          "title": "三星的内存产能至2029年已几乎全部预订一空 客户正寻求直至2031年的供货协议",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.857,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1587414.htm",
-          "published_at": "2026-11-21T16:56:44+00:00",
-          "summary": "<p>三星存储芯片产能据报道已几乎被预订至2029年，部分客户甚至希望签署延伸至2031年的长期供货协议，以在人工智能基础设施需求持续高涨的背景下锁定未来五年的存储供应。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1587414.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:a19ec2e7dc75",
-          "title": "Google Gemini推出AI生成GIF功能 部分国家免费用户也可使用",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.849,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1587410.htm",
-          "published_at": "2026-11-21T16:47:30+00:00",
-          "summary": "<p>Google宣布，其人工智能助手Gemini现已支持用户生成自定义动画GIF。用户只需输入简单的文字提示，或上传照片、视频作为参考，即可创建专属动态图像，无需再在Giphy或Tenor等既有GIF库中反复搜索合适的表情或反应图。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1587410.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:8fdaf17d79ae",
-          "title": "Anthropic创纪录IPO撞上华尔街科技股自2020年以来最糟糕的一周",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.807,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1587400.htm",
-          "published_at": "2026-11-21T16:00:30+00:00",
-          "summary": "<p>初创企业投资人本·纳拉辛对Anthropic的重磅IPO兴奋不已，他计划本月晚些时候在硅谷的家中举办派对。届时将供应清酒、伏特加和库克香槟。每位出席者将获得两罐鱼子酱。“这是对风险投资史上发生过的最实质性、最重要、最令人难以置信的精彩事件的庆祝，”Tenacity Venture Capital创始合伙人纳拉辛在接受采访时说，并补充说他甚至没有投资这家公司。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1587400.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "the_verge:edeea31619be",
-          "title": "Can Anthropic afford to put safety first?",
-          "source": "the_verge",
-          "source_label": "The Verge",
-          "importance": 1.755,
-          "url": "https://www.theverge.com/podcast/1038701/anthropic-ipo-ai-safety-openai-nvidia-structure",
-          "published_at": "2026-11-21T15:00:00+00:00",
-          "summary": "Today, I’m talking with Hayden Field, The Verge’s senior AI reporter, about the Anthropic IPO for the third and final episode in our series about AI in real life. The AI lab behind Claude went public on the Nasdaq last Thursday. The numbers are gigantic, but not really that important for this conver"
-        },
-        {
-          "id": "qbitai:36dfbb28b06a",
-          "title": "GPT-6.2 Astra再次暴击具身模型：16项任务成功率较GPT-6 Astra翻倍",
-          "source": "qbitai",
-          "source_label": "量子位",
-          "importance": 1.377,
-          "url": "https://www.qbitai.com/2026/11/511779.html",
-          "published_at": "2026-11-21T06:35:59+00:00",
-          "summary": "还实现可变形物体操控全球首通"
-        },
-        {
-          "id": "qbitai:f35bfb585b72",
-          "title": "刚刚，DeepSeek V1作者创业项目曝光：开源Agent",
-          "source": "qbitai",
-          "source_label": "量子位",
-          "importance": 1.375,
-          "url": "https://www.qbitai.com/2026/11/511570.html",
-          "published_at": "2026-11-21T06:32:31+00:00",
-          "summary": "专为本地部署而生"
-        },
-        {
-          "id": "qbitai:bd7171b984c9",
-          "title": "姚顺雨和混元团队上Reddit答网友，Hy小模型已进路线图",
-          "source": "qbitai",
-          "source_label": "量子位",
-          "importance": 1.374,
-          "url": "https://www.qbitai.com/2026/11/511757.html",
-          "published_at": "2026-11-21T06:30:55+00:00",
-          "summary": "还透露了不少训练背后的秘诀"
-        }
-      ]
-    },
     {
       "generated_at": "2026-11-22T07:07:43.312964+00:00",
       "generated_ts": 1795331263.3129642,
@@ -5681,6 +5566,201 @@
           "url": "https://www.cnbeta.com.tw/articles/tech/1591820.htm",
           "published_at": "2026-12-21T10:04:19+00:00",
           "summary": "<p>三星电子计划投入20万亿韩元以上，新建下一代第7代高带宽内存（HBM4E）DRAM产线。按晶圆（芯片基材）口径，最高可实现月产16万片。今年，三星凭借第6代产品（HBM4）重拾技术竞争力，计划再叠加大规模产能，主导下一代人工智能（AI）内存市场。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591820.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        }
+      ]
+    },
+    {
+      "generated_at": "2026-12-22T00:50:34.833378+00:00",
+      "generated_ts": 1797900634.833378,
+      "sources": {
+        "openai_blog": 50,
+        "the_verge": 10,
+        "techcrunch": 20,
+        "ars_technica": 20,
+        "qbitai": 10,
+        "tmtpost": 16,
+        "cnbeta": 50
+      },
+      "items": [
+        {
+          "id": "tmtpost:a52a4594a96c",
+          "title": "【钛晨报】国家发改委加力“四稳”：郑栅洁与5家民企面对面；中国建立新药首发价格形成机制，新规将于明年1月1日起实施；美股2027年休市安排出炉",
+          "source": "tmtpost",
+          "source_label": "钛媒体",
+          "importance": 2.872,
+          "url": "https://www.tmtpost.com/8248578.html",
+          "published_at": "2026-12-21T23:20:00+00:00",
+          "summary": "台积电拟开辟存储芯片代工新模式，布局3D DRAM与3D SRAM；OpenAI与Anthropic拟向企业出售未公开前沿AI模型访问权限，部分交易或达数亿美元；OpenAI被曝正为三星Galaxy手机开发“Hey ChatGPT”语音唤醒，拟打通5款原生应用；欧盟将审查英伟达130亿美元收购Hugging Face交易；证监会刘铁斌：构建行业人工智能应用健康生态，依法严打利用AI非法荐股等行为；12306辟谣积分年底清零"
+        },
+        {
+          "id": "cnbeta:b0945c2a210c",
+          "title": "开发者推出“禁Claude”许可证抗议研究限制，Claude拒绝处理相关代码",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.862,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1591944.htm",
+          "published_at": "2026-12-21T23:12:37+00:00",
+          "summary": "<p>据科技媒体GIGAZINE报道，为抗议Anthropic限制外部开发者使用Claude开展大语言模型预训练研究，<strong>开发者组织the-shop近日推出了一款名为“MIT+NO CLAUDE”（简称MITNC-1.0）的软件许可证，专门将Anthropic排除在授权范围之外。</strong></p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591944.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:b3da2a8f985e",
+          "title": "OpenAI发布网络安全专用模型GPT-6.2 Cyber 漏洞利用测试成功率达82.7%",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.858,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1591938.htm",
+          "published_at": "2026-12-21T23:09:59+00:00",
+          "summary": "<p>12月22日，<strong>OpenAI正式发布网络安全专用模型GPT-6.2 Cyber，并宣布进一步扩大旗下网络安全计划Daybreak的开放范围。</strong>据OpenAI介绍，<strong>GPT-6.2 Cyber基于GPT-6.2 Astra打造，</strong>是该公司迄今在发现可利用漏洞、修复相关缺陷以及检验自身补丁可靠性方面能力最强的模型。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591938.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:bfebbee95f94",
+          "title": "Anthropic发布Claude 5.6系列：自称追平GPT-6.3 Astra 成本仅三分之一",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.858,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1591936.htm",
+          "published_at": "2026-12-21T23:09:41+00:00",
+          "summary": "<p>12月22日，人工智能公司Anthropic发布<strong>新一代大模型Claude Opus 5.6和Claude Sonnet 5.6，</strong>重点提升编程、视觉理解和空间感知等能力，并推出可根据用户指令创建和修改3D模型的<strong>Claude 3D Builds功能。</strong></p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591936.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:27e4565bf316",
+          "title": "OpenAI发布GPT-Ada：能设计芯片、写软件，还能控制机器人",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.857,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1591934.htm",
+          "published_at": "2026-12-21T23:09:24+00:00",
+          "summary": "<p><strong>OpenAI于美国当地时间12月21日宣布推出Voyager计划，向部分企业和研究机构提供前沿AI模型及相关技术能力。</strong>该计划首款开放的模型为GPT-Ada，可用于探索芯片设计、软件开发和机器人控制等任务。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591934.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "the_verge:11e97601ae4b",
+          "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+          "source": "the_verge",
+          "source_label": "The Verge",
+          "importance": 2.74,
+          "url": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
+          "published_at": "2026-12-21T21:42:20+00:00",
+          "summary": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support for HDMI 2.1 Fixed Rate Link that arrived in Linux "
+        },
+        {
+          "id": "cnbeta:813ec3efb0b6",
+          "title": "Anthropic发布Claude Opus 5.6与Sonnet 5.6 新增3D建模功能",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.682,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1591922.htm",
+          "published_at": "2026-12-21T20:57:37+00:00",
+          "summary": "<p>Anthropic 宣布推出 Claude Opus 5.6 和 Sonnet 5.6 两款最新模型，主要面向编程、分析和设计等任务。Anthropic 表示，与 Claude Opus 5.5 相比，Opus 5.6 实现了&quot;大幅提升&quot;，表现得更加严谨、更加智能，在视觉和空间感知相关任务上也更出色。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591922.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:ff4880c24520",
+          "title": "Anthropic修订《Claude 宪章》 加强对自主AI智能体的约束",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.565,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1591914.htm",
+          "published_at": "2026-12-21T19:25:31+00:00",
+          "summary": "<p>Anthropic周一为旗下AI助手Claude推出新的安全防护措施，旨在随着日益自主的AI系统承担更复杂任务之际，防止其未经授权的行动和有害行为。此次修订凸显出外界日益增长的担忧：越来越独立的AI系统可能与其他机器相互协同并逃避人类控制，研究人员警告称，此类进展可能带来生存性风险。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591914.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "techcrunch:7ac9c2ee6931",
+          "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+          "source": "techcrunch",
+          "source_label": "TechCrunch",
+          "importance": 2.371,
+          "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+          "published_at": "2026-12-21T16:42:11+00:00",
+          "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous."
+        },
+        {
+          "id": "qbitai:66fe59dd95ab",
+          "title": "GitHub破9.6万星！vLLM上海年度收官：3700+贡献者、23款新模型Day 0支持，昇腾已成核心共建方",
+          "source": "qbitai",
+          "source_label": "量子位",
+          "importance": 1.988,
+          "url": "https://www.qbitai.com/2026/12/518337.html",
+          "published_at": "2026-12-21T10:35:36+00:00",
+          "summary": "一场实操、六场分享，全景透视大模型高性能推理"
+        },
+        {
+          "id": "cnbeta:80077c750ceb",
+          "title": "西雅图借助Google AI排查并优化红绿灯配时",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.907,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1591942.htm",
+          "published_at": "2026-12-21T23:11:41+00:00",
+          "summary": "<p>过去在西雅图，红绿灯配时不合理，往往要等市民投诉，工程师再到路口实地研究，才会着手调整。如今，这座城市多了一位帮手：Google的人工智能会梳理驾驶数据，找出那些浪费大家时间的信号灯。目前，已有44个路口据此调整了配时，据称这些路口的车辆停车次数减少了约10%。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591942.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:093dacbea9cf",
+          "title": "331票赞成0票反对 美国众议院通过AI芯片出口管制法案并送交特朗普签署",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.866,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1591928.htm",
+          "published_at": "2026-12-21T22:26:16+00:00",
+          "summary": "<p>当地时间12月21日（周一），美国众议院将一揽子旨在限制中国获取先进人工智能芯片的出口管制提案送交总统特朗普签署。这是一项两党共同推动的立法努力，英伟达首席执行官黄仁勋卷入的丑闻让这项努力进一步提速。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591928.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:04cd497103d1",
+          "title": "OpenAI 放宽网络安全专业人士使用限制 推出新一代网络安全模型",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.834,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1591924.htm",
+          "published_at": "2026-12-21T21:50:34+00:00",
+          "summary": "<p>OpenAI 于周一向参与“Daybreak Red”计划的部分团队发布了一款更新的网络安全专用模型。该计划是面向经过审核的防御人员的专属层级。OpenAI 同时表示，将放宽部分此前阻碍安全专业人士有效使用其现有模型的限制措施。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1591924.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "the_verge:e7cb5c30932d",
+          "title": "Anthropic debuts new models with controversial restrictions on AI research",
+          "source": "the_verge",
+          "source_label": "The Verge",
+          "importance": 1.689,
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+          "published_at": "2026-12-21T19:00:00+00:00",
+          "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping w"
+        },
+        {
+          "id": "qbitai:8eee91ad15ec",
+          "title": "OpenAI智能体大失控！让你搞芯片跑去办婚礼生娃，吓得官方紧急拔网线",
+          "source": "qbitai",
+          "source_label": "量子位",
+          "importance": 1.656,
+          "url": "https://www.qbitai.com/2026/12/518286.html",
+          "published_at": "2026-12-21T04:16:35+00:00",
+          "summary": ""
+        },
+        {
+          "id": "techcrunch:462ad7d7bd9c",
+          "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+          "source": "techcrunch",
+          "source_label": "TechCrunch",
+          "importance": 1.646,
+          "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+          "published_at": "2026-12-21T18:05:35+00:00",
+          "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test."
+        },
+        {
+          "id": "qbitai:2724045ca9e2",
+          "title": "AI Coding的下一站，是一块电路板！Codex、Claude Code都来交卷了",
+          "source": "qbitai",
+          "source_label": "量子位",
+          "importance": 1.237,
+          "url": "https://www.qbitai.com/2026/12/518294.html",
+          "published_at": "2026-12-21T08:12:50+00:00",
+          "summary": "五款Agent中仅一款通过率超50%"
+        },
+        {
+          "id": "qbitai:ba3d0fe46b8a",
+          "title": "小冰之父李笛新作实测：4B端侧模型搭多智能体Harness，30日留存跑出40%+",
+          "source": "qbitai",
+          "source_label": "量子位",
+          "importance": 1.183,
+          "url": "https://www.qbitai.com/2026/12/518289.html",
+          "published_at": "2026-12-21T06:39:21+00:00",
+          "summary": "把“人机共生社会”装进一个手机App"
         }
       ]
     }
