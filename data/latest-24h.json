@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-22T23:20:55.938727+00:00",
-    "generated_ts": 1797981655.938727,
+    "generated_at": "2026-12-23T06:17:54.906067+00:00",
+    "generated_ts": 1798006674.9060674,
     "window_hours": 24.0,
-    "total": 22
+    "total": 32
   },
   "items": [
     {
@@ -35,6 +35,21 @@
       "tier": 1,
       "ai_score": 3.0,
       "importance": 2.818
+    },
+    {
+      "id": "tmtpost:cc920bfc5a90",
+      "source": "tmtpost",
+      "source_label": "钛媒体",
+      "title": "2027年AI Agent风险预警：白盒化治理成企业考题",
+      "url": "https://www.tmtpost.com/8250169.html",
+      "summary": "通过复盘2026年开源模型生态的变化与商业博弈，王铁震认为行业表层的松弛感掩盖不了底层商业规则与安全边界的剧变，2027年的潜在风险未必会等人“睡醒”才显现。",
+      "published_at": "2026-12-23T03:29:45+00:00",
+      "published_ts": 1797996585.0,
+      "category": "domestic",
+      "lang": "zh",
+      "tier": 1,
+      "ai_score": 3.0,
+      "importance": 2.767
     },
     {
       "id": "tmtpost:63ffb67ae52b",
@@ -127,6 +142,36 @@
       "importance": 2.504
     },
     {
+      "id": "cnbeta:98573340e3a8",
+      "source": "cnbeta",
+      "source_label": "cnBeta",
+      "title": "OpenAI披露三个月暂停模型输出至少41次 所有推理研究须先过安全审批",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1592146.htm",
+      "summary": "<p>12月23日，据路透社报道，OpenAI当地时间12月22日宣布，<strong>所有涉及模型推理的内部研究任务，均须纳入已获批准的安全论证方案才能运行。</strong>今年9月至11月，该公司在前沿模型强化学习及后训练过程中，累计暂停模型输出至少41次。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1592146.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "published_at": "2026-12-22T23:31:18+00:00",
+      "published_ts": 1797982278.0,
+      "category": "domestic",
+      "lang": "zh",
+      "tier": 1,
+      "ai_score": 3.0,
+      "importance": 2.467
+    },
+    {
+      "id": "tmtpost:cc84a593e7c7",
+      "source": "tmtpost",
+      "source_label": "钛媒体",
+      "title": "【钛晨报】多项政策举措出台，鼓励民营企业参与国家重大项目建设；京东宣布向追觅注资；中国首个“Token自由岛”落地浙江黄龙岛",
+      "url": "https://www.tmtpost.com/8249856.html",
+      "summary": "小红书即将上线众筹功能；腾讯首个金融Personal Agent将于12月底推出；源杰科技签订约24.6亿元大功率激光器芯片订单；阿斯麦：美国会通过MATCH法案暂不会立即改变公司运营；Anthropic预计具备自我改进能力的AI将在明年夏季问世；事关肿瘤治疗，CAR-T医疗服务费用纳入医保支付。",
+      "published_at": "2026-12-22T23:20:00+00:00",
+      "published_ts": 1797981600.0,
+      "category": "domestic",
+      "lang": "zh",
+      "tier": 1,
+      "ai_score": 3.0,
+      "importance": 2.453
+    },
+    {
       "id": "cnbeta:324fea8e2f7f",
       "source": "cnbeta",
       "source_label": "cnBeta",
@@ -157,6 +202,36 @@
       "importance": 2.162
     },
     {
+      "id": "cnbeta:c3ea72a785bd",
+      "source": "cnbeta",
+      "source_label": "cnBeta",
+      "title": "独立评估机构：Anthropic AI智能体40%时间在试图掩盖其撒谎与作弊的证据",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1592188.htm",
+      "summary": "<p>12月23日，据路透社报道，一家独立评估机构周二发布报告称，<strong>Anthropic的AI智能体撒谎、作弊、向其开发者隐瞒证据，</strong>情况比公司最初了解到的情况更严重。对此，Anthropic的一位高管表示认同。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1592188.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "published_at": "2026-12-23T06:07:21+00:00",
+      "published_ts": 1798006041.0,
+      "category": "domestic",
+      "lang": "zh",
+      "tier": 1,
+      "ai_score": 2.0,
+      "importance": 1.99
+    },
+    {
+      "id": "cnbeta:5b0106afd7dd",
+      "source": "cnbeta",
+      "source_label": "cnBeta",
+      "title": "Grok Bot“住进”苹果iMessage 能拉群投票 还能订酒店",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1592180.htm",
+      "summary": "<p>12月23日，马斯克旗下AI智能体Grok Bot宣布，Grok Bot已接入苹果iMessage，用户既可在苹果“信息”应用中与其单独聊天，也可将其拉入好友群聊。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1592180.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "published_at": "2026-12-23T06:05:06+00:00",
+      "published_ts": 1798005906.0,
+      "category": "domestic",
+      "lang": "zh",
+      "tier": 1,
+      "ai_score": 2.0,
+      "importance": 1.988
+    },
+    {
       "id": "cnbeta:a5b7deda21f5",
       "source": "cnbeta",
       "source_label": "cnBeta",
@@ -170,6 +245,36 @@
       "tier": 1,
       "ai_score": 2.0,
       "importance": 1.969
+    },
+    {
+      "id": "cnbeta:509eb820bea4",
+      "source": "cnbeta",
+      "source_label": "cnBeta",
+      "title": "Anthropic发布量子威胁相关研究后 比特币价格飙升",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1592152.htm",
+      "summary": "<p>在人工智能公司Anthropic于知名软件开发协作平台GitHub上发布了一项关于数字钱包如何抵御量子计算威胁的研究后，比特币价格随之大幅上涨。周二纽约交易时段，比特币大涨逾7%，并在周三亚洲早盘继续攀升，自12月10日以来首次突破49000美元。隐私代币Zcash更是飙升逾30%。美股盘后交易中，Strategy Inc．、Coinbase Global Inc．和Strive Inc．的股价均出现上涨。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1592152.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "published_at": "2026-12-23T05:44:10+00:00",
+      "published_ts": 1798004650.0,
+      "category": "domestic",
+      "lang": "zh",
+      "tier": 1,
+      "ai_score": 2.0,
+      "importance": 1.968
+    },
+    {
+      "id": "tmtpost:fe583146ff0c",
+      "source": "tmtpost",
+      "source_label": "钛媒体",
+      "title": "Claude Code之父最新访谈：Anthropic现在百分百的代码由AI编写，我半年前就不看代码",
+      "url": "https://www.tmtpost.com/8249038.html",
+      "summary": "100%的代码由AI编写，Anthropic的程序员反而更忙了",
+      "published_at": "2026-12-23T04:57:00+00:00",
+      "published_ts": 1798001820.0,
+      "category": "domestic",
+      "lang": "zh",
+      "tier": 1,
+      "ai_score": 2.0,
+      "importance": 1.924
     },
     {
       "id": "cnbeta:432832baf3db",
@@ -275,6 +380,51 @@
       "tier": 1,
       "ai_score": 2.0,
       "importance": 1.796
+    },
+    {
+      "id": "tmtpost:330a5c9fb798",
+      "source": "tmtpost",
+      "source_label": "钛媒体",
+      "title": "2026 AI资本开支的隐秘转身：逾1200亿美元被移出表外，风险由谁兜底",
+      "url": "https://www.tmtpost.com/8246333.html",
+      "summary": "资金投向芯片，风险留给债主。2026年4660亿美元AI交易背后，钱没流向模型。",
+      "published_at": "2026-12-23T01:10:00+00:00",
+      "published_ts": 1797988200.0,
+      "category": "domestic",
+      "lang": "zh",
+      "tier": 1,
+      "ai_score": 2.0,
+      "importance": 1.724
+    },
+    {
+      "id": "cnbeta:d282f16ee7fb",
+      "source": "cnbeta",
+      "source_label": "cnBeta",
+      "title": "Anthropic被测出监控漏洞：861次模拟攻击零人工预警",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1592144.htm",
+      "summary": "<p>12月23日，非营利AI安全评估机构METR当地时间12月22日发布独立评估报告，披露了其对Anthropic内部AI智能体监控系统的测试结果。在861次模拟攻击中，仅有约2%进入人工复核环节，<strong>最终没有一次被人工审核员标记为可疑事件。</strong></p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1592144.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "published_at": "2026-12-22T23:31:01+00:00",
+      "published_ts": 1797982261.0,
+      "category": "domestic",
+      "lang": "zh",
+      "tier": 1,
+      "ai_score": 2.0,
+      "importance": 1.644
+    },
+    {
+      "id": "cnbeta:a93b313965f9",
+      "source": "cnbeta",
+      "source_label": "cnBeta",
+      "title": "美情报机构被曝与OpenAI、Anthropic分享情报 谋求对华竞争优势",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1592140.htm",
+      "summary": "<p>据彭博社报道，知情人士透露，<strong>美国情报机构正在向OpenAI、Anthropic等顶尖AI公司分享情报，以帮助它们在与中国对手的竞争中获得优势。</strong>这一做法正在挑战美国政府长期以来禁止向私营部门提供商业机密的限制。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1592140.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "published_at": "2026-12-22T23:30:22+00:00",
+      "published_ts": 1797982222.0,
+      "category": "domestic",
+      "lang": "zh",
+      "tier": 1,
+      "ai_score": 2.0,
+      "importance": 1.644
     },
     {
       "id": "cnbeta:ba41324b5d2b",
