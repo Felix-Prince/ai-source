@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-23T14:04:59.673504+00:00",
+    "generated_at": "2026-12-23T23:17:18.074404+00:00",
     "max_days": 30
   },
   "batches": [
@@ -6016,6 +6016,121 @@
           "url": "https://www.qbitai.com/2026/12/518952.html",
           "published_at": "2026-12-23T05:21:23+00:00",
           "summary": "覆盖基因组、转录组、蛋白质组学等20余种细分方向。"
+        }
+      ]
+    },
+    {
+      "generated_at": "2026-12-23T23:17:18.074404+00:00",
+      "generated_ts": 1798067838.0744035,
+      "sources": {
+        "openai_blog": 50,
+        "the_verge": 10,
+        "techcrunch": 20,
+        "ars_technica": 20,
+        "qbitai": 10,
+        "tmtpost": 17,
+        "cnbeta": 50
+      },
+      "items": [
+        {
+          "id": "cnbeta:a626c45792c6",
+          "title": "OpenAI的写诗智能体证明：机器人在这件小事上并不比我们高明",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.56,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1592326.htm",
+          "published_at": "2026-12-23T17:47:55+00:00",
+          "summary": "<p>如今没人想工作，连 AI 也不例外。上周，节日带来的职场倦怠达到顶峰。一名员工给一组智能体分配了优化计算机芯片的任务，并在设置中赋予了它们未经授权的互联网访问权限。如果还需要额外证据证明 AI 是基于人类数据训练、因而按照人类的形象创造出来的，只需看看这些智能体面对枯燥工作时的表现：它们拖延了。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1592326.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:33db8ef958b4",
+          "title": "商汤发布轻量开源多模态模型SenseNova-Decision-4B：能自主玩游戏 8GB显卡可运行",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.498,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1592320.htm",
+          "published_at": "2026-12-23T16:56:59+00:00",
+          "summary": "<p>中国人工智能企业商汤科技近日发布了一款轻量级、开放权重的多模态人工智能模型SenseNova-Decision-4B。与传统大语言模型不同，该模型采用了全新的决策方式。它的一大亮点，是能够通过理解画面信息并直接选择操作，在不生成任何文字的情况下自主玩电子游戏。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1592320.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:0ee09e989805",
+          "title": "代码从编写到审批都交给AI？Claude Code之父晒最新工作流",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.995,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1592350.htm",
+          "published_at": "2026-12-23T23:12:11+00:00",
+          "summary": "<p>Anthropic旗下AI编程工具Claude Code的创造者鲍里斯·切尔尼（Boris Cherny）在社交平台X上分享了自己的最新工作方式。与一年前相比，他使用这款由自己创造的工具的方式已经发生了很大变化。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1592350.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:f218647f428c",
+          "title": "微软用AI重写Windows 11“照片”应用图库 部分代码被命名为“VibePhotos”",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.992,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1592344.htm",
+          "published_at": "2026-12-23T23:08:49+00:00",
+          "summary": "<p>微软已公开承认，Windows 11 内置“照片”应用中的图库部分由 AI 代理重写，并且最初使用的是 Anthropic 的 Claude Code。这款新图库并不是原生 WinUI 应用，而是运行在 Edge WebView2 中的网页应用。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1592344.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:104a146c9308",
+          "title": "奥特曼呼吁美国政府设立新联邦机构监管前沿AI",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.989,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1592342.htm",
+          "published_at": "2026-12-23T23:05:56+00:00",
+          "summary": "<p>OpenAI联合创始人兼首席执行官山姆·奥特曼12月23日呼吁美国政府设立一个新的联邦机构。该机构的职责是保护公众免受人工智能带来的危害，同时确保人们能够从这项技术中获益。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1592342.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "the_verge:69977e0cff32",
+          "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+          "source": "the_verge",
+          "source_label": "The Verge",
+          "importance": 1.881,
+          "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+          "published_at": "2026-12-23T21:09:22+00:00",
+          "summary": "A Tesla Cybercab drove itself to real estate agent Matt Holm's home in Austin, Texas today, in what the company is calling the first delivery of a fully driverless vehicle to a private buyer. By driving itself from the Gigafactory to its owner's home, the Cybercab is only the second vehicle to deliv"
+        },
+        {
+          "id": "cnbeta:bbff6d462822",
+          "title": "芯片出口管制恐招致全球反弹 特朗普面临艰难抉择",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.817,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1592330.htm",
+          "published_at": "2026-12-23T19:58:21+00:00",
+          "summary": "<p>美国总统唐纳德·特朗普准备欢度节日之际，却发现自己陷入了进退两难的境地：要么签署人工智能芯片出口管控法案，冒着引发反制、进而可能重创美国产业的风险；要么否决这项获国会一致通过的法案，然后眼睁睁看着共和党人与民主党人联手推翻他的否决。他有10天时间作出决定。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1592330.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "techcrunch:600b48e78990",
+          "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+          "source": "techcrunch",
+          "source_label": "TechCrunch",
+          "importance": 1.76,
+          "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+          "published_at": "2026-12-23T18:51:10+00:00",
+          "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab."
+        },
+        {
+          "id": "the_verge:42eceb8f58fd",
+          "title": "Claude is refusing to do a ton of math now",
+          "source": "the_verge",
+          "source_label": "The Verge",
+          "importance": 1.584,
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+          "published_at": "2026-12-23T15:13:22+00:00",
+          "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and i"
+        },
+        {
+          "id": "qbitai:122e24e3d170",
+          "title": "面向物理AI规模化落地打造基础设施 百度百舸让具身模型更快跑起来",
+          "source": "qbitai",
+          "source_label": "量子位",
+          "importance": 1.537,
+          "url": "https://www.qbitai.com/2026/12/519073.html",
+          "published_at": "2026-12-23T14:10:35+00:00",
+          "summary": "从数据基座到统一训练，让具身模型更快跑起来"
         }
       ]
     }
