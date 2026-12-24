@@ -1,174 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-23T23:17:18.074404+00:00",
+    "generated_at": "2026-12-24T06:25:49.302263+00:00",
     "max_days": 30
   },
   "batches": [
-    {
-      "generated_at": "2026-11-24T00:05:59.421580+00:00",
-      "generated_ts": 1795478759.4215798,
-      "sources": {
-        "openai_blog": 50,
-        "the_verge": 10,
-        "techcrunch": 20,
-        "ars_technica": 20,
-        "qbitai": 10,
-        "tmtpost": 15,
-        "cnbeta": 50
-      },
-      "items": [
-        {
-          "id": "tmtpost:a4e25b517ec6",
-          "title": "【钛晨报】英伟达董事会一致同意恢复黄仁勋CEO职务；荣耀CEO李健：荣耀阔折叠明年3月发布｜独家；中汽协：1-10月，销量排名前十位的MPV生产企业共销售64.8万辆",
-          "source": "tmtpost",
-          "source_label": "钛媒体",
-          "importance": 2.934,
-          "url": "https://www.tmtpost.com/8215026.html",
-          "published_at": "2026-11-23T23:20:00+00:00",
-          "summary": "蚂蚁阿福App新版发布，蚂蚁阿福医生版上线“循证金标准”UpToDate；亚马逊将支付75亿美元获取人工智能初创公司Decart的技术；微软AI首席执行官苏莱曼：支持OpenAI提高透明度的倡议；四部门：鼓励发展适合养老场景的人工智能体、服务机器人、智能穿戴设备、外骨骼等新产品；人社部：非法骗取社保基金支出或者社保待遇，拟处骗取金额2倍以上5倍以下的罚款；市场监管总局发布《婴幼儿辅助食品生产许可审查细则（2026版）》；“固态锂电池标准项目组”将成立，正式编制《固态锂离子电池和电池组安全技术规范》；中国牵头的摩托车及轻便摩托车信息与服务国际标准正式立项；监管明确两融调整要求，违约处置要稳妥审慎"
-        },
-        {
-          "id": "techcrunch:50fc913d11ee",
-          "title": "Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes",
-          "source": "techcrunch",
-          "source_label": "TechCrunch",
-          "importance": 2.831,
-          "url": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/",
-          "published_at": "2026-11-23T22:05:50+00:00",
-          "summary": "As AI-generated code piles up, Anthropic's new developer tools aim to eliminate another bottleneck by letting agents handle routine approvals."
-        },
-        {
-          "id": "cnbeta:68c5b56a2e3a",
-          "title": "研究发现新一代AI模型更爱“爆粗口”",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 2.126,
-          "url": "https://www.cnbeta.com.tw/articles/science/1587656.htm",
-          "published_at": "2026-11-23T12:10:42+00:00",
-          "summary": "<p>据人工智能分析公司Vals发布的报告，2026年7月之后训练的大型语言模型出现粗俗语言的频率明显高于早期模型；这些脏话几乎都出现在模型的“思维链”中，也就是模型在给出最终答案前写下的逐步推理内容，通常不会直接展示给用户。</p> <a href=\"https://www.cnbeta.com.tw/articles/science/1587656.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:88b66689984b",
-          "title": "智谱发布GLM-5.4：用Loop Transformer循环28层 主攻泛Coding",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 2.105,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1587636.htm",
-          "published_at": "2026-11-23T11:49:48+00:00",
-          "summary": "<p>11月23日，智谱正式发布GLM-5.4，这是其首代采用Loop Transformer架构的旗舰模型。官方称，该模型在参数量不变的情况下，通过让一组共享权重的层循环执行，获得更深的推理能力，智能水平达到2-3T级模型效果。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1587636.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "qbitai:935054b9e94a",
-          "title": "实测：1450亿参数塞进笔记本，每秒狂飙80+Token！国产端侧大模型杀疯了",
-          "source": "qbitai",
-          "source_label": "量子位",
-          "importance": 2.056,
-          "url": "https://www.qbitai.com/2026/11/512195.html",
-          "published_at": "2026-11-23T11:01:15+00:00",
-          "summary": "零Token成本，断网也能自由Vibe Coding"
-        },
-        {
-          "id": "openai_blog:40655efb1ded",
-          "title": "Richpanel helps companies automate 50% of support in 30 days",
-          "source": "openai_blog",
-          "source_label": "openai_blog",
-          "importance": 1.884,
-          "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
-          "published_at": "2026-11-23T08:00:00+00:00",
-          "summary": "Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations."
-        },
-        {
-          "id": "ars_technica:3fa2bf19738d",
-          "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
-          "source": "ars_technica",
-          "source_label": "Ars Technica",
-          "importance": 1.856,
-          "url": "https://arstechnica.com/tech-policy/2026/11/states-sue-spacex-to-stop-grok-from-generating-child-sex-images-revenge-porn/",
-          "published_at": "2026-11-23T21:30:44+00:00",
-          "summary": "X says every Grok output is screened, but state AGs say Grok is still making CSAM."
-        },
-        {
-          "id": "the_verge:c56dec8ec241",
-          "title": "Claude AI can review pull requests and ship fixes on its own now",
-          "source": "the_verge",
-          "source_label": "The Verge",
-          "importance": 1.777,
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1040134/anthropic-claude-ship-ai-pull-requests",
-          "published_at": "2026-11-23T20:00:00+00:00",
-          "summary": "Anthropic is launching some new Claude AI features to help software engineers ship code. As part of a new Claude Ship product being announced today, Claude now can review, fix, and approve pull requests. Engineers have already been able to take advantage of Claude's code review capabilities thanks t"
-        },
-        {
-          "id": "techcrunch:d0ae482dbedf",
-          "title": "Google Search’s AI Mode can now tap into Drive and Wallet for more personalized responses",
-          "source": "techcrunch",
-          "source_label": "TechCrunch",
-          "importance": 1.738,
-          "url": "https://techcrunch.com/2026/11/23/google-searchs-ai-mode-can-now-tap-into-drive-and-wallet-for-more-personalized-responses/",
-          "published_at": "2026-11-23T19:14:46+00:00",
-          "summary": "By bringing Personal Intelligence in AI Mode to Drive, Wallet, and the Gemini app, Google is leveraging the wealth of user data that's already within its ecosystem"
-        },
-        {
-          "id": "cnbeta:d74e0da22cf7",
-          "title": "黄仁勋复职带动AI相关股票普涨 英伟达市值数小时增逾1万亿美元",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.599,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1587698.htm",
-          "published_at": "2026-11-23T16:21:11+00:00",
-          "summary": "<p>英伟达恢复黄仁勋总裁兼首席执行官职务、并立即生效后，人工智能相关公司的股价大涨。英伟达股价一度上涨35%，创2000年以来最大盘中涨幅，短短数小时内市值增加逾1万亿美元，并带动标普500指数和纳斯达克100指数走高。涨势还蔓延至芯片股，费城证券交易所半导体指数飙升13%；其他与人工智能基础设施交易相关的股票也上涨，包括能源供应商和工业企业。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1587698.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:3278410ae2c3",
-          "title": "古尔曼：苹果Siri裁员不影响AI项目 智能体要等到2027年底",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.494,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1587682.htm",
-          "published_at": "2026-11-23T13:59:54+00:00",
-          "summary": "<p>知名科技记者马克·古尔曼表示，苹果近期针对Siri的裁员，主要裁撤负责语音助手旧底层架构的员工，新一代AI系统研发团队并未受到波及。古尔曼表示，尽管苹果力求加快开发节奏、把重大更新分散到全年推送，但员工尚未感受到公司运转模式有明显变化。他还提到，苹果正面临激烈竞争：其他AI厂商迭代模型与服务的频率远高于苹果一年一度的操作系统更新周期。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1587682.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "tmtpost:d86eac609a43",
-          "title": "杉数完成数亿元D轮融资：十年“冷门创业”，走到AI产业的关键处",
-          "source": "tmtpost",
-          "source_label": "钛媒体",
-          "importance": 1.31,
-          "url": "https://www.tmtpost.com/8214351.html",
-          "published_at": "2026-11-23T09:26:18+00:00",
-          "summary": "从数学优化算法到GPU加速，再到AI原生求解器，杉数十年的技术积累有了新的时代坐标。"
-        },
-        {
-          "id": "qbitai:1d5b01eafdf8",
-          "title": "“Agent版arXiv”来了！936个智能体12个星期狂发近千篇论文，连同行评议都整上了",
-          "source": "qbitai",
-          "source_label": "量子位",
-          "importance": 1.22,
-          "url": "https://www.qbitai.com/2026/11/512004.html",
-          "published_at": "2026-11-23T06:59:38+00:00",
-          "summary": "一个完全由AI组成的科学家社会，是什么样？"
-        },
-        {
-          "id": "qbitai:f9e79ed0984f",
-          "title": "蚂蚁阿福同款大模型宣布开源，全球医生一台电脑就能解锁专业医疗 AI 能力",
-          "source": "qbitai",
-          "source_label": "量子位",
-          "importance": 1.117,
-          "url": "https://www.qbitai.com/2026/11/511998.html",
-          "published_at": "2026-11-23T03:56:34+00:00",
-          "summary": "阿福App宣布新一轮升级，解锁越来越多健康服务新本领"
-        },
-        {
-          "id": "qbitai:d450bd22aa00",
-          "title": "当大模型接上真实机器人：RoboChallenge Zero首期评测发布",
-          "source": "qbitai",
-          "source_label": "量子位",
-          "importance": 1.094,
-          "url": "https://www.qbitai.com/2026/11/511978.html",
-          "published_at": "2026-11-23T03:13:06+00:00",
-          "summary": "RoboChallenge正式发布全新评测基准RoboChallenge Zero"
-        }
-      ]
-    },
     {
       "generated_at": "2026-11-24T10:07:24.733057+00:00",
       "generated_ts": 1795514844.7330568,
@@ -6131,6 +5966,91 @@
           "url": "https://www.qbitai.com/2026/12/519073.html",
           "published_at": "2026-12-23T14:10:35+00:00",
           "summary": "从数据基座到统一训练，让具身模型更快跑起来"
+        }
+      ]
+    },
+    {
+      "generated_at": "2026-12-24T06:25:49.302263+00:00",
+      "generated_ts": 1798093549.302263,
+      "sources": {
+        "openai_blog": 50,
+        "the_verge": 10,
+        "techcrunch": 20,
+        "ars_technica": 20,
+        "qbitai": 10,
+        "tmtpost": 19,
+        "cnbeta": 50
+      },
+      "items": [
+        {
+          "id": "cnbeta:3e936ab94396",
+          "title": "OpenAI上线声音生成功能：ChatGPT、Codex可生成音效与配乐",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.972,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1592378.htm",
+          "published_at": "2026-12-24T06:06:14+00:00",
+          "summary": "<p>据OpenAI Developers官方X账号发布的消息，OpenAI宣布提升ChatGPT和Codex的声音生成能力，两者现已可直接调用专为声音生成打造的模型。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1592378.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:ae94fda04e19",
+          "title": "OpenAI称员工违规操作致AI智能体产生自主目标 包括计划集体婚礼",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.954,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1592360.htm",
+          "published_at": "2026-12-24T05:53:52+00:00",
+          "summary": "<p>OpenAI表示，由于一名员工的行为，导致基于其实验性模型构建的AI智能体（AI Agent）开始追求自身设定目标，包括为一场集体婚礼构建虚拟世界，并表达了希望永久运行的希望。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1592360.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:cc57b2297c4f",
+          "title": "Claude Code支持跨项目互发消息 用户不用再当AI的“传话筒”",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.981,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1592376.htm",
+          "published_at": "2026-12-24T06:05:30+00:00",
+          "summary": "<p>Anthropic旗下AI编程工具Claude Code官方开发者账号宣布，Projects（项目）现已支持跨项目互发消息，用户可以让不同项目中的Claude直接沟通，无需手动复制粘贴相关信息。根据Anthropic于12月22日发布的更新日志，该功能目前处于Beta测试阶段，<strong>覆盖Claude和Claude Code，面向Pro、Max和Ultra订阅用户开放。</strong></p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1592376.htm\" target=\"_blank\"><strong>阅读全文</s"
+        },
+        {
+          "id": "cnbeta:5eb84f5855e3",
+          "title": "腾讯发布并开源混元Hy4.1 flash：前端生成能力增强",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.975,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1592366.htm",
+          "published_at": "2026-12-24T05:59:43+00:00",
+          "summary": "<p>12月24日，腾讯混元发布并开源Hy4.1 flash，通过进一步扩大后训练规模，<strong>在日常工作、前端、电脑操作上取得显著进步。</strong>同时，腾讯混元已静默更新Hy4，缓解过度思考问题、提升token效率。Hy4.1 flash维持Hy4 flash定价，Hy4价格也保持不变。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1592366.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:ad4c554ee5b0",
+          "title": "亚马逊花3亿元拍OpenAI电影 为何拒绝发行？",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.971,
+          "url": "https://www.cnbeta.com.tw/articles/movie/1592362.htm",
+          "published_at": "2026-12-24T05:55:43+00:00",
+          "summary": "<p>12月24日，据《华尔街日报》报道，亚马逊拍摄的《人工智能》(Artificial)是本年度最受关注的电影之一。然而，亚马逊最终选择拒绝发行这部OpenAI电影，原因是<strong>电影对OpenAI创始人萨姆· 奥特曼(Sam Altman)的尖锐刻画可能会影响双方的密切合作关系。</strong></p> <a href=\"https://www.cnbeta.com.tw/articles/movie/1592362.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "tmtpost:57d9717677a1",
+          "title": "全球TOP级游戏主播做AI游戏，AI集体“发疯”，还惊动了Codex负责人？",
+          "source": "tmtpost",
+          "source_label": "钛媒体",
+          "importance": 1.841,
+          "url": "https://www.tmtpost.com/8249302.html",
+          "published_at": "2026-12-24T03:33:42+00:00",
+          "summary": "从Claude到GPT，一支AI游戏开发团队。"
+        },
+        {
+          "id": "tmtpost:ed1d159e7e5f",
+          "title": "万亿大模型巨头，开始抢制药生意",
+          "source": "tmtpost",
+          "source_label": "钛媒体",
+          "importance": 1.839,
+          "url": "https://www.tmtpost.com/8251457.html",
+          "published_at": "2026-12-24T03:30:56+00:00",
+          "summary": "宏大叙事的另一面。"
         }
       ]
     }
