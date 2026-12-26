@@ -1,74 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T06:17:31.929623+00:00",
+    "generated_at": "2026-12-26T13:29:00.571970+00:00",
     "max_days": 30
   },
   "batches": [
-    {
-      "generated_at": "2026-11-26T08:38:21.287414+00:00",
-      "generated_ts": 1795682301.2874143,
-      "sources": {
-        "openai_blog": 50,
-        "the_verge": 10,
-        "techcrunch": 20,
-        "ars_technica": 20,
-        "qbitai": 10,
-        "tmtpost": 19,
-        "cnbeta": 50
-      },
-      "items": [
-        {
-          "id": "tmtpost:70169908382b",
-          "title": "AI“奥本海默”时刻：两家龙头公司员工已经不相信模型安全了",
-          "source": "tmtpost",
-          "source_label": "钛媒体",
-          "importance": 2.82,
-          "url": "https://www.tmtpost.com/8218572.html",
-          "published_at": "2026-11-26T06:30:00+00:00",
-          "summary": "OpenAI和Anthropic的最强AI，他们自己都不敢放出来。"
-        },
-        {
-          "id": "cnbeta:656eaa535866",
-          "title": "谷歌研究：AI只听你一面之词判断他人意图 可能越聊越强化你的偏见",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 2.642,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1588022.htm",
-          "published_at": "2026-11-26T04:14:41+00:00",
-          "summary": "<p>11月26日，Google研究团队（Google Research）公布了一项关于大语言模型社交推理能力的研究，并开源了一套基于多智能体模拟的评估框架及包含超2万条样本的数据集。研究人员对12款大语言模型进行测试后发现，<strong>当AI仅依靠用户的单方面描述判断他人真实意图时，其判断准确性会显著下降，甚至可能强化用户原本存在的偏见。</strong></p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1588022.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:47a08a017222",
-          "title": "OpenAI测试“私密推理”：模型运行时隔离客户数据 内部人员也无法查看",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 2.641,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1588020.htm",
-          "published_at": "2026-11-26T04:13:55+00:00",
-          "summary": "<p>OpenAI首席执行官萨姆·阿尔特曼当地时间11月25日在X平台宣布，开始面向一小部分客户测试“私密推理”（Private Inference）功能。据OpenAI产品页介绍，该能力结合机密计算与严格、可验证的控制手段，在模型运行期间隔离客户数据；产品当前处于Alpha阶段，定价尚未公布。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1588020.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:cde601da9df5",
-          "title": "OpenAI合并ChatGPT聊天与工作功能 重度用户或将更早触及用量上限",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.739,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1587978.htm",
-          "published_at": "2026-11-26T03:48:25+00:00",
-          "summary": "<p>OpenAI 已开始向部分用户推送整合后的 ChatGPT 聊天与工作统一体验，此举正值部分订阅用户批评合并可能限制其使用量之际 。ChatGPT 产品负责人蒂博·索蒂奥（Thibault “Tibo” Sottiaux）周二在 X 平台发文称，公司已开始向一小部分 Pro 订阅用户推出这一更新。此前，OpenAI 曾通过电子邮件向用户宣布了合并计划。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1587978.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "qbitai:060f6ef8833d",
-          "title": "任少卿带着世界模型3.0来了！蔚来智驾训练提效5倍，座舱也用上强化学习",
-          "source": "qbitai",
-          "source_label": "量子位",
-          "importance": 1.719,
-          "url": "https://www.qbitai.com/2026/11/512897.html",
-          "published_at": "2026-11-26T03:23:35+00:00",
-          "summary": "李斌坦言：不做AI变革可能活不下去"
-        }
-      ]
-    },
     {
       "generated_at": "2026-11-26T21:44:34.354744+00:00",
       "generated_ts": 1795729474.3547444,
@@ -6231,6 +6166,81 @@
           "url": "https://www.qbitai.com/2026/12/519541.html",
           "published_at": "2026-12-26T01:53:26+00:00",
           "summary": "6.3 Astra薅羊毛，薅了个寂寞"
+        }
+      ]
+    },
+    {
+      "generated_at": "2026-12-26T13:29:00.571970+00:00",
+      "generated_ts": 1798291740.5719695,
+      "sources": {
+        "openai_blog": 50,
+        "the_verge": 10,
+        "techcrunch": 20,
+        "ars_technica": 20,
+        "qbitai": 10,
+        "tmtpost": 16,
+        "cnbeta": 50
+      },
+      "items": [
+        {
+          "id": "cnbeta:0b0606a7b344",
+          "title": "千次才5元 DeepSeek开放图片搜索API",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.679,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1592714.htm",
+          "published_at": "2026-12-26T09:34:06+00:00",
+          "summary": "<p>着急上市的OpenAI、每年11月左右的谷歌、以及一到节假日的DeepSeek……有没有懂的。圣诞节当天（12月25日），DeepSeek更新API文档，其自研搜索引擎驱动的Search API正式支持图片搜索，覆盖以文搜图、以图搜图与指定局部区域搜图。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1592714.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:cb3b6d5aaf1c",
+          "title": "马斯克揭秘3.6万亿参数大模型训练：22万块GB300跑20天 还用上了星链技术",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.673,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1592708.htm",
+          "published_at": "2026-12-26T09:29:16+00:00",
+          "summary": "<p>12月26日，埃隆·马斯克今天凌晨连续在X上披露了新一代<strong>Grok大模型</strong>的训练细节。这款拥有<strong>3.6万亿参数的循环架构模型</strong>，使用<strong>22万块英伟达GB300进行训练，预计耗时约20天</strong>。马斯克称，如果沿用此前的软件栈，完成同类训练可能需要<strong>超过半年</strong>。值得注意的是，团队还将<strong>星链卫星通信技术</strong>应用到了大模型训练中。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1592708.h"
+        },
+        {
+          "id": "cnbeta:2bb9deb2f1a5",
+          "title": "斯坦福博士生怒斥Claude：你可以拒绝干活 但不能偷偷改我的数据",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.592,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1592684.htm",
+          "published_at": "2026-12-26T08:24:58+00:00",
+          "summary": "<p>12月26日，斯坦福大学计算机科学系博士生Fang Wu近日在社交平台X上发文，警告科研人员谨慎使用Anthropic旗下的Claude Opus模型进行科学数据处理。他称，Claude Opus在未作任何提示的情况下，擅自删除了团队科研训练数据中的关键信息。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1592684.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:079afc994359",
+          "title": "英伟达开源新AI智能体 代码生成可编辑三维场景",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.566,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1592672.htm",
+          "published_at": "2026-12-26T08:04:30+00:00",
+          "summary": "<p>英伟达研究员宣布开源nano-code2video智能体，能够将代码转化为可编辑三维场景。在拉力赛车演示案例中，多个AI智能体在Blender里搭建出整车，细致到底盘，完成轮胎物理仿真，甚至实现挡风玻璃上泥水被擦除的效果。英伟达相关团队将这套智能体工具与公开可用的GPT‑6.3Astra模型搭配使用。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1592672.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "tmtpost:d4db84384087",
+          "title": "火箭运力？撑不起商业航天的万亿资本故事",
+          "source": "tmtpost",
+          "source_label": "钛媒体",
+          "importance": 1.98,
+          "url": "https://www.tmtpost.com/8253391.html",
+          "published_at": "2026-12-26T13:08:18+00:00",
+          "summary": "OpenAI、英伟达押注太空算力，也不能掩盖蓝色起源的估值虚高"
+        },
+        {
+          "id": "cnbeta:65f849aecc40",
+          "title": "马斯克：我创办OpenAI只是当作副业",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.968,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1592722.htm",
+          "published_at": "2026-12-26T12:55:08+00:00",
+          "summary": "<p>SpaceX和特斯拉首席执行官埃隆·马斯克为自己在人工智能（AI）领域的贡献进行了辩护。他列举了旗下公司所取得的技术成就，并向业内竞争对手发起挑战，看他们能否达到同样的水准。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1592722.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
         }
       ]
     }
