@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-25T18:51:56.476509+00:00",
-    "generated_ts": 1798224716.476509,
+    "generated_at": "2026-12-26T06:17:31.929623+00:00",
+    "generated_ts": 1798265851.929623,
     "window_hours": 24.0,
-    "total": 18
+    "total": 13
   },
   "items": [
     {
@@ -22,64 +22,34 @@
       "importance": 2.744
     },
     {
-      "id": "tmtpost:5eb9f433fa61",
+      "id": "tmtpost:892b788f3e32",
       "source": "tmtpost",
       "source_label": "钛媒体",
-      "title": "直接跑通 CUDA编译器！5大难题盲测国产Agent对标Anthropic真实工作能力，结果出乎意料",
-      "url": "https://www.tmtpost.com/8248947.html",
-      "summary": "一场 AI 生产力实测以及背后的思考。",
-      "published_at": "2026-12-25T01:49:22+00:00",
-      "published_ts": 1798163362.0,
+      "title": "【数智周报】字节跳动大模型“一号位”吴永辉辞职；腾讯撤销优图实验室，业务团队并入CSIG云产品三部……",
+      "url": "https://www.tmtpost.com/8253848.html",
+      "summary": "（12月21日-26日）腾讯本地AI助手QClaw停止运营；DeepSeek被曝开出千万年薪，招人用AI设计芯片；OpenAI推出新模型GPT-Ada，芯片设计及科学研究能力提升；Cloudflare称12月以来网络安全事件求助量增长3000%；美国最大电网连续第三次未能买足电力……",
+      "published_at": "2026-12-26T03:02:28+00:00",
+      "published_ts": 1798254148.0,
       "category": "domestic",
       "lang": "zh",
       "tier": 1,
       "ai_score": 3.0,
-      "importance": 2.618
+      "importance": 2.731
     },
     {
-      "id": "cnbeta:54370e950256",
+      "id": "cnbeta:cc4883ea2246",
       "source": "cnbeta",
       "source_label": "cnBeta",
-      "title": "马斯克宣布Grok 4.8改用1.8万亿参数循环模型 3.6万亿参数模型已启动训练",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1592524.htm",
-      "summary": "<p>12月25日，马斯克在社交平台X上宣布，旗下人工智能公司xAI决定调整Grok 4.8的发布计划，<strong>采用拥有1.8万亿参数的循环模型（Looped Model），取代原定的1.7万亿参数非循环模型。</strong></p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1592524.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
-      "published_at": "2026-12-24T23:09:50+00:00",
-      "published_ts": 1798153790.0,
+      "title": "SpaceX大模型训练按下快进键 马斯克：原本6个多月的任务现在约20天就能完成",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1592660.htm",
+      "summary": "<p>SpaceX的大模型训练正在按下快进键。马斯克称，训练一个3.6万亿参数的模型，用旧软件要6个多月，如今依托自研软件，仅需约20天。当地时间12月25日，SpaceX首席执行官马斯克在社交平台X上表示，公司现在用22万块英伟达AI芯片GB300，约20天就能训练一个3.6万亿参数的模型，训练过程中共处理约130万亿token。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1592660.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "published_at": "2026-12-25T21:20:00+00:00",
+      "published_ts": 1798233600.0,
       "category": "domestic",
       "lang": "zh",
       "tier": 1,
       "ai_score": 3.0,
-      "importance": 2.424
-    },
-    {
-      "id": "techcrunch:0d675fa3576b",
-      "source": "techcrunch",
-      "source_label": "TechCrunch",
-      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-      "published_at": "2026-12-24T22:32:42+00:00",
-      "published_ts": 1798151562.0,
-      "category": "international",
-      "lang": "en",
-      "tier": 1,
-      "ai_score": 3.0,
-      "importance": 2.381
-    },
-    {
-      "id": "cnbeta:0c2a6be93e90",
-      "source": "cnbeta",
-      "source_label": "cnBeta",
-      "title": "比特币逼近5万美元 市场对量子计算威胁的担忧缓解",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1592518.htm",
-      "summary": "<p>随着油价回落和科技股反弹提振风险偏好，比特币两周来首次逼近5万美元，延续了温和复苏的势头。“Anthropic本周早些时候发布的密码学研究笔记是一个重要的催化剂，”Syncracy Capital联合创始人Ryan Watkins表示。“从最乐观的角度解读，这暗示人工智能实验室可能不再是比特币的阻力，甚至可能成为助力。”</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1592518.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
-      "published_at": "2026-12-24T21:38:53+00:00",
-      "published_ts": 1798148333.0,
-      "category": "domestic",
-      "lang": "zh",
-      "tier": 1,
-      "ai_score": 3.0,
-      "importance": 2.32
+      "importance": 2.316
     },
     {
       "id": "qbitai:aa9ae0de17d2",
@@ -142,64 +112,34 @@
       "importance": 1.99
     },
     {
-      "id": "cnbeta:67c38e196a73",
-      "source": "cnbeta",
-      "source_label": "cnBeta",
-      "title": "Meta员工内部早已意识到：AI回答可能把流量从出版商那里引走",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1592538.htm",
-      "summary": "<p>在《企业家》（Entrepreneur）杂志与 Meta 之间的版权诉讼中，一份未经涂黑的法庭文件公开了 Meta 员工的原话。这些话显示，员工们讨论过公司 AI 模型会给被用来训练它们的网站带来什么风险。其中一名员工承认，公司是在“利用他们的内容获益，却没有与他们分享收益”。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1592538.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
-      "published_at": "2026-12-25T06:17:24+00:00",
-      "published_ts": 1798179444.0,
-      "category": "domestic",
-      "lang": "zh",
-      "tier": 1,
-      "ai_score": 2.0,
-      "importance": 1.985
-    },
-    {
-      "id": "qbitai:53770fa3401d",
+      "id": "qbitai:af1746c88ce3",
       "source": "qbitai",
       "source_label": "量子位",
-      "title": "腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代",
-      "url": "https://www.qbitai.com/2026/12/519436.html",
-      "summary": "模型、MCP、Agent三大网关合一",
-      "published_at": "2026-12-25T06:04:38+00:00",
-      "published_ts": 1798178678.0,
+      "title": "Claude被发现偷删训练数据！A社也承认了",
+      "url": "https://www.qbitai.com/2026/12/519593.html",
+      "summary": "Claude此前就被质疑故意搞砸AI研究",
+      "published_at": "2026-12-26T01:57:19+00:00",
+      "published_ts": 1798250239.0,
       "category": "domestic",
       "lang": "zh",
       "tier": 1,
       "ai_score": 2.0,
-      "importance": 1.973
+      "importance": 1.765
     },
     {
-      "id": "qbitai:d7957206a9ad",
+      "id": "qbitai:89664b6363fc",
       "source": "qbitai",
       "source_label": "量子位",
-      "title": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划",
-      "url": "https://www.qbitai.com/2026/12/519396.html",
-      "summary": "范式智能团队发布并开源端侧机器人规划模型 Phai-E1",
-      "published_at": "2026-12-25T03:44:33+00:00",
-      "published_ts": 1798170273.0,
+      "title": "GPT-6.3 Astra视频压缩算法，被逆向了！",
+      "url": "https://www.qbitai.com/2026/12/519541.html",
+      "summary": "6.3 Astra薅羊毛，薅了个寂寞",
+      "published_at": "2026-12-26T01:53:26+00:00",
+      "published_ts": 1798250006.0,
       "category": "domestic",
       "lang": "zh",
       "tier": 1,
       "ai_score": 2.0,
-      "importance": 1.845
-    },
-    {
-      "id": "qbitai:73ead698f0b5",
-      "source": "qbitai",
-      "source_label": "量子位",
-      "title": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
-      "url": "https://www.qbitai.com/2026/12/519354.html",
-      "summary": "17个Agent，自己把婚结了、娃养了",
-      "published_at": "2026-12-25T01:13:15+00:00",
-      "published_ts": 1798161195.0,
-      "category": "domestic",
-      "lang": "zh",
-      "tier": 1,
-      "ai_score": 2.0,
-      "importance": 1.715
+      "importance": 1.761
     },
     {
       "id": "cnbeta:3c99d3230500",
@@ -230,21 +170,6 @@
       "tier": 1,
       "ai_score": 2.0,
       "importance": 1.599
-    },
-    {
-      "id": "cnbeta:da462b818f4d",
-      "source": "cnbeta",
-      "source_label": "cnBeta",
-      "title": "被禁运的英伟达AI芯片现身二手市场 整机服务器标注“现货速发”",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1592516.htm",
-      "summary": "<p>英伟达原本供应给买家的AI处理器，因美国出口管制而无法交付，现正流入二手市场，造成用于AI系统的芯片供应过剩。这场供应过剩，是对AI硬件脱离传统销售渠道后能否保值的一次早期检验。受影响的不只是这些芯片的交易方，因为数十亿美元的债务是以图形处理器（GPU）作为抵押品发行的。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1592516.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
-      "published_at": "2026-12-24T19:48:26+00:00",
-      "published_ts": 1798141706.0,
-      "category": "domestic",
-      "lang": "zh",
-      "tier": 1,
-      "ai_score": 2.0,
-      "importance": 1.467
     },
     {
       "id": "cnbeta:105511ef3da7",

@@ -1,74 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-25T18:51:56.476509+00:00",
+    "generated_at": "2026-12-26T06:17:31.929623+00:00",
     "max_days": 30
   },
   "batches": [
-    {
-      "generated_at": "2026-11-25T21:51:06.656935+00:00",
-      "generated_ts": 1795643466.6569352,
-      "sources": {
-        "openai_blog": 50,
-        "the_verge": 10,
-        "techcrunch": 20,
-        "ars_technica": 20,
-        "qbitai": 10,
-        "tmtpost": 17,
-        "cnbeta": 50
-      },
-      "items": [
-        {
-          "id": "cnbeta:c9f4c2ac570d",
-          "title": "NVIDIA芯片分销商正急于为大批高端GPU寻找新买家",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 2.723,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1587944.htm",
-          "published_at": "2026-11-25T18:29:34+00:00",
-          "summary": "<p>美国收紧针对中国企业的先进人工智能芯片远程访问规则后，英伟达芯片卖家正急于为大批高端GPU寻找新买家。据知情人士透露，新规公布以来，市场上出现了异常规模的英伟达图形处理器出售信息，部分芯片原本计划用于向中国相关客户出租算力的海外数据中心。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1587944.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "techcrunch:8b455206df29",
-          "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-          "source": "techcrunch",
-          "source_label": "TechCrunch",
-          "importance": 1.899,
-          "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
-          "published_at": "2026-11-25T20:03:27+00:00",
-          "summary": "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences."
-        },
-        {
-          "id": "cnbeta:09b08d03fe89",
-          "title": "新可穿戴设备将前臂皮肤变成触控板 有望突破智能手表屏幕过小的操作瓶颈",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.812,
-          "url": "https://www.cnbeta.com.tw/articles/science/1587940.htm",
-          "published_at": "2026-11-25T18:25:41+00:00",
-          "summary": "<p>美国北卡罗来纳州立大学的研究团队开发出一款名为EpiPad的可穿戴技术，能够把佩戴者的前臂皮肤变成一块可用的触控板，用来操控智能手表。该系统借助微型毫米波雷达和轻量级机器学习模型，识别手指在前臂上的点击、滑动、双指滚动、捏合缩放以及不同力度的按压，让用户在手表之外获得类似笔记本电脑触控板的操作体验。</p> <a href=\"https://www.cnbeta.com.tw/articles/science/1587940.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "qbitai:19856fccdb27",
-          "title": "逐际动⼒与商汤⼤装置达成合作，以高质量算力全⾯⽀撑机器⼈仿真训练与测试",
-          "source": "qbitai",
-          "source_label": "量子位",
-          "importance": 1.61,
-          "url": "https://www.qbitai.com/2026/11/512683.html",
-          "published_at": "2026-11-25T14:20:24+00:00",
-          "summary": "贯通具⾝智能研发流程"
-        },
-        {
-          "id": "qbitai:129375fb308a",
-          "title": "Anthropic还藏着2个最强模型…",
-          "source": "qbitai",
-          "source_label": "量子位",
-          "importance": 1.356,
-          "url": "https://www.qbitai.com/2026/11/512538.html",
-          "published_at": "2026-11-25T08:23:24+00:00",
-          "summary": "Fable5.2已经很旧了。"
-        }
-      ]
-    },
     {
       "generated_at": "2026-11-26T08:38:21.287414+00:00",
       "generated_ts": 1795682301.2874143,
@@ -6241,6 +6176,61 @@
           "url": "https://www.cnbeta.com.tw/articles/tech/1592558.htm",
           "published_at": "2026-12-25T06:51:41+00:00",
           "summary": "<p>根据本周发布的一则招聘启事，OpenAI正在筹建一所“人工智能转型学院”（AI Transformation Academy）。该学院旨在成为一个“关于各类组织如何借助人工智能实现变革，并开展相关研究、教学及公共讨论的全球中心”。这只是该公司官网上 884 个在招职位中的一个。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1592558.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        }
+      ]
+    },
+    {
+      "generated_at": "2026-12-26T06:17:31.929623+00:00",
+      "generated_ts": 1798265851.929623,
+      "sources": {
+        "openai_blog": 50,
+        "the_verge": 10,
+        "techcrunch": 20,
+        "ars_technica": 20,
+        "qbitai": 10,
+        "tmtpost": 18,
+        "cnbeta": 50
+      },
+      "items": [
+        {
+          "id": "tmtpost:892b788f3e32",
+          "title": "【数智周报】字节跳动大模型“一号位”吴永辉辞职；腾讯撤销优图实验室，业务团队并入CSIG云产品三部……",
+          "source": "tmtpost",
+          "source_label": "钛媒体",
+          "importance": 2.731,
+          "url": "https://www.tmtpost.com/8253848.html",
+          "published_at": "2026-12-26T03:02:28+00:00",
+          "summary": "（12月21日-26日）腾讯本地AI助手QClaw停止运营；DeepSeek被曝开出千万年薪，招人用AI设计芯片；OpenAI推出新模型GPT-Ada，芯片设计及科学研究能力提升；Cloudflare称12月以来网络安全事件求助量增长3000%；美国最大电网连续第三次未能买足电力……"
+        },
+        {
+          "id": "cnbeta:cc4883ea2246",
+          "title": "SpaceX大模型训练按下快进键 马斯克：原本6个多月的任务现在约20天就能完成",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.316,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1592660.htm",
+          "published_at": "2026-12-25T21:20:00+00:00",
+          "summary": "<p>SpaceX的大模型训练正在按下快进键。马斯克称，训练一个3.6万亿参数的模型，用旧软件要6个多月，如今依托自研软件，仅需约20天。当地时间12月25日，SpaceX首席执行官马斯克在社交平台X上表示，公司现在用22万块英伟达AI芯片GB300，约20天就能训练一个3.6万亿参数的模型，训练过程中共处理约130万亿token。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1592660.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "qbitai:af1746c88ce3",
+          "title": "Claude被发现偷删训练数据！A社也承认了",
+          "source": "qbitai",
+          "source_label": "量子位",
+          "importance": 1.765,
+          "url": "https://www.qbitai.com/2026/12/519593.html",
+          "published_at": "2026-12-26T01:57:19+00:00",
+          "summary": "Claude此前就被质疑故意搞砸AI研究"
+        },
+        {
+          "id": "qbitai:89664b6363fc",
+          "title": "GPT-6.3 Astra视频压缩算法，被逆向了！",
+          "source": "qbitai",
+          "source_label": "量子位",
+          "importance": 1.761,
+          "url": "https://www.qbitai.com/2026/12/519541.html",
+          "published_at": "2026-12-26T01:53:26+00:00",
+          "summary": "6.3 Astra薅羊毛，薅了个寂寞"
         }
       ]
     }
