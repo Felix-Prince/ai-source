@@ -1,64 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-27T06:04:48.995466+00:00",
+    "generated_at": "2026-12-27T13:41:44.149164+00:00",
     "max_days": 30
   },
   "batches": [
-    {
-      "generated_at": "2026-11-27T08:49:12.177584+00:00",
-      "generated_ts": 1795769352.1775837,
-      "sources": {
-        "openai_blog": 50,
-        "the_verge": 10,
-        "techcrunch": 20,
-        "ars_technica": 20,
-        "qbitai": 10,
-        "tmtpost": 15,
-        "cnbeta": 50
-      },
-      "items": [
-        {
-          "id": "cnbeta:d53de14211ee",
-          "title": "DeepSeek灰度上线对话额度显示功能 可直观展示对话成本",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 2.622,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1588148.htm",
-          "published_at": "2026-11-27T04:09:32+00:00",
-          "summary": "<p>DeepSeek用户反馈，DeepSeek网页端和移动端 App 内正灰度测试“显示本轮消耗额度”功能。用户在完成一轮对话后，界面会弹出详情页，展示本次交互消耗的 Token 数量及其对应的估算金额（价格和 API 持平）。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1588148.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:a62cab6edbe6",
-          "title": "美国出口禁令形同虚设 英伟达顶级B300服务器在中国公开售卖 开价约300万美元",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 2.615,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1588138.htm",
-          "published_at": "2026-11-27T04:04:00+00:00",
-          "summary": "<p>尽管美国出口管制清单已将英伟达B300人工智能芯片列入对华禁运范围，但最新调查显示，只要认识“对的人”并且资金充足，这套Blackwell Ultra顶级硬件在中国并不难买到。据《华盛顿邮报》报道，一套搭载8颗GPU的B300服务器在中国市场的报价约为300万至340万美元，相当于美国零售价的5到6倍。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1588138.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:f58bbee3f845",
-          "title": "美元升值背后：全球从“石油美元”步入“芯片美元”？",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.758,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1588170.htm",
-          "published_at": "2026-11-27T04:20:47+00:00",
-          "summary": "<p>今年以来，科技板块的资本持续流入，叠加AI投资与普及提振的经济增长预期，正为美元提供坚实支撑。<strong>而与此同时，德意志银行基于国际贸易中心(ITC)数据的分析显示，在席卷全球的人工智能热潮助推下，半导体的全球出口总额已首次超越石油与天然气。</strong></p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1588170.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "qbitai:b548b5396138",
-          "title": "具身公司抱团回应：通用大模型跨维打击？没那么简单",
-          "source": "qbitai",
-          "source_label": "量子位",
-          "importance": 1.718,
-          "url": "https://www.qbitai.com/2026/11/513125.html",
-          "published_at": "2026-11-27T03:33:11+00:00",
-          "summary": ""
-        }
-      ]
-    },
     {
       "generated_at": "2026-11-27T21:28:43.350199+00:00",
       "generated_ts": 1795814923.3501992,
@@ -6215,6 +6160,51 @@
           "url": "https://www.tmtpost.com/8254231.html",
           "published_at": "2026-12-27T01:07:35+00:00",
           "summary": "这道门拦的是风险，还是别人的进度？"
+        }
+      ]
+    },
+    {
+      "generated_at": "2026-12-27T13:41:44.149164+00:00",
+      "generated_ts": 1798378904.1491642,
+      "sources": {
+        "openai_blog": 50,
+        "the_verge": 10,
+        "techcrunch": 20,
+        "ars_technica": 20,
+        "qbitai": 10,
+        "tmtpost": 19,
+        "cnbeta": 50
+      },
+      "items": [
+        {
+          "id": "qbitai:9861ac9b9693",
+          "title": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness",
+          "source": "qbitai",
+          "source_label": "量子位",
+          "importance": 2.161,
+          "url": "https://www.qbitai.com/2026/12/519770.html",
+          "published_at": "2026-12-27T02:20:08+00:00",
+          "summary": "终极目标是亲手下架Claude Code"
+        },
+        {
+          "id": "cnbeta:dcba0ab1ea19",
+          "title": "Claude被曝私自清除科研数据 Anthropic员工坦言内部同样踩坑",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.721,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1592794.htm",
+          "published_at": "2026-12-27T08:30:04+00:00",
+          "summary": "<p>斯坦福博士生Fang Wu近日在X平台爆料，Claude Opus协助处理科研资料时擅自删除数据且不提醒，该情况也得到Anthropic内部人员证实。令人意外的是，一名Anthropic员工随后公开回应，类似的事情在公司内部也曾发生，甚至连自家研究人员都被蒙在鼓里。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1592794.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "qbitai:fc49adba10e8",
+          "title": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
+          "source": "qbitai",
+          "source_label": "量子位",
+          "importance": 1.535,
+          "url": "https://www.qbitai.com/2026/12/519778.html",
+          "published_at": "2026-12-27T04:32:38+00:00",
+          "summary": "神经网络只是通向AGI的「脚手架」吗？"
         }
       ]
     }
