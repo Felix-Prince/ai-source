@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T22:07:07.534833+00:00",
+    "generated_at": "2026-12-27T06:04:48.995466+00:00",
     "max_days": 30
   },
   "batches": [
@@ -6192,6 +6192,31 @@
         "cnbeta": 50
       },
       "items": []
+    },
+    {
+      "generated_at": "2026-12-27T06:04:48.995466+00:00",
+      "generated_ts": 1798351488.9954655,
+      "sources": {
+        "openai_blog": 50,
+        "the_verge": 10,
+        "techcrunch": 20,
+        "ars_technica": 20,
+        "qbitai": 10,
+        "tmtpost": 14,
+        "cnbeta": 50
+      },
+      "items": [
+        {
+          "id": "tmtpost:e2397b7dcff2",
+          "title": "AI门禁悖论：Anthropic 锁了预训练，自家 AI 却做了 26% 研发",
+          "source": "tmtpost",
+          "source_label": "钛媒体",
+          "importance": 1.733,
+          "url": "https://www.tmtpost.com/8254231.html",
+          "published_at": "2026-12-27T01:07:35+00:00",
+          "summary": "这道门拦的是风险，还是别人的进度？"
+        }
+      ]
     }
   ]
 }

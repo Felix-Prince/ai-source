@@ -1,26 +1,11 @@
 {
   "meta": {
-    "generated_at": "2026-12-26T22:07:07.534833+00:00",
-    "generated_ts": 1798322827.5348327,
+    "generated_at": "2026-12-27T06:04:48.995466+00:00",
+    "generated_ts": 1798351488.9954655,
     "window_hours": 24.0,
-    "total": 9
+    "total": 7
   },
   "items": [
-    {
-      "id": "tmtpost:892b788f3e32",
-      "source": "tmtpost",
-      "source_label": "钛媒体",
-      "title": "【数智周报】字节跳动大模型“一号位”吴永辉辞职；腾讯撤销优图实验室，业务团队并入CSIG云产品三部……",
-      "url": "https://www.tmtpost.com/8253848.html",
-      "summary": "（12月21日-26日）腾讯本地AI助手QClaw停止运营；DeepSeek被曝开出千万年薪，招人用AI设计芯片；OpenAI推出新模型GPT-Ada，芯片设计及科学研究能力提升；Cloudflare称12月以来网络安全事件求助量增长3000%；美国最大电网连续第三次未能买足电力……",
-      "published_at": "2026-12-26T03:02:28+00:00",
-      "published_ts": 1798254148.0,
-      "category": "domestic",
-      "lang": "zh",
-      "tier": 1,
-      "ai_score": 3.0,
-      "importance": 2.731
-    },
     {
       "id": "cnbeta:0b0606a7b344",
       "source": "cnbeta",
@@ -112,34 +97,19 @@
       "importance": 1.968
     },
     {
-      "id": "qbitai:af1746c88ce3",
-      "source": "qbitai",
-      "source_label": "量子位",
-      "title": "Claude被发现偷删训练数据！A社也承认了",
-      "url": "https://www.qbitai.com/2026/12/519593.html",
-      "summary": "Claude此前就被质疑故意搞砸AI研究",
-      "published_at": "2026-12-26T01:57:19+00:00",
-      "published_ts": 1798250239.0,
+      "id": "tmtpost:e2397b7dcff2",
+      "source": "tmtpost",
+      "source_label": "钛媒体",
+      "title": "AI门禁悖论：Anthropic 锁了预训练，自家 AI 却做了 26% 研发",
+      "url": "https://www.tmtpost.com/8254231.html",
+      "summary": "这道门拦的是风险，还是别人的进度？",
+      "published_at": "2026-12-27T01:07:35+00:00",
+      "published_ts": 1798333655.0,
       "category": "domestic",
       "lang": "zh",
       "tier": 1,
       "ai_score": 2.0,
-      "importance": 1.765
-    },
-    {
-      "id": "qbitai:89664b6363fc",
-      "source": "qbitai",
-      "source_label": "量子位",
-      "title": "GPT-6.3 Astra视频压缩算法，被逆向了！",
-      "url": "https://www.qbitai.com/2026/12/519541.html",
-      "summary": "6.3 Astra薅羊毛，薅了个寂寞",
-      "published_at": "2026-12-26T01:53:26+00:00",
-      "published_ts": 1798250006.0,
-      "category": "domestic",
-      "lang": "zh",
-      "tier": 1,
-      "ai_score": 2.0,
-      "importance": 1.761
+      "importance": 1.733
     }
   ]
 }
