@@ -1,11 +1,26 @@
 {
   "meta": {
-    "generated_at": "2026-12-27T13:41:44.149164+00:00",
-    "generated_ts": 1798378904.1491642,
+    "generated_at": "2026-12-27T22:30:30.415776+00:00",
+    "generated_ts": 1798410630.4157765,
     "window_hours": 24.0,
-    "total": 4
+    "total": 6
   },
   "items": [
+    {
+      "id": "cnbeta:767cff25eac3",
+      "source": "cnbeta",
+      "source_label": "cnBeta",
+      "title": "​黄仁勋：NVIDIA将成为“前沿AI模型公司”",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1592814.htm",
+      "summary": "<p>为英伟达芯片所驱动的AI训练与运行提供算力的这家公司，如今打算在AI模型的最前沿同样一争高下。英伟达首席执行官黄仁勋表示，公司将打造性能接近最强通用模型的开放模型，再由合作伙伴针对专门领域继续训练。这一计划将使英伟达在运行于其硬件之上的软件领域扮演更大角色，与此同时，公司也在调整对芯片本身的管控方式。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1592814.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "published_at": "2026-12-27T17:21:47+00:00",
+      "published_ts": 1798392107.0,
+      "category": "domestic",
+      "lang": "zh",
+      "tier": 1,
+      "ai_score": 3.0,
+      "importance": 2.586
+    },
     {
       "id": "qbitai:9861ac9b9693",
       "source": "qbitai",
@@ -20,6 +35,21 @@
       "tier": 1,
       "ai_score": 3.0,
       "importance": 2.161
+    },
+    {
+      "id": "cnbeta:a0f53860da0d",
+      "source": "cnbeta",
+      "source_label": "cnBeta",
+      "title": "Google为Gemini新增密码分析防护措施 防止AI破解加密系统",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1592822.htm",
+      "summary": "<p>本月早些时候，美国国家安全局（NSA）发布紧急公告，要求各机构和组织加快向后量子密码学（PQC）过渡。这份公告发布的背景是，多家领先的人工智能公司私下披露了近期的一些发现，这些发现会影响目前正在使用的密码系统的安全性。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1592822.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "published_at": "2026-12-27T18:28:52+00:00",
+      "published_ts": 1798396132.0,
+      "category": "domestic",
+      "lang": "zh",
+      "tier": 1,
+      "ai_score": 2.0,
+      "importance": 1.78
     },
     {
       "id": "tmtpost:e2397b7dcff2",
