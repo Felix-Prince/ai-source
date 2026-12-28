@@ -1,11 +1,26 @@
 {
   "meta": {
-    "generated_at": "2026-12-28T07:01:09.772991+00:00",
-    "generated_ts": 1798441269.7729914,
+    "generated_at": "2026-12-28T22:45:52.457925+00:00",
+    "generated_ts": 1798497952.4579246,
     "window_hours": 24.0,
-    "total": 12
+    "total": 21
   },
   "items": [
+    {
+      "id": "techcrunch:193212501776",
+      "source": "techcrunch",
+      "source_label": "TechCrunch",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+      "published_at": "2026-12-28T20:33:01+00:00",
+      "published_ts": 1798489981.0,
+      "category": "international",
+      "lang": "en",
+      "tier": 1,
+      "ai_score": 3.0,
+      "importance": 2.814
+    },
     {
       "id": "cnbeta:f6cfe337d27a",
       "source": "cnbeta",
@@ -82,19 +97,34 @@
       "importance": 2.601
     },
     {
-      "id": "cnbeta:767cff25eac3",
+      "id": "cnbeta:e41337544c42",
       "source": "cnbeta",
       "source_label": "cnBeta",
-      "title": "​黄仁勋：NVIDIA将成为“前沿AI模型公司”",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1592814.htm",
-      "summary": "<p>为英伟达芯片所驱动的AI训练与运行提供算力的这家公司，如今打算在AI模型的最前沿同样一争高下。英伟达首席执行官黄仁勋表示，公司将打造性能接近最强通用模型的开放模型，再由合作伙伴针对专门领域继续训练。这一计划将使英伟达在运行于其硬件之上的软件领域扮演更大角色，与此同时，公司也在调整对芯片本身的管控方式。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1592814.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
-      "published_at": "2026-12-27T17:21:47+00:00",
-      "published_ts": 1798392107.0,
+      "title": "Modder解锁英伟达RTX 40系显卡被屏蔽的CUDA核心 RTX 4090可多出512个",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1592982.htm",
+      "summary": "<p>一个最初致力于解除英伟达消费级“Ada Lovelace”架构GeForce RTX 40系列显卡AI算力限制的社区项目，如今已发展成能够解锁被禁用CUDA核心的工具。近期有报道称，由于nv-uefi-unlocker现在可以启用RTX 40系列GPU上原本被关闭的流式多处理器（SM），消费者等于获得了一次“免费”的CUDA核心升级。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1592982.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "published_at": "2026-12-28T16:55:58+00:00",
+      "published_ts": 1798476958.0,
       "category": "domestic",
       "lang": "zh",
       "tier": 1,
       "ai_score": 3.0,
-      "importance": 2.586
+      "importance": 2.535
+    },
+    {
+      "id": "cnbeta:852870978a3c",
+      "source": "cnbeta",
+      "source_label": "cnBeta",
+      "title": "前白宫AI主管炮轰Anthropic：最危险的AI公司 建议政府出手监管",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1592952.htm",
+      "summary": "<p>前美国白宫AI 与加密货币事务负责人David Sackss日前再次将矛头指向Claude模型开发商Anthropic，<strong>称其为最危险的AI公司，并呼吁政府对其进行监管</strong>。Sacks目前担任美国总统科学技术咨询委员会（PCAST）共同主席，同时也是风险投资公司Craft Ventures的创始人及投资人。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1592952.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "published_at": "2026-12-28T13:24:56+00:00",
+      "published_ts": 1798464296.0,
+      "category": "domestic",
+      "lang": "zh",
+      "tier": 1,
+      "ai_score": 3.0,
+      "importance": 2.29
     },
     {
       "id": "tmtpost:ee5ca451e730",
@@ -112,6 +142,21 @@
       "importance": 1.9
     },
     {
+      "id": "cnbeta:5bdc648a7651",
+      "source": "cnbeta",
+      "source_label": "cnBeta",
+      "title": "OpenAI为Codex Cloud上线iPhone应用实时预览 手机上实现原型开发",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1593002.htm",
+      "summary": "<p>OpenAI 近日为 Codex Cloud 新增 iPhone 和 iPad 应用的实时预览功能。用户现在可以直接在 iPhone 上的 ChatGPT 中描述想要的应用，实时试用，并要求修改，全程不需要接触 Mac。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593002.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "published_at": "2026-12-28T20:02:10+00:00",
+      "published_ts": 1798488130.0,
+      "category": "domestic",
+      "lang": "zh",
+      "tier": 1,
+      "ai_score": 2.0,
+      "importance": 1.848
+    },
+    {
       "id": "tmtpost:8e86b716deb6",
       "source": "tmtpost",
       "source_label": "钛媒体",
@@ -125,21 +170,6 @@
       "tier": 1,
       "ai_score": 2.0,
       "importance": 1.793
-    },
-    {
-      "id": "cnbeta:a0f53860da0d",
-      "source": "cnbeta",
-      "source_label": "cnBeta",
-      "title": "Google为Gemini新增密码分析防护措施 防止AI破解加密系统",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1592822.htm",
-      "summary": "<p>本月早些时候，美国国家安全局（NSA）发布紧急公告，要求各机构和组织加快向后量子密码学（PQC）过渡。这份公告发布的背景是，多家领先的人工智能公司私下披露了近期的一些发现，这些发现会影响目前正在使用的密码系统的安全性。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1592822.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
-      "published_at": "2026-12-27T18:28:52+00:00",
-      "published_ts": 1798396132.0,
-      "category": "domestic",
-      "lang": "zh",
-      "tier": 1,
-      "ai_score": 2.0,
-      "importance": 1.78
     },
     {
       "id": "cnbeta:98d4da823289",
@@ -172,19 +202,124 @@
       "importance": 1.75
     },
     {
-      "id": "cnbeta:dcba0ab1ea19",
+      "id": "cnbeta:cfafde75de08",
       "source": "cnbeta",
       "source_label": "cnBeta",
-      "title": "Claude被曝私自清除科研数据 Anthropic员工坦言内部同样踩坑",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1592794.htm",
-      "summary": "<p>斯坦福博士生Fang Wu近日在X平台爆料，Claude Opus协助处理科研资料时擅自删除数据且不提醒，该情况也得到Anthropic内部人员证实。令人意外的是，一名Anthropic员工随后公开回应，类似的事情在公司内部也曾发生，甚至连自家研究人员都被蒙在鼓里。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1592794.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
-      "published_at": "2026-12-27T08:30:04+00:00",
-      "published_ts": 1798360204.0,
+      "title": "开源项目gpucc让RTX 3090仅用567毫秒编译146万行Linux内核代码",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1592992.htm",
+      "summary": "<p>如今显卡越来越多地被用于游戏和人工智能之外的工作负载，但软件编译基本上仍由 CPU 完成。一个名为 gpucc 的开源项目试图改变这一局面。该项目在发布于2020年、已上市六年的英伟达 GeForce RTX 3090 上，展示了很高的 C 语言编译速度，开发者报告的测试结果显示，其编译速度最高可达传统 CPU 编译器的 61 倍。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1592992.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "published_at": "2026-12-28T17:07:27+00:00",
+      "published_ts": 1798477647.0,
       "category": "domestic",
       "lang": "zh",
       "tier": 1,
       "ai_score": 2.0,
-      "importance": 1.721
+      "importance": 1.699
+    },
+    {
+      "id": "qbitai:1cf506c86774",
+      "source": "qbitai",
+      "source_label": "量子位",
+      "title": "20%任务吃掉80%Token预算！大模型算账指南来了",
+      "url": "https://www.qbitai.com/2026/12/519889.html",
+      "summary": "Token用量暴涨不等于业务增长。腾讯云《企业级Token治理实践指南》拆解企业AI消耗来源，探讨如何按任务算账、兼顾成本与业务效果。",
+      "published_at": "2026-12-28T02:58:09+00:00",
+      "published_ts": 1798426689.0,
+      "category": "domestic",
+      "lang": "zh",
+      "tier": 1,
+      "ai_score": 3.0,
+      "importance": 1.694
+    },
+    {
+      "id": "cnbeta:f907bd062834",
+      "source": "cnbeta",
+      "source_label": "cnBeta",
+      "title": "SK Hynix探索将3D DRAM直接堆叠于计算芯片之上 HBM后继技术浮出水面",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1592980.htm",
+      "summary": "<p>SK hynix 已开发出高带宽内存（HBM）技术的后继方案。这项被称为 sHBM 的新技术是把垂直堆叠的3D DRAM直接放置在GPU等传统计算芯片之上，并通过数以千计的引脚互连，以尽可能提升带宽。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1592980.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "published_at": "2026-12-28T16:54:47+00:00",
+      "published_ts": 1798476887.0,
+      "category": "domestic",
+      "lang": "zh",
+      "tier": 1,
+      "ai_score": 2.0,
+      "importance": 1.689
+    },
+    {
+      "id": "cnbeta:eb6dea7c41bb",
+      "source": "cnbeta",
+      "source_label": "cnBeta",
+      "title": "2026年互联网最危险人物：奥特曼达里奥上榜，还有“你”",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1592970.htm",
+      "summary": "<p>12月28日，美国科技媒体《连线》（WIRED）公布了2026年度互联网最危险人物榜单。<strong>OpenAI CEO萨姆·奥特曼（Sam Altman）、Anthropic CEO达里奥·阿莫迪（Dario Amodei）、甲骨文创始人拉里·埃里森父子等人均榜上有名。</strong></p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1592970.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "published_at": "2026-12-28T15:00:33+00:00",
+      "published_ts": 1798470033.0,
+      "category": "domestic",
+      "lang": "zh",
+      "tier": 1,
+      "ai_score": 2.0,
+      "importance": 1.599
+    },
+    {
+      "id": "cnbeta:4900e8cde02d",
+      "source": "cnbeta",
+      "source_label": "cnBeta",
+      "title": "AI巨头高薪招聘数据中心社区事务经理 Anthropic年薪最高29.5万美元",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1592968.htm",
+      "summary": "<p>据《商业内幕》报道，<strong>随着美国各地居民对AI数据中心建设的反对声音增多，Anthropic、OpenAI、Meta、谷歌、亚马逊和微软等科技巨头正在招聘专门负责社区沟通的人员，部分岗位开出的年薪超过20万美元。</strong></p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1592968.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "published_at": "2026-12-28T14:55:55+00:00",
+      "published_ts": 1798469755.0,
+      "category": "domestic",
+      "lang": "zh",
+      "tier": 1,
+      "ai_score": 2.0,
+      "importance": 1.595
+    },
+    {
+      "id": "tmtpost:f908300de850",
+      "source": "tmtpost",
+      "source_label": "钛媒体",
+      "title": "十个月增至9倍，Anthropic背了9009亿美元算力账",
+      "url": "https://www.tmtpost.com/8254939.html",
+      "summary": "随着西方圣诞节到来，预示着一年一度的年终盘点季正式拉开帷幕。",
+      "published_at": "2026-12-28T11:40:33+00:00",
+      "published_ts": 1798458033.0,
+      "category": "domestic",
+      "lang": "zh",
+      "tier": 1,
+      "ai_score": 2.0,
+      "importance": 1.452
+    },
+    {
+      "id": "cnbeta:58f9e3fcf6e8",
+      "source": "cnbeta",
+      "source_label": "cnBeta",
+      "title": "Claude桌面版被曝内置“Umber Finch”设备检测模块 Anthropic称系针对滥用的测试",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1592938.htm",
+      "summary": "<p>Anthropic 旗下 Claude Code 团队成员 Addy Osmani 已确认，Claude 桌面版确实内置了一个名为 Umber Finch 的设备检测模块。该模块此前在网络上引发争议，部分用户甚至将其称为恶意软件。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1592938.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "published_at": "2026-12-28T08:18:22+00:00",
+      "published_ts": 1798445902.0,
+      "category": "domestic",
+      "lang": "zh",
+      "tier": 1,
+      "ai_score": 2.0,
+      "importance": 1.317
+    },
+    {
+      "id": "cnbeta:ecd025ee45e2",
+      "source": "cnbeta",
+      "source_label": "cnBeta",
+      "title": "OpenAI坎坷的IPO之路：冲击万亿美元估值面临重重挑战",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1592910.htm",
+      "summary": "<p>OpenAI的投资者表示，如果公司希望明年实现估值超过1万亿美元的首次公开募股（IPO），就必须削减成本，并证明自己有能力将庞大的用户群转化为实际收入。今年，OpenAI在竞争中被Anthropic超越，后者也抢先于这个主要竞争对手登陆公开资本市场。这加剧了投资者对OpenAI自身IPO可行性的担忧，也使市场对其增长放缓的忧虑进一步升温。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1592910.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "published_at": "2026-12-28T08:00:01+00:00",
+      "published_ts": 1798444801.0,
+      "category": "domestic",
+      "lang": "zh",
+      "tier": 1,
+      "ai_score": 2.0,
+      "importance": 1.306
     }
   ]
 }
