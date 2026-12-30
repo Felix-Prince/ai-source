@@ -1,44 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-29T20:12:08.421776+00:00",
+    "generated_at": "2026-12-30T06:53:10.536640+00:00",
     "max_days": 30
   },
   "batches": [
-    {
-      "generated_at": "2026-11-29T20:42:47.140446+00:00",
-      "generated_ts": 1795984967.140446,
-      "sources": {
-        "openai_blog": 50,
-        "the_verge": 10,
-        "techcrunch": 20,
-        "ars_technica": 20,
-        "qbitai": 10,
-        "tmtpost": 17,
-        "cnbeta": 50
-      },
-      "items": [
-        {
-          "id": "cnbeta:68aabc0b6f6a",
-          "title": "Claude帮助R星 禁止AI复刻《GTA6》非官方PC版",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.578,
-          "url": "https://www.cnbeta.com.tw/articles/game/1588444.htm",
-          "published_at": "2026-11-29T12:30:14+00:00",
-          "summary": "<p>Anthropic近期悄然更新了Claude，限制对《GTA6》等现有游戏进行逆向工程。Tom’s Hardware披露，Claude Code新增了一条文本规则，禁止AI复刻某款已经存在的授权产品。与此同时，这款游戏的非官方PC移植竞赛仍在继续。</p> <a href=\"https://www.cnbeta.com.tw/articles/game/1588444.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "tmtpost:c0afd9754438",
-          "title": "具身智能的终局玩家，可能不是机器人公司",
-          "source": "tmtpost",
-          "source_label": "钛媒体",
-          "importance": 1.391,
-          "url": "https://www.tmtpost.com/8221832.html",
-          "published_at": "2026-11-29T08:08:39+00:00",
-          "summary": "五到十年内，具身智能出货量最大的公司大概率不是纯机器人公司，而是同时握有数据飞轮、量产能力和真实场景的车企；机器人创业公司更可能成为灵巧手、大模型与垂直场景的合作伙伴。"
-        }
-      ]
-    },
     {
       "generated_at": "2026-11-30T08:44:41.170964+00:00",
       "generated_ts": 1796028281.1709638,
@@ -6500,6 +6465,81 @@
           "url": "https://www.qbitai.com/2026/12/519988.html",
           "published_at": "2026-12-29T02:51:21+00:00",
           "summary": "“Agent一天，地上一年”"
+        }
+      ]
+    },
+    {
+      "generated_at": "2026-12-30T06:53:10.536640+00:00",
+      "generated_ts": 1798613590.5366397,
+      "sources": {
+        "openai_blog": 50,
+        "the_verge": 10,
+        "techcrunch": 20,
+        "ars_technica": 20,
+        "qbitai": 10,
+        "tmtpost": 19,
+        "cnbeta": 50
+      },
+      "items": [
+        {
+          "id": "cnbeta:a3a64648d831",
+          "title": "美国众议院将举行AI听证会 马斯克、奥尔特曼等五位CEO罕见同时作证",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.948,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1593240.htm",
+          "published_at": "2026-12-30T06:16:32+00:00",
+          "summary": "<p>包括OpenAI、Anthropic、Alphabet、Meta Platforms和SpaceX在内的五家科技及人工智能公司的首席执行官将于2月9日出席美国众议院听证会。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593240.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:1ad2c45de73f",
+          "title": "甲骨文拟借款高达160亿美元 用于采购OpenAI的“Jalapeño”芯片",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.917,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1593234.htm",
+          "published_at": "2026-12-30T05:54:38+00:00",
+          "summary": "<p>据两位知情人士透露，甲骨文（Oracle）已达成一项近160亿美元的融资安排，用于采购人工智能开发商OpenAI自主设计的数据中心芯片。这是OpenAI首次达成此类融资协议。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593234.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:fa8de53ade61",
+          "title": "科技巨头高薪招募“社区关系经理” 力图缓解数据中心周边居民不满",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.777,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1593212.htm",
+          "published_at": "2026-12-30T04:12:52+00:00",
+          "summary": "<p><strong>美国多家大型科技和人工智能企业近日纷纷开出六位数年薪，招聘专职的社区关系岗位人员，试图在全美针对数据中心的抗议不断升级之际，赢得当地居民的好感。</strong>发布此类招聘信息的公司包括Google、Meta、亚马逊、微软、OpenAI和Anthropic。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593212.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:9b0c2e7df6a6",
+          "title": "185项扫描、三大系统、全程不告知 Anthropic在Claude桌面端“偷看”了什么",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.862,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1593228.htm",
+          "published_at": "2026-12-30T04:24:29+00:00",
+          "summary": "<p>Anthropic在Claude桌面应用中内置的一款隐藏扫描器，<strong>可对用户及其电脑进行185项检测，覆盖Windows、Mac和Linux三大系统。公司已承认代码范围超出测试所需，</strong>但各项检测的实际调用和数据留存情况，外界目前无法确认。<br /></p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593228.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "tmtpost:b9a883170b4e",
+          "title": "原力灵机临界点签约共研，回应大模型冲击",
+          "source": "tmtpost",
+          "source_label": "钛媒体",
+          "importance": 1.837,
+          "url": "https://www.tmtpost.com/8257564.html",
+          "published_at": "2026-12-30T03:56:26+00:00",
+          "summary": "12月29日的签约仪式后，两位创始人用30多分钟回答了同一个问题，通用大模型冲到面前之后，模型加灵巧手的组合还剩多少空间。"
+        },
+        {
+          "id": "techcrunch:be9b665e7421",
+          "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+          "source": "techcrunch",
+          "source_label": "TechCrunch",
+          "importance": 1.611,
+          "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+          "published_at": "2026-12-29T23:23:56+00:00",
+          "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech."
         }
       ]
     }
