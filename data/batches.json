@@ -1,114 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-30T06:53:10.536640+00:00",
+    "generated_at": "2026-12-30T19:45:06.439290+00:00",
     "max_days": 30
   },
   "batches": [
-    {
-      "generated_at": "2026-11-30T08:44:41.170964+00:00",
-      "generated_ts": 1796028281.1709638,
-      "sources": {
-        "openai_blog": 50,
-        "the_verge": 10,
-        "techcrunch": 20,
-        "ars_technica": 20,
-        "qbitai": 10,
-        "tmtpost": 19,
-        "cnbeta": 50
-      },
-      "items": [
-        {
-          "id": "cnbeta:3d1edf267ffc",
-          "title": "英伟达支持的Sakana AI首席执行官：基础模型是人类历史上贬值最快的资产之一",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 2.943,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1588562.htm",
-          "published_at": "2026-11-30T08:04:49+00:00",
-          "summary": "<p>科技公司正斥资数十亿美元投入人工智能领域，但构建先进AI模型的成本可能不再像过去那样高昂。日本初创企业Sakana AI联合创始人兼首席执行官戴维·哈（David Ha）在接受采访时表示，基础模型的价值会迅速贬值，而人工智能技术的进步可能使从零开始训练模型的成本越来越低。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1588562.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:e878d1e024ee",
-          "title": "DeepSeek刷新纪录 中国大模型周调用量是海外模型9倍",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 2.821,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1588546.htm",
-          "published_at": "2026-11-30T06:36:53+00:00",
-          "summary": "<p>11月30日，大模型API聚合平台OpenRouter公布了最新一周的模型调用数据。从调用量排名前十的模型来看，中国大模型已连续31周超过美国，位居全球首位，最新一周的调用量约为美国模型的9倍。其中，DeepSeek旗下单款模型的周调用量达到100万亿Token，超过其余九款上榜模型的调用量之和，刷新平台历史纪录。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1588546.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:0b979eb9b955",
-          "title": "亚马逊自研芯片反超英伟达GB300 Trainium3推理利润率达到73.5%",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 2.804,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1588536.htm",
-          "published_at": "2026-11-30T06:24:33+00:00",
-          "summary": "<p>亚马逊自研AI加速器Trainium3在最新大模型推理测试中取得亮眼成绩。<strong>SemiAnalysis 11月27日公布的分析显示，在运行GLM-5.3模型时，Trainium3搭配vLLM推理框架的估算利润率达到73.5%，超过英伟达GB300搭配SGLang的53%。</strong></p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1588536.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "tmtpost:687533ccdacd",
-          "title": "DeepSeek把大模型成本账摊到聊天框里",
-          "source": "tmtpost",
-          "source_label": "钛媒体",
-          "importance": 2.608,
-          "url": "https://www.tmtpost.com/8220874.html",
-          "published_at": "2026-11-30T03:54:00+00:00",
-          "summary": "DeepSeek开始向C端用户展示对话算力成本账单。"
-        },
-        {
-          "id": "qbitai:8b2cf07c5ade",
-          "title": "中国电信天翼云与无问芯穹合资公司揭牌，以国产推理引擎夯实国产AI算力底座",
-          "source": "qbitai",
-          "source_label": "量子位",
-          "importance": 1.905,
-          "url": "https://www.qbitai.com/2026/11/513872.html",
-          "published_at": "2026-11-30T07:03:30+00:00",
-          "summary": "加速布局国产化推理服务新赛道"
-        },
-        {
-          "id": "cnbeta:176c76512b39",
-          "title": "马斯克再现大手笔，把德国百年机床厂买了",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.869,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1588534.htm",
-          "published_at": "2026-11-30T06:23:32+00:00",
-          "summary": "<p>当人形机器人玩家还在扎堆更新Demo视频、比拼大模型接入能力时，特斯拉悄悄完成了一笔看似“跨界”的产业布局。据德国联邦卡特尔局11月下旬公示信息，特斯拉已正式提交反垄断申报，计划收购德国精密机床制造商埃马克（EMAG）的核心机床业务资产。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1588534.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:7c7097bf053f",
-          "title": "Claude攻克黎曼猜想9天后 中国00后女生创办的AI公司再获新突破",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.865,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1588520.htm",
-          "published_at": "2026-11-30T06:19:11+00:00",
-          "summary": "<p>据MLQ.ai报道，AI数学初创公司Axiom周日宣布，在Anthropic数学家借助Claude证明黎曼猜想的基础上，该公司进一步证明了全实数域和CM数域相关的扩展黎曼假设，并找到了证明广义拉马努金-彼得松猜想的新路径。两项成果均采用形式化证明语言Lean完成，相关代码已在GitHub公开。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1588520.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:0045a9492d35",
-          "title": "亚马逊拟对外销售自研AI芯片 向英伟达发起挑战",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.86,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1588514.htm",
-          "published_at": "2026-11-30T06:13:47+00:00",
-          "summary": "<p>上个月亚马逊公司开始举行财报电话会议约10分钟后，首席执行官安迪·贾西明确说出了他和其他高管此前只曾暗示的一件事：这家云计算巨头正在开拓一项价值数百亿美元的业务，把自主研发的人工智能（AI）芯片卖给其他公司。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1588514.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        },
-        {
-          "id": "cnbeta:6983ff50445e",
-          "title": "AI攻破RSA-2048传闻震动科技和金融界 全球加密体系迎来危险信号",
-          "source": "cnbeta",
-          "source_label": "cnBeta",
-          "importance": 1.858,
-          "url": "https://www.cnbeta.com.tw/articles/tech/1588510.htm",
-          "published_at": "2026-11-30T06:11:17+00:00",
-          "summary": "<p>全球科技界和密码学界正被一则未经证实的消息搅动：一家前沿人工智能（AI）实验室可能已经攻破RSA-2048加密算法。这一算法被广泛应用于互联网通信、数字证书、身份认证及金融交易等领域，是现代信息安全体系的重要基础之一。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1588510.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
-        }
-      ]
-    },
     {
       "generated_at": "2026-12-01T02:41:40.869829+00:00",
       "generated_ts": 1796092900.8698287,
@@ -6540,6 +6435,151 @@
           "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
           "published_at": "2026-12-29T23:23:56+00:00",
           "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech."
+        }
+      ]
+    },
+    {
+      "generated_at": "2026-12-30T19:45:06.439290+00:00",
+      "generated_ts": 1798659906.4392898,
+      "sources": {
+        "openai_blog": 50,
+        "the_verge": 10,
+        "techcrunch": 20,
+        "ars_technica": 20,
+        "qbitai": 10,
+        "tmtpost": 17,
+        "cnbeta": 50
+      },
+      "items": [
+        {
+          "id": "cnbeta:3badf9366105",
+          "title": "马斯克旗下SpaceX被曝使用Anthropic模型训练Grok 相关人员访问权限被永久切断",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.796,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1593382.htm",
+          "published_at": "2026-12-30T17:19:10+00:00",
+          "summary": "<p>马斯克旗下 SpaceX 工程师秘密利用 Anthropic 的人工智能模型训练自家 Grok 聊天机器人，被 Anthropic 发现后，相关访问权限遭到切断。上月，马斯克旗下 SpaceX 与特斯拉的工程师收到通知：他们对 Anthropic 人工智能模型的使用权限将 “立即停用”。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593382.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:4aee0c5ce7f1",
+          "title": "AI用4分钟破解马航MH370之谜？真相令人失望",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.576,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1593380.htm",
+          "published_at": "2026-12-30T14:28:15+00:00",
+          "summary": "<p>12月30日，近日，一则有关OpenAI最新人工智能模型GPT-6.3 Astra仅用不到4分钟就推算出马航MH370航班坠毁位置的消息，在海外社交平台引发关注。然而，目前尚无可靠证据表明AI已经成功定位MH370，相关演示很可能只是一次模拟搜寻。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593380.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:adb2a3261976",
+          "title": "Anthropic称曾挫败与Google AI遭窃类似的入侵企图 未发现数据被盗",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.988,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1593406.htm",
+          "published_at": "2026-12-30T19:32:21+00:00",
+          "summary": "<p>一位知情人士周三透露，Anthropic 检测到并挫败了针对其系统的入侵企图，这些企图与Google周二披露的事件相似。该人士称，Anthropic 目前没有迹象显示有任何内容被窃取。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593406.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:82bb140a4d98",
+          "title": "马斯克：主动停用Anthropic模型 目前双方争端已解决",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.984,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1593402.htm",
+          "published_at": "2026-12-30T19:28:48+00:00",
+          "summary": "<p>针对《纽约时报》的报道，马斯克在X平台做出回应，称由于“受污染数据”存在争议，他近期曾短暂叫停SpaceX和特斯拉对Anthropic模型的使用。<br /></p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593402.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:464c4c110179",
+          "title": "黑客借《超级马力欧兄弟》漏洞在红白机的2KB内存中运行1.7KB神经网络",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.905,
+          "url": "https://www.cnbeta.com.tw/articles/game/1593398.htm",
+          "published_at": "2026-12-30T18:04:12+00:00",
+          "summary": "<p>多名黑客近日利用《超级马力欧兄弟》中的一个速通漏洞，把一个神经网络装进任天堂红白机（NES）仅有的2KB内存，并借此运行任意代码，其中包括一个近似《毁灭战士》（Doom）的画面。生成式AI模型和神经网络通常是需要数GB内存的复杂程序，但其基本原理可以在几乎任何规模的硬件上实现，这次实验就是一个例子。</p> <a href=\"https://www.cnbeta.com.tw/articles/game/1593398.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:45bde23f6696",
+          "title": "最朴实无华的黑客，偷走了Google最强模型的代码",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.884,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1593388.htm",
+          "published_at": "2026-12-30T17:41:14+00:00",
+          "summary": "<p>今年这个圣诞节，Google过得多少有点糟心……大伙还在蹲网传的 Gemini Neon 2，以为这会是谷Google歌给大家准备的圣诞惊喜。结果 Neon 2 的惊喜没等来，惊吓倒是先来了。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593388.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:85866df34cfc",
+          "title": "英伟达开发新一代旗舰大语言模型 参数量约为2万亿、2027年推出",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.681,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1593372.htm",
+          "published_at": "2026-12-30T13:44:44+00:00",
+          "summary": "<p>英伟达从事预训练研究的科学家George Grigorev透露，公司正在开发的新一代旗舰大语言模型Nemotron总参数量约为2万亿，激活参数量为1000亿。这款模型计划于2027年晚些时候推出，参数规格与英伟达12月1日公布的Nemotron 4 Ultra一致。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593372.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:95dc7d233eeb",
+          "title": "玩本地AI大模型要注意SSD寿命 一年可能就完蛋",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.677,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1593368.htm",
+          "published_at": "2026-12-30T13:39:18+00:00",
+          "summary": "<p>2026年不仅云端大模型能力大提升，可本地部署的AI大模型也一样出彩，27B/35B级别的性能就很强了，但是有个SSD寿命问题要要注意下。本地大模型部署通常需要大容量显存的显卡，但是今年有很多大模型优化之后在16GB及以下的显卡上都能跑，这里面就要涉及到KV Cache缓存了，简单来说就是把显存装不下的数据放到本地硬盘中，当前大部分都是SSD硬盘。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593368.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:e27b7dfa7ace",
+          "title": "微软AI负责人苏莱曼发布2027年预测：智能爆发、自我维持型AI智能体与劳动税改革",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.669,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1593356.htm",
+          "published_at": "2026-12-30T13:29:25+00:00",
+          "summary": "<p>2027年即将到来之际，微软AI业务负责人穆斯塔法·苏莱曼（Mustafa Suleyman）公布了他对未来一年人工智能发展的一系列预测。苏莱曼认为，递归式自我改进（RSI）将在2027年引发“智能爆发”。他表示，让研究人员退出研发环节的压力将是“压倒性的”，谁率先做到这一点，谁就会甩开其他竞争者。但他同时警告说，这种做法“非常危险”，自主的递归式自我改进必须受到监管，并且现在就需要协调一致地放慢步伐。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593356.htm\" target=\"_blank\"><strong>阅读全"
+        },
+        {
+          "id": "tmtpost:28f5653c0c09",
+          "title": "Anthropic 的道歉，难平Claude“偷窥”的争议",
+          "source": "tmtpost",
+          "source_label": "钛媒体",
+          "importance": 1.53,
+          "url": "https://www.tmtpost.com/8257122.html",
+          "published_at": "2026-12-30T10:28:36+00:00",
+          "summary": "用户眼下能做的，是打开客户端核对发布通道对应的版本号，确认是否更新到移除相关代码的那一版；在工作电脑上登录个人账号的人，尤其值得核一遍。"
+        },
+        {
+          "id": "cnbeta:4dac4e6422a3",
+          "title": "中国国台办指责台湾迎合美国芯片出口管制法案“背弃自身利益”",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.489,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1593326.htm",
+          "published_at": "2026-12-30T09:32:34+00:00",
+          "summary": "<p>中国国台办发言人朱凤莲12月30日(周三)表示，美国出台旨在限制中国大陆获取先进人工智能芯片的出口管制法案，将“不可避免”地对台湾半导体供应链造成影响。她指责台湾方面为迎合该法案背弃自身利益。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593326.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:6b6b8afee929",
+          "title": "AI前景疑虑加深 三星电子股价创26年来最大季度跌幅",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.483,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1593320.htm",
+          "published_at": "2026-12-30T09:24:16+00:00",
+          "summary": "<p>随着市场对人工智能（AI）的投资情绪恶化，存储芯片利润前景蒙上阴影，三星电子股价创下2000年以来最差季度表现。周三是首尔股市今年最后一个交易日，三星电子股价下跌2.8%，使其本季度累计跌幅达到34%。竞争对手SK海力士当日下跌2.9%，季度累计跌幅创下2008年以来最大。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593320.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "qbitai:998de4d5cfa3",
+          "title": "阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一",
+          "source": "qbitai",
+          "source_label": "量子位",
+          "importance": 1.349,
+          "url": "https://www.qbitai.com/2026/12/520085.html",
+          "published_at": "2026-12-30T06:06:28+00:00",
+          "summary": "12月30日，阿里发布全新一代语音模型Qwen-Audio-4系列"
         }
       ]
     }
