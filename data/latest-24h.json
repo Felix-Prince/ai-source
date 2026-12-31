@@ -1,41 +1,11 @@
 {
   "meta": {
-    "generated_at": "2026-12-30T19:45:06.439290+00:00",
-    "generated_ts": 1798659906.4392898,
+    "generated_at": "2026-12-31T06:55:19.761131+00:00",
+    "generated_ts": 1798700119.7611308,
     "window_hours": 24.0,
-    "total": 19
+    "total": 20
   },
   "items": [
-    {
-      "id": "cnbeta:a3a64648d831",
-      "source": "cnbeta",
-      "source_label": "cnBeta",
-      "title": "美国众议院将举行AI听证会 马斯克、奥尔特曼等五位CEO罕见同时作证",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1593240.htm",
-      "summary": "<p>包括OpenAI、Anthropic、Alphabet、Meta Platforms和SpaceX在内的五家科技及人工智能公司的首席执行官将于2月9日出席美国众议院听证会。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593240.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
-      "published_at": "2026-12-30T06:16:32+00:00",
-      "published_ts": 1798611392.0,
-      "category": "domestic",
-      "lang": "zh",
-      "tier": 1,
-      "ai_score": 3.0,
-      "importance": 2.948
-    },
-    {
-      "id": "cnbeta:1ad2c45de73f",
-      "source": "cnbeta",
-      "source_label": "cnBeta",
-      "title": "甲骨文拟借款高达160亿美元 用于采购OpenAI的“Jalapeño”芯片",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1593234.htm",
-      "summary": "<p>据两位知情人士透露，甲骨文（Oracle）已达成一项近160亿美元的融资安排，用于采购人工智能开发商OpenAI自主设计的数据中心芯片。这是OpenAI首次达成此类融资协议。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593234.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
-      "published_at": "2026-12-30T05:54:38+00:00",
-      "published_ts": 1798610078.0,
-      "category": "domestic",
-      "lang": "zh",
-      "tier": 1,
-      "ai_score": 3.0,
-      "importance": 2.917
-    },
     {
       "id": "cnbeta:3badf9366105",
       "source": "cnbeta",
@@ -52,19 +22,19 @@
       "importance": 2.796
     },
     {
-      "id": "cnbeta:fa8de53ade61",
-      "source": "cnbeta",
-      "source_label": "cnBeta",
-      "title": "科技巨头高薪招募“社区关系经理” 力图缓解数据中心周边居民不满",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1593212.htm",
-      "summary": "<p><strong>美国多家大型科技和人工智能企业近日纷纷开出六位数年薪，招聘专职的社区关系岗位人员，试图在全美针对数据中心的抗议不断升级之际，赢得当地居民的好感。</strong>发布此类招聘信息的公司包括Google、Meta、亚马逊、微软、OpenAI和Anthropic。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593212.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
-      "published_at": "2026-12-30T04:12:52+00:00",
-      "published_ts": 1798603972.0,
+      "id": "tmtpost:793d0e4e207f",
+      "source": "tmtpost",
+      "source_label": "钛媒体",
+      "title": "Google的Gemini被黑了，AI模型成了黑客的新目标",
+      "url": "https://www.tmtpost.com/8258999.html",
+      "summary": "过去，AI公司需要防止竞争对手训练出比自己更强的模型；现在，它们还需要防止竞争对手通过入侵、蒸馏等方式，绕过自己的研发投入。",
+      "published_at": "2026-12-31T03:06:36+00:00",
+      "published_ts": 1798686396.0,
       "category": "domestic",
       "lang": "zh",
       "tier": 1,
       "ai_score": 3.0,
-      "importance": 2.777
+      "importance": 2.687
     },
     {
       "id": "cnbeta:4aee0c5ce7f1",
@@ -80,6 +50,66 @@
       "tier": 1,
       "ai_score": 3.0,
       "importance": 2.576
+    },
+    {
+      "id": "tmtpost:719a7180e094",
+      "source": "tmtpost",
+      "source_label": "钛媒体",
+      "title": "国产GPU的竞争，不再只是一颗芯片",
+      "url": "https://www.tmtpost.com/8258204.html",
+      "summary": "大模型要十万卡，AI应用要便宜Token，国产GPU怎么接招？",
+      "published_at": "2026-12-31T01:38:58+00:00",
+      "published_ts": 1798681138.0,
+      "category": "domestic",
+      "lang": "zh",
+      "tier": 1,
+      "ai_score": 3.0,
+      "importance": 2.576
+    },
+    {
+      "id": "tmtpost:92c91ab5acaa",
+      "source": "tmtpost",
+      "source_label": "钛媒体",
+      "title": "【钛晨报】外卖补贴“十条”落地，平台不得强制商家骑手承担补贴成本；中国诚通、中国国新已累计增持约1300亿元；SpaceX和特斯拉据悉已无法使用人工智能公司Anthropic的AI模型",
+      "url": "https://www.tmtpost.com/8258632.html",
+      "summary": "豆包发言人：字节早已完成国产卡的大规模推理和训练；鸿茅药酒官网疑似被“黑”，出现悼念文章；工信部、市场监管总局组织开展推动汽车、动力电池企业优化账期管理专题督导调研；三六零：拟使用不超80亿元闲置自有资金进行委托理财；云铝股份：拟使用不超100亿元闲置自有资金进行委托理财；电子产品信息清除技术要求强制性国家标准2027年1月1日起实施",
+      "published_at": "2026-12-30T23:20:00+00:00",
+      "published_ts": 1798672800.0,
+      "category": "domestic",
+      "lang": "zh",
+      "tier": 1,
+      "ai_score": 3.0,
+      "importance": 2.41
+    },
+    {
+      "id": "cnbeta:06a7f7f9af32",
+      "source": "cnbeta",
+      "source_label": "cnBeta",
+      "title": "GPT-6.3 Astra被指输出变差：用户晒同提示词对比 OpenAI称能力未变",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1593424.htm",
+      "summary": "<p>12月31日，X用户Marcel发布了一段对比视频，展示GPT-6.3 Astra在12月18日和12月30日完成同一任务时的两组输出。他称，<strong>两次使用了完全相同的提示词，均开启高推理档位，但他认为后一次的效果明显变差，</strong>因而开始怀疑模型能力是否被调低。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593424.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "published_at": "2026-12-30T22:29:02+00:00",
+      "published_ts": 1798669742.0,
+      "category": "domestic",
+      "lang": "zh",
+      "tier": 1,
+      "ai_score": 3.0,
+      "importance": 2.351
+    },
+    {
+      "id": "cnbeta:0aff4dfc1ca9",
+      "source": "cnbeta",
+      "source_label": "cnBeta",
+      "title": "Grok“蒸馏”Claude引争议，马斯克炮轰《纽约时报》",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1593420.htm",
+      "summary": "<p>12月31日，《纽约时报》报道称，SpaceX工程师曾使用Anthropic的模型训练Grok。马斯克随后在X上抨击该报，称近期是他下令暂停SpaceX和特斯拉使用Anthropic的服务，起因是双方对经过AI工具处理的数据如何使用存在分歧。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593420.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "published_at": "2026-12-30T22:21:25+00:00",
+      "published_ts": 1798669285.0,
+      "category": "domestic",
+      "lang": "zh",
+      "tier": 1,
+      "ai_score": 3.0,
+      "importance": 2.343
     },
     {
       "id": "cnbeta:adb2a3261976",
@@ -112,6 +142,21 @@
       "importance": 1.984
     },
     {
+      "id": "cnbeta:41c5a22e1d0b",
+      "source": "cnbeta",
+      "source_label": "cnBeta",
+      "title": "微软Office负责人称AI办公对手是“玩具”：Word、Excel和PowerPoint不会被冲击",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1593456.htm",
+      "summary": "<p>微软Office产品组负责人苏米特·乔汉（Sumit Chauhan）近日表示，微软没有淘汰Word、Excel和PowerPoint的计划。此时，Claude Sheets、ChatGPT Pages和亚马逊的Quick Docs等AI原生办公工具正试图抢占这些应用的位置。乔汉在接受GeekWire采访时称，她的团队一方面把AI加入Office，另一方面也把Office带进AI。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593456.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "published_at": "2026-12-31T06:09:53+00:00",
+      "published_ts": 1798697393.0,
+      "category": "domestic",
+      "lang": "zh",
+      "tier": 1,
+      "ai_score": 2.0,
+      "importance": 1.957
+    },
+    {
       "id": "cnbeta:464c4c110179",
       "source": "cnbeta",
       "source_label": "cnBeta",
@@ -142,34 +187,34 @@
       "importance": 1.884
     },
     {
-      "id": "cnbeta:9b0c2e7df6a6",
-      "source": "cnbeta",
-      "source_label": "cnBeta",
-      "title": "185项扫描、三大系统、全程不告知 Anthropic在Claude桌面端“偷看”了什么",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1593228.htm",
-      "summary": "<p>Anthropic在Claude桌面应用中内置的一款隐藏扫描器，<strong>可对用户及其电脑进行185项检测，覆盖Windows、Mac和Linux三大系统。公司已承认代码范围超出测试所需，</strong>但各项检测的实际调用和数据留存情况，外界目前无法确认。<br /></p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593228.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
-      "published_at": "2026-12-30T04:24:29+00:00",
-      "published_ts": 1798604669.0,
+      "id": "qbitai:272068a0e1c4",
+      "source": "qbitai",
+      "source_label": "量子位",
+      "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
+      "url": "https://www.qbitai.com/2026/12/520277.html",
+      "summary": "",
+      "published_at": "2026-12-31T03:41:23+00:00",
+      "published_ts": 1798688483.0,
       "category": "domestic",
       "lang": "zh",
       "tier": 1,
       "ai_score": 2.0,
-      "importance": 1.862
+      "importance": 1.822
     },
     {
-      "id": "tmtpost:b9a883170b4e",
+      "id": "tmtpost:f1179bdd8ead",
       "source": "tmtpost",
       "source_label": "钛媒体",
-      "title": "原力灵机临界点签约共研，回应大模型冲击",
-      "url": "https://www.tmtpost.com/8257564.html",
-      "summary": "12月29日的签约仪式后，两位创始人用30多分钟回答了同一个问题，通用大模型冲到面前之后，模型加灵巧手的组合还剩多少空间。",
-      "published_at": "2026-12-30T03:56:26+00:00",
-      "published_ts": 1798602986.0,
+      "title": "穿过喧嚣，看见深流：2026中国AI步入长跑时代",
+      "url": "https://www.tmtpost.com/8258503.html",
+      "summary": "2026年7亿人用上AI，单价大跌、股价回调。从应用、模型、算力、资本四笔账，看清中国AI真实变局。",
+      "published_at": "2026-12-31T01:56:05+00:00",
+      "published_ts": 1798682165.0,
       "category": "domestic",
       "lang": "zh",
       "tier": 1,
       "ai_score": 2.0,
-      "importance": 1.837
+      "importance": 1.732
     },
     {
       "id": "cnbeta:85866df34cfc",
@@ -217,21 +262,6 @@
       "importance": 1.669
     },
     {
-      "id": "techcrunch:be9b665e7421",
-      "source": "techcrunch",
-      "source_label": "TechCrunch",
-      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
-      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
-      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
-      "published_at": "2026-12-29T23:23:56+00:00",
-      "published_ts": 1798586636.0,
-      "category": "international",
-      "lang": "en",
-      "tier": 1,
-      "ai_score": 2.0,
-      "importance": 1.611
-    },
-    {
       "id": "tmtpost:28f5653c0c09",
       "source": "tmtpost",
       "source_label": "钛媒体",
@@ -275,21 +305,6 @@
       "tier": 1,
       "ai_score": 2.0,
       "importance": 1.483
-    },
-    {
-      "id": "qbitai:998de4d5cfa3",
-      "source": "qbitai",
-      "source_label": "量子位",
-      "title": "阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一",
-      "url": "https://www.qbitai.com/2026/12/520085.html",
-      "summary": "12月30日，阿里发布全新一代语音模型Qwen-Audio-4系列",
-      "published_at": "2026-12-30T06:06:28+00:00",
-      "published_ts": 1798610788.0,
-      "category": "domestic",
-      "lang": "zh",
-      "tier": 1,
-      "ai_score": 2.0,
-      "importance": 1.349
     }
   ]
 }
