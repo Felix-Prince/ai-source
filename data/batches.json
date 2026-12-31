@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-31T06:55:19.761131+00:00",
+    "generated_at": "2026-12-31T19:59:57.189356+00:00",
     "max_days": 30
   },
   "batches": [
@@ -6510,6 +6510,61 @@
           "url": "https://www.tmtpost.com/8258503.html",
           "published_at": "2026-12-31T01:56:05+00:00",
           "summary": "2026年7亿人用上AI，单价大跌、股价回调。从应用、模型、算力、资本四笔账，看清中国AI真实变局。"
+        }
+      ]
+    },
+    {
+      "generated_at": "2026-12-31T19:59:57.189356+00:00",
+      "generated_ts": 1798747197.1893556,
+      "sources": {
+        "openai_blog": 50,
+        "the_verge": 10,
+        "techcrunch": 20,
+        "ars_technica": 20,
+        "qbitai": 10,
+        "tmtpost": 19,
+        "cnbeta": 50
+      },
+      "items": [
+        {
+          "id": "cnbeta:27c649c75723",
+          "title": "Anthropic老板高调喊“安全第一” 遭用户轮番开怼",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.085,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1593524.htm",
+          "published_at": "2026-12-31T07:24:23+00:00",
+          "summary": "<p>Claude暗查用户电脑的争议还没过去，Anthropic老板转头就喊起了“安全第一”。<strong>12月31日，Anthropic联合创始人兼首席执行官达里奥·阿莫代伊（Dario Amodei）北京时间今天早晨在X上宣布，公司将在2027年把安全放在首位，哪怕为此放慢新模型的研发速度。</strong></p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593524.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:f0c5fd2806d0",
+          "title": "Google AI代码被盗后 Anthropic被曝遭遇类似入侵",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.081,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1593512.htm",
+          "published_at": "2026-12-31T07:20:09+00:00",
+          "summary": "<p>12月31日，据路透社报道，一名知情人士透露，<strong>在Google两款Gemini模型的软件代码遭窃前后，Anthropic也发现并阻止了类似的入侵尝试。</strong>目前没有迹象显示Anthropic有资料被盗。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593512.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:2fce5a1f6b57",
+          "title": "香港理工大学建成150公里量子加密网络 在商用光纤上实现芯片级密钥分发",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.999,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1593602.htm",
+          "published_at": "2026-12-31T19:59:04+00:00",
+          "summary": "<p>香港研究人员建成了一个全长约93英里（约150公里）的加密网络。该网络利用量子芯片生成密钥，并通过商用光纤分发。随着量子计算和人工智能的进步，传统加密的长期安全性受到关注，这一系统就是为保护敏感数据而设计的。它还能在同一条光纤上让量子密钥分发（QKD）与另外两种加密方式同时运行。银行和基础设施运营机构因此可以在不中断现有系统的前提下，增加一层防护。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593602.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:ac4e9e45b425",
+          "title": "Claude被曝外传私密聊天标题 另一名博主实测发现保护机制",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.618,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1593558.htm",
+          "published_at": "2026-12-31T12:39:52+00:00",
+          "summary": "<p>12月31日，针对AI公司Anthropic旗下Claude桌面应用被指向第三方发送用户私密聊天标题一事，科技博主Chubby最新公布的复测结果显示，<strong>他在自己的Mac电脑上发现了账户信息和设备指纹被发送的记录，但未发现私密聊天标题或具体聊天链接被传输的记录。</strong></p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593558.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
         }
       ]
     }
