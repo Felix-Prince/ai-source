@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2027-01-01T07:18:52.450948+00:00",
+    "generated_at": "2027-01-01T20:08:13.658777+00:00",
     "max_days": 30
   },
   "batches": [
@@ -6425,6 +6425,131 @@
           "url": "https://www.qbitai.com/2026/12/520348.html",
           "published_at": "2026-12-31T07:40:32+00:00",
           "summary": "时空稀疏视觉大模型XeeAGI，面世了"
+        }
+      ]
+    },
+    {
+      "generated_at": "2027-01-01T20:08:13.658777+00:00",
+      "generated_ts": 1798834093.6587772,
+      "sources": {
+        "openai_blog": 50,
+        "the_verge": 10,
+        "techcrunch": 20,
+        "ars_technica": 20,
+        "qbitai": 10,
+        "tmtpost": 16,
+        "cnbeta": 50
+      },
+      "items": [
+        {
+          "id": "cnbeta:175e8c43056c",
+          "title": "SpaceX称Grok 5用22万块英伟达GPU训练11天 已\"打满\"火箭制导测试",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.897,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1593728.htm",
+          "published_at": "2027-01-01T18:55:40+00:00",
+          "summary": "<p>SpaceX 旗下人工智能部门 SpaceXSI 公布了新一代 Grok 5 模型的测试数据。据称，该模型在星舰（Starship）火箭的导航问题上明显超过了其他前沿模型。SpaceXSI 表示，Grok 5 专为科学和工程领域的高难度任务打造。不过在火箭导航指标上，公司只提供了 Grok 5 Beta 与 Grok 4.7 的对比数据。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593728.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:c0c4817af532",
+          "title": "刚嘲讽完对手“间谍软件” OpenAI就被曝偷传本地代码",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.107,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1593678.htm",
+          "published_at": "2027-01-01T07:54:11+00:00",
+          "summary": "<p>1月1日，据外媒ZeroHedge报道，OpenAI旗下Codex负责人蒂博·索蒂奥（Tibo Sottiaux）刚刚疑似借“间谍软件”一词调侃竞争对手Anthropic，自家产品便被曝出类似的隐私问题。即使用户关闭了模型训练和数据分析功能，ChatGPT桌面应用仍会将本地代码上传至OpenAI服务器。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593678.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:eba563b46473",
+          "title": "一边“道歉”一边晒新品 OpenAI负责人疑似调侃Anthropic",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.102,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1593672.htm",
+          "published_at": "2027-01-01T07:49:21+00:00",
+          "summary": "<p>1月1日，据美国媒体Business Insider报道，OpenAI编程业务负责人蒂博·索蒂奥（Thibault Sottiaux）近日在社交平台X上发布了一则“道歉”帖文，<strong>一边回顾ChatGPT和Codex近期推出的功能，一边谈及使用额度重置</strong>。该媒体认为，这则帖文似乎在模仿竞争对手Anthropic员工此前就Claude设备检测争议作出的道歉。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593672.htm\" target=\"_blank\"><strong>阅读全文</strong><"
+        },
+        {
+          "id": "cnbeta:85e1006bf912",
+          "title": "刚遭隐私起诉反成“安全王牌” 华尔街买单Anthropic真魔幻",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.099,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1593670.htm",
+          "published_at": "2027-01-01T07:46:39+00:00",
+          "summary": "<p>据路透社报道，美国资产管理公司Aptus Capital Advisors投资组合经理兼股票业务负责人戴维·瓦格纳（David Wagner）表示，网络安全正成为投资者关注的重要方向，Claude母公司Anthropic可能成为这一趋势的主要受益者之一。与此同时，该公司正因Claude桌面应用的设备检测功能面临隐私诉讼。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593670.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:2679e42d04df",
+          "title": "拿实测雷达图“自证清白” 马斯克否认Grok 5蒸馏Claude",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.099,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1593668.htm",
+          "published_at": "2027-01-01T07:45:58+00:00",
+          "summary": "<p>1月1日，围绕Grok“蒸馏”Claude的争议再度发酵。马斯克在社交平台X上转发了一份第三方模型能力对比测试，认同Grok 5并非由Anthropic旗下Claude模型蒸馏而来的观点，并配文“完全正确”（Exactly）。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593668.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:97aef66a8a5e",
+          "title": "Grok2.9万个Agent造出曼哈顿 跨年夜杀回第一梯队",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.098,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1593664.htm",
+          "published_at": "2027-01-01T07:45:19+00:00",
+          "summary": "<p>2027年，AI圈的第一个大新闻，来自马斯克。今天凌晨，赶在美国人跨年之前，马斯克发布了Grok 5测试版。那个沉寂了好几个月的Grok，杀回了模型前沿。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593664.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:2b1237f09e4d",
+          "title": "新年第一天，允许我们问12个关于AI的无用问题",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.096,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1593662.htm",
+          "published_at": "2027-01-01T07:43:36+00:00",
+          "summary": "<p>今天，恐怕很少有哪项技术像人工智能这样，吸引了如此多的人来做量化研究。我们知道一款模型在数学竞赛中能够击败百分之多少的人类选手，知道训练它所消耗的电力足够供养多少户美国家庭，甚至有人试图计算，一台计算机究竟需要具备多大的算力，才能够容纳一个人的心智。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593662.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "cnbeta:d190d119dc79",
+          "title": "Anthropic承认向第三方传输Claude用户隐私数据 持续长达两年半",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 2.081,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1593642.htm",
+          "published_at": "2027-01-01T07:28:49+00:00",
+          "summary": "<p>当地时间12月31日晚，人工智能公司Anthropic承认，由于其反欺诈系统存在数据收集问题，公司在过去两年半内向第三方服务供应商传输了Claude用户的聊天标题、项目名称、部分提示词及移动设备定位数据，受影响范围涵盖个人免费用户、付费订阅用户及企业客户。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593642.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        },
+        {
+          "id": "the_verge:b4668e5d127e",
+          "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+          "source": "the_verge",
+          "source_label": "The Verge",
+          "importance": 1.824,
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+          "published_at": "2027-01-01T16:56:47+00:00",
+          "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and B"
+        },
+        {
+          "id": "cnbeta:9219b37a39cd",
+          "title": "为什么独立AI浏览器几乎全军覆没？",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.399,
+          "url": "https://www.cnbeta.com.tw/articles/tech/1593666.htm",
+          "published_at": "2027-01-01T07:45:39+00:00",
+          "summary": "<p>2026年12月22日，曾经被硅谷设计师和极客追捧的浏览器Arc在macOS和Windows上停止运行。老用户打开软件，屏幕上只剩一封感谢信和下载新产品Dia的按钮，所有账号全部注销。几个月前，OpenAI也停掉了独立浏览器ChatGPT Atlas，生命周期不到十个月。它给老用户写的停服指南第一步，就是教大家导出书签，打开Google Chrome，再照着Google教程导回去。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593666.htm\" target=\"_blank\"><strong>阅读全文</strong><"
+        },
+        {
+          "id": "cnbeta:f821f962f071",
+          "title": "OpenAI跨年夜甩出55篇论文 爱因斯坦方程的“决定论”要失效了？",
+          "source": "cnbeta",
+          "source_label": "cnBeta",
+          "importance": 1.395,
+          "url": "https://www.cnbeta.com.tw/articles/science/1593652.htm",
+          "published_at": "2027-01-01T07:40:06+00:00",
+          "summary": "<p>OpenAI在2026年的最后一天更新了其GitHub数学研究项目，一次性公布55篇由内部AI模型生成的研究手稿，涉及广义相对论、流体力学、牛顿引力及数论等多个领域，试图挑战一系列困扰科学界数十年的难题。</p> <a href=\"https://www.cnbeta.com.tw/articles/science/1593652.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
         }
       ]
     }
