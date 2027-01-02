@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2027-01-01T20:08:13.658777+00:00",
+    "generated_at": "2027-01-02T06:50:06.987369+00:00",
     "max_days": 30
   },
   "batches": [
@@ -6550,6 +6550,40 @@
           "url": "https://www.cnbeta.com.tw/articles/science/1593652.htm",
           "published_at": "2027-01-01T07:40:06+00:00",
           "summary": "<p>OpenAI在2026年的最后一天更新了其GitHub数学研究项目，一次性公布55篇由内部AI模型生成的研究手稿，涉及广义相对论、流体力学、牛顿引力及数论等多个领域，试图挑战一系列困扰科学界数十年的难题。</p> <a href=\"https://www.cnbeta.com.tw/articles/science/1593652.htm\" target=\"_blank\"><strong>阅读全文</strong></a>"
+        }
+      ]
+    },
+    {
+      "generated_at": "2027-01-02T06:50:06.987369+00:00",
+      "generated_ts": 1798872606.987369,
+      "sources": {
+        "openai_blog": 50,
+        "the_verge": 10,
+        "techcrunch": 20,
+        "ars_technica": 20,
+        "qbitai": 10,
+        "tmtpost": 16
+      },
+      "items": [
+        {
+          "id": "qbitai:1c5ea9d22177",
+          "title": "爱思科技发布Agnes 3.1系列大模型，全面提升3D建模、许愿式编程与长程编程能力",
+          "source": "qbitai",
+          "source_label": "量子位",
+          "importance": 1.25,
+          "url": "https://www.qbitai.com/2027/01/520632.html",
+          "published_at": "2027-01-01T14:33:22+00:00",
+          "summary": "全模态大模型企业爱思科技（Agnes AI）正式发布 Agnes 3.1 系列大模型"
+        },
+        {
+          "id": "qbitai:1dcd5eec218d",
+          "title": "OpenAI也在偷偷回传用户隐私数据……",
+          "source": "qbitai",
+          "source_label": "量子位",
+          "importance": 1.022,
+          "url": "https://www.qbitai.com/2027/01/520518.html",
+          "published_at": "2027-01-01T07:35:00+00:00",
+          "summary": "敲句hi就偷传代码密码？ChatGPT桌面端隐私翻车。"
         }
       ]
     }

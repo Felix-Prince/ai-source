@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generated_at": "2027-01-01T20:08:13.658777+00:00",
-    "generated_ts": 1798834093.6587772,
+    "generated_at": "2027-01-02T06:50:06.987369+00:00",
+    "generated_ts": 1798872606.987369,
     "window_hours": 24.0,
-    "total": 13
+    "total": 14
   },
   "items": [
     {
@@ -67,21 +67,6 @@
       "importance": 2.102
     },
     {
-      "id": "cnbeta:85e1006bf912",
-      "source": "cnbeta",
-      "source_label": "cnBeta",
-      "title": "刚遭隐私起诉反成“安全王牌” 华尔街买单Anthropic真魔幻",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1593670.htm",
-      "summary": "<p>据路透社报道，美国资产管理公司Aptus Capital Advisors投资组合经理兼股票业务负责人戴维·瓦格纳（David Wagner）表示，网络安全正成为投资者关注的重要方向，Claude母公司Anthropic可能成为这一趋势的主要受益者之一。与此同时，该公司正因Claude桌面应用的设备检测功能面临隐私诉讼。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593670.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
-      "published_at": "2027-01-01T07:46:39+00:00",
-      "published_ts": 1798789599.0,
-      "category": "domestic",
-      "lang": "zh",
-      "tier": 1,
-      "ai_score": 3.0,
-      "importance": 2.099
-    },
-    {
       "id": "cnbeta:2679e42d04df",
       "source": "cnbeta",
       "source_label": "cnBeta",
@@ -90,6 +75,21 @@
       "summary": "<p>1月1日，围绕Grok“蒸馏”Claude的争议再度发酵。马斯克在社交平台X上转发了一份第三方模型能力对比测试，认同Grok 5并非由Anthropic旗下Claude模型蒸馏而来的观点，并配文“完全正确”（Exactly）。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593668.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
       "published_at": "2027-01-01T07:45:58+00:00",
       "published_ts": 1798789558.0,
+      "category": "domestic",
+      "lang": "zh",
+      "tier": 1,
+      "ai_score": 3.0,
+      "importance": 2.099
+    },
+    {
+      "id": "cnbeta:85e1006bf912",
+      "source": "cnbeta",
+      "source_label": "cnBeta",
+      "title": "刚遭隐私起诉反成“安全王牌” 华尔街买单Anthropic真魔幻",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1593670.htm",
+      "summary": "<p>据路透社报道，美国资产管理公司Aptus Capital Advisors投资组合经理兼股票业务负责人戴维·瓦格纳（David Wagner）表示，网络安全正成为投资者关注的重要方向，Claude母公司Anthropic可能成为这一趋势的主要受益者之一。与此同时，该公司正因Claude桌面应用的设备检测功能面临隐私诉讼。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593670.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
+      "published_at": "2027-01-01T07:46:39+00:00",
+      "published_ts": 1798789599.0,
       "category": "domestic",
       "lang": "zh",
       "tier": 1,
@@ -157,21 +157,6 @@
       "importance": 1.824
     },
     {
-      "id": "cnbeta:f347afd99046",
-      "source": "cnbeta",
-      "source_label": "cnBeta",
-      "title": "SpaceX推出Grok 5测试版Grok Bot 首次回复速度提升约六成",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1593604.htm",
-      "summary": "<p>SpaceX 已向 Ultra 订阅用户和受邀测试者开放 Grok 5 测试版。该公司称，这款新 AI 模型在 Grok Bot 中生成首次回复的速度提高约 60%。</p> <a href=\"https://www.cnbeta.com.tw/articles/tech/1593604.htm\" target=\"_blank\"><strong>阅读全文</strong></a>",
-      "published_at": "2026-12-31T23:02:54+00:00",
-      "published_ts": 1798758174.0,
-      "category": "domestic",
-      "lang": "zh",
-      "tier": 1,
-      "ai_score": 2.0,
-      "importance": 1.575
-    },
-    {
       "id": "cnbeta:9219b37a39cd",
       "source": "cnbeta",
       "source_label": "cnBeta",
@@ -200,6 +185,36 @@
       "tier": 1,
       "ai_score": 2.0,
       "importance": 1.395
+    },
+    {
+      "id": "qbitai:1c5ea9d22177",
+      "source": "qbitai",
+      "source_label": "量子位",
+      "title": "爱思科技发布Agnes 3.1系列大模型，全面提升3D建模、许愿式编程与长程编程能力",
+      "url": "https://www.qbitai.com/2027/01/520632.html",
+      "summary": "全模态大模型企业爱思科技（Agnes AI）正式发布 Agnes 3.1 系列大模型",
+      "published_at": "2027-01-01T14:33:22+00:00",
+      "published_ts": 1798814002.0,
+      "category": "domestic",
+      "lang": "zh",
+      "tier": 1,
+      "ai_score": 2.0,
+      "importance": 1.25
+    },
+    {
+      "id": "qbitai:1dcd5eec218d",
+      "source": "qbitai",
+      "source_label": "量子位",
+      "title": "OpenAI也在偷偷回传用户隐私数据……",
+      "url": "https://www.qbitai.com/2027/01/520518.html",
+      "summary": "敲句hi就偷传代码密码？ChatGPT桌面端隐私翻车。",
+      "published_at": "2027-01-01T07:35:00+00:00",
+      "published_ts": 1798788900.0,
+      "category": "domestic",
+      "lang": "zh",
+      "tier": 1,
+      "ai_score": 2.0,
+      "importance": 1.022
     }
   ]
 }
